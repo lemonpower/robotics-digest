@@ -226,14 +226,15 @@ issues.push({
   "batch": null,
   "curated": true,
   "readingOnly": true,
-  "title": "Weekend Deep Dive · X-Harness",
+  "sourceBatch": "2026-11-26",
+  "title": "Latest Batch · X-Harness",
   "time": "08:59（北京时间）",
-  "scope": "未发现相较 11 月 27 日刊新增的 arXiv Robotics 批次。本文原公布批次为美东 2026-11-26，属往期补读，非今日首发。",
+  "scope": "检索时最新官方公布批次仍为美东 2026-11-26，与上一期相同；本期选自这一最新批次，补充解读之前尚未精读的论文。",
   "insights": [
     [
       "agentic",
       "Batch status",
-      "专题精读：今天没有新增批次。选择此前未精读的 X-Harness，对比在同一 VLA 上改变高层执行框架能带来多少收益。"
+      "最新批次与上一期相同。从该批次选取尚未精读的 X-Harness，对比在同一 VLA 上改变高层执行框架能带来多少收益。"
     ],
     [
       "agentic",
@@ -289,14 +290,15 @@ issues.push({
   "batch": null,
   "curated": true,
   "readingOnly": true,
-  "title": "Weekend Deep Dive · iMFPO",
+  "sourceBatch": "2026-11-26",
+  "title": "Latest Batch · iMFPO",
   "time": "08:11（北京时间）",
-  "scope": "未发现相较 11 月 27 日刊新增的 arXiv Robotics 批次。本文原公布批次为美东 2026-11-26，属往期补读，非今日首发。",
+  "scope": "检索时最新官方公布批次仍为美东 2026-11-26，与上一期相同；本期选自这一最新批次，补充解读之前尚未精读的论文。",
   "insights": [
     [
       "rl",
       "Batch status",
-      "专题精读：今天没有新增批次。补读 iMFPO，区分生成动作的推理时延、整机控制时延和训练效率。"
+      "最新批次与上一期相同。从该批次选取尚未精读的 iMFPO，区分生成动作的推理时延、整机控制时延和训练效率。"
     ],
     [
       "rl",

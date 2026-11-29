@@ -28,7 +28,7 @@ const html = p => "https://arxiv.org/html/"+p.id+version(p);
 const EnglishDate = new Intl.DateTimeFormat("en",{year:"numeric",month:"short",day:"numeric",timeZone:"UTC"});
 const formatDate = day => /^\d{4}-\d{2}-\d{2}$/.test(day ?? "") ? EnglishDate.format(new Date(day+"T00:00:00Z")) : "";
 const titleOf = issue => oldNames[issue.key] ?? issue.title;
-const editionName = issue => issue.curated ? formatDate(issue.date)+" · Beijing"+(issue.readingOnly?" · Deep Dive":"") : issue.batch ? formatDate(issue.batch) : titleOf(issue);
+const editionName = issue => issue.curated ? formatDate(issue.date)+" · Beijing"+(issue.readingOnly?" · Batch Continuation":"") : issue.batch ? formatDate(issue.batch) : titleOf(issue);
 const findIssue = key => descending.find(issue=>issue.key===key) ?? descending.find(issue=>issue.curated&&issue.date===key) ?? descending.find(issue=>issue.automated&&issue.batch===key);
 const validId = id => /^\d{4}\.\d{4,5}$/.test(id ?? "");
 const safeHTTPS = s => typeof s==="string" && /^https:\/\//i.test(s);
@@ -314,7 +314,7 @@ function updateIndex(sync=false){
   $("issue-title").textContent=selectedTopic || (raw ? "Search results" : titleOf(selectedIssue));
   const meta=infoFor(selectedIssue.batch);
   $("issue-label").textContent=cross?"":selectedIssue.batch?"arXiv batch · "+formatDate(selectedIssue.batch):selectedIssue.noAnnouncements?formatDate(selectedIssue.date):"Selected readings";
-  if(!cross&&selectedIssue.curated)$("issue-label").textContent="Beijing edition · "+formatDate(selectedIssue.date)+"  /  "+(selectedIssue.readingOnly?"专题精读 · 非今日首发":$("issue-label").textContent+" (ET)");
+  if(!cross&&selectedIssue.curated)$("issue-label").textContent="Beijing edition · "+formatDate(selectedIssue.date)+"  /  "+(selectedIssue.readingOnly?"最新批次续读 · "+formatDate(selectedIssue.sourceBatch)+" (ET) · 批次未更新":$("issue-label").textContent+" (ET)");
   const insights=(selectedIssue.insights??[]).map(([, ,blurb])=>lang("p",blurb));
   if(selectedIssue.curated&&selectedIssue.scope)insights.push(lang("p","检索："+selectedIssue.time+"。"+selectedIssue.scope));
   if(!selectedIssue.curated&&meta?.signals?.length){
