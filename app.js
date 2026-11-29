@@ -28,11 +28,11 @@ const html = p => "https://arxiv.org/html/"+p.id+version(p);
 const EnglishDate = new Intl.DateTimeFormat("en",{year:"numeric",month:"short",day:"numeric",timeZone:"UTC"});
 const formatDate = day => /^\d{4}-\d{2}-\d{2}$/.test(day ?? "") ? EnglishDate.format(new Date(day+"T00:00:00Z")) : "";
 const titleOf = issue => oldNames[issue.key] ?? issue.title;
-const editionName = issue => issue.curated ? formatDate(issue.date)+" · Beijing" : issue.batch ? formatDate(issue.batch) : titleOf(issue);
-const findIssue = key => descending.find(issue=>issue.key===key) ?? descending.find(issue=>issue.curated&&issue.date===key);
+const editionName = issue => issue.curated ? formatDate(issue.date)+" · Beijing"+(issue.readingOnly?" · Deep Dive":"") : issue.batch ? formatDate(issue.batch) : titleOf(issue);
+const findIssue = key => descending.find(issue=>issue.key===key) ?? descending.find(issue=>issue.curated&&issue.date===key) ?? descending.find(issue=>issue.automated&&issue.batch===key);
 const validId = id => /^\d{4}\.\d{4,5}$/.test(id ?? "");
 const safeHTTPS = s => typeof s==="string" && /^https:\/\//i.test(s);
-const issueDefault = descending.find(issue=>issue.batch);
+const issueDefault = descending.find(issue=>issue.curated||issue.batch);
 let selectedIssue = findIssue(params.get("issue")) ?? issueDefault;
 let selectedTopic = params.get("topic") ?? focusTopics[params.get("track")]?.name ?? "";
 let snapshotPromise;
@@ -63,7 +63,7 @@ function searchUrl(values,hash="reading"){
 function paperUrl(id,issue,topic,query){
   const url=new URL("paper/",appUrl);
   url.searchParams.set("id",id);
-  if(issue && issue!==issueDefault.key)url.searchParams.set("issue",issue);
+  if(issue)url.searchParams.set("issue",issue);
   if(topic)url.searchParams.set("topic",topic);
   if(query)url.searchParams.set("q",query);
   return url;
@@ -314,7 +314,7 @@ function updateIndex(sync=false){
   $("issue-title").textContent=selectedTopic || (raw ? "Search results" : titleOf(selectedIssue));
   const meta=infoFor(selectedIssue.batch);
   $("issue-label").textContent=cross?"":selectedIssue.batch?"arXiv batch · "+formatDate(selectedIssue.batch):selectedIssue.noAnnouncements?formatDate(selectedIssue.date):"Selected readings";
-  if(!cross&&selectedIssue.curated)$("issue-label").textContent="Beijing edition · "+formatDate(selectedIssue.date)+"  /  "+$("issue-label").textContent+" (ET)";
+  if(!cross&&selectedIssue.curated)$("issue-label").textContent="Beijing edition · "+formatDate(selectedIssue.date)+"  /  "+(selectedIssue.readingOnly?"专题精读 · 非今日首发":$("issue-label").textContent+" (ET)");
   const insights=(selectedIssue.insights??[]).map(([, ,blurb])=>lang("p",blurb));
   if(selectedIssue.curated&&selectedIssue.scope)insights.push(lang("p","检索："+selectedIssue.time+"。"+selectedIssue.scope));
   if(!selectedIssue.curated&&meta?.signals?.length){
@@ -418,23 +418,23 @@ function showIndex(){
   getSnapshot().then(data=>{
     liveSnapshot=data;
     for(const day of [data?.latestBatch,...Object.keys(data?.editions??{})]){
-      if(validEdition(day)&&!descending.some(i=>i.batch===day))descending.push({key:day,batch:day,date:day,title:"Daily Papers",automated:true,papers:[]});
+      if(validEdition(day)&&!descending.some(i=>i.batch===day))descending.push({key:"arxiv-"+day,batch:day,date:day,title:"Daily Papers",automated:true,papers:[]});
     }
     for(const day of data?.week?.noAnnouncements??[]){
-      if(validEdition(day)&&!descending.some(i=>i.key===day))descending.push({key:day,date:day,title:"No arXiv Batch",noAnnouncements:true,papers:[]});
+      if(validEdition(day)&&!descending.some(i=>i.key===day||i.date===day))descending.push({key:day,date:day,title:"No arXiv Batch",noAnnouncements:true,papers:[]});
     }
     descending.sort((a,b)=>b.date.localeCompare(a.date));
     const requested=findIssue(params.get("issue"));
     const latest=descending.find(i=>i.batch===data?.latestBatch);
     if(requested)selectedIssue=requested;
-    else if(latest && !selectedTopic&&!$("search").value.trim()&&selectedIssue===issueDefault)selectedIssue=latest;
+    else if(latest && latest.date>issueDefault.date&&!selectedTopic&&!$("search").value.trim()&&selectedIssue===issueDefault)selectedIssue=latest;
     renderEditions();
     loadTopics();updateIndex();addNavTopics(data);
   });
 }
 function renderEditions(){
   const options=[], archive=[];
-  for(const issue of [...descending].sort((a,b)=>Number(Boolean(b.batch||b.noAnnouncements))-Number(Boolean(a.batch||a.noAnnouncements))||b.date.localeCompare(a.date))){
+  for(const issue of [...descending].sort((a,b)=>Number(Boolean(b.batch||b.noAnnouncements||b.curated))-Number(Boolean(a.batch||a.noAnnouncements||a.curated))||b.date.localeCompare(a.date))){
     const option=el("option",issue.noAnnouncements?formatDate(issue.date)+" · No batch":editionName(issue));option.value=issue.key;options.push(option);
     const entry=a("",searchUrl({issue:issue.key}),"archive-entry");
     const edition=batchData(issue.batch);
@@ -495,7 +495,7 @@ function displayPapers(data,day){
   dest.replaceChildren(...(visible.length?visible.map(row=>{
     const line=el("li",null,"batch-entry");
     const body=el("div");
-    body.append(a(row.title,paperUrl(row.id,day),"paper-title"));
+    body.append(a(row.title,paperUrl(row.id,selectedIssue.key),"paper-title"));
     const who=[row.kind==="new"?"New":row.kind==="cross"?"Cross-list":"Listed",authors(row,true),row.id].filter(Boolean);
     body.append(el("p",who.join(" · "),"muted"));
     line.append(body,a("arXiv",arxiv(row),"subtle-link",true));return line;
@@ -513,8 +513,9 @@ async function showPaper(){
     const snapshot=await getSnapshot();
     let listed=[...snapshotRows(snapshot),...(snapshot?.latestPapers??[]),
       ...[...(snapshot?.topics??[]),...(snapshot?.archivedTopics??[])].flatMap(t=>t.papers??[])].find(p=>p.id===id);
-    if(!listed&&validEdition(params.get("issue"))){
-      const batch=await loadBatch(params.get("issue"));
+    const requestedBatch=findIssue(params.get("issue"))?.batch??params.get("issue");
+    if(!listed&&validEdition(requestedBatch)){
+      const batch=await loadBatch(requestedBatch);
       listed=batch?.papers?.find(p=>p.id===id);
     }
     body.replaceChildren();
