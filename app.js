@@ -8,7 +8,7 @@ const descending = issues.map(issue => issue.batch
   ? {...issue, legacyKey:issue.key, key:batchKey(issue.batch), date:issue.batch,
       aliases:[...(issue.aliases??[]),issue.key,...(issue.date!==issue.batch?[issue.date,"beijing-"+issue.date]:[])]}
   : issue).sort((a,b) => b.date.localeCompare(a.date));
-const byId = new Map(descending.flatMap(issue => [...issue.papers,...(issue.supplemental??[]),...(issue.additional??[]),...(issue.community??[])].map(p => [p.id,{p,issue}])).reverse());
+const byId = new Map(descending.flatMap(issue => [...issue.papers,...(issue.supplemental??[]),...(issue.additional??[]),...(issue.community??[]),...(issue.readingPapers??[])].map(p => [p.id,{p,issue}])).reverse());
 let liveSnapshot=null;
 const focused = Object.values(focusTopics).map(t => t.name);
 const catalog = [...new Set([...focused,...otherTopics.map(t => t.name),"Robot Foundation Models"])];
@@ -39,6 +39,8 @@ const validId = id => /^\d{4}\.\d{4,5}$/.test(id ?? "");
 const safeHTTPS = s => typeof s==="string" && /^https:\/\//i.test(s);
 const issueDefault = descending.find(issue=>issue.batch);
 let selectedIssue = findIssue(params.get("issue")) ?? issueDefault;
+let activeSetId = params.get("set");
+const readingSet = () => selectedIssue.readingSets?.find(set=>set.id===activeSetId);
 let selectedTopic = params.get("topic") ?? focusTopics[params.get("track")]?.name ?? "";
 let snapshotPromise;
 
@@ -65,12 +67,13 @@ function searchUrl(values,hash="reading"){
   url.hash=hash;
   return url;
 }
-function paperUrl(id,issue,topic,query){
+function paperUrl(id,issue,topic,query,set){
   const url=new URL("paper/",appUrl);
   url.searchParams.set("id",id);
   if(issue)url.searchParams.set("issue",issue);
   if(topic)url.searchParams.set("topic",topic);
   if(query)url.searchParams.set("q",query);
+  if(set)url.searchParams.set("set",set);
   return url;
 }
 function topicNames(p){
@@ -136,6 +139,20 @@ function sameBatch(){
   const ids=new Set(papers.map(p=>p.id));
   const extra=(edition.picks??[]).filter(p=>validId(p.id)&&!ids.has(p.id)).slice(0,Math.max(0,5-papers.length));
   return [...papers,...extra.map(recordForCard)];
+}
+function renderReadingSets(cross){
+  const nav=$("reading-sets");
+  const sets=selectedIssue.readingSets??[];
+  nav.hidden=cross||!sets.length;
+  if(nav.hidden){nav.replaceChildren();return;}
+  const links=el("div",null,"chips");
+  const choices=[{label:"Batch Overview"},...sets.map(set=>({id:set.id,label:formatDate(set.id).replace(", 2026","")}))];
+  for(const option of choices){
+    const link=a(option.label,searchUrl({issue:selectedIssue.key,set:option.id}),"chip");
+    if((readingSet()?.id??null)===(option.id??null))link.setAttribute("aria-current","page");
+    links.append(link);
+  }
+  nav.replaceChildren(el("strong","Reading Sets"),links,lang("p","以下日期是阅读分组，不是 arXiv 公布日期。","muted"));
 }
 function recordForCard(row){
   const saved=byId.get(row.id)?.p;
@@ -292,7 +309,7 @@ function renderCard(p,query){
   const row=el("article",null,"paper-card");
   const copy=el("div",null,"paper-copy");
   const title=el("h3");
-  title.append(a(p.en,paperUrl(p.id,selectedIssue.key,selectedTopic,query),"paper-title"));
+  title.append(a(p.en,paperUrl(p.id,selectedIssue.key,selectedTopic,query,readingSet()?.id),"paper-title"));
   copy.append(title);
   const names=authors(p,true);
   if(names)copy.append(el("p",names,"authors"));
@@ -310,17 +327,19 @@ function renderCard(p,query){
 }
 function updateIndex(sync=false){
   const raw=$("search").value.trim();
-  if(sync)history.replaceState(null,"",searchUrl({issue:selectedIssue.key,topic:selectedTopic,q:raw}));
+  if(sync)history.replaceState(null,"",searchUrl({issue:selectedIssue.key,set:readingSet()?.id,topic:selectedTopic,q:raw}));
   $("issue").value=selectedIssue.key;
   const filter=$("active-filter");
   filter.replaceChildren();
   if(selectedTopic)filter.append(a(selectedTopic+" ×",searchUrl({issue:selectedIssue.key,q:raw}),"chip"));
   const cross=!!(selectedTopic||raw);
-  $("issue-title").textContent=selectedTopic || (raw ? "Search results" : titleOf(selectedIssue));
+  const set=cross?null:readingSet();
+  renderReadingSets(cross);
+  $("issue-title").textContent=selectedTopic || (raw ? "Search results" : set?.title??titleOf(selectedIssue));
   const meta=infoFor(selectedIssue.batch);
   $("issue-label").textContent=cross?"":selectedIssue.batch?"arXiv batch · "+batchLabel(selectedIssue.batch):"Selected readings";
-  const insights=(selectedIssue.insights??[]).map(([, ,blurb])=>lang("p",blurb));
-  if(selectedIssue.curated&&selectedIssue.scope)insights.push(lang("p",selectedIssue.scope));
+  const insights=(set?.notes??(selectedIssue.insights??[]).map(([, ,blurb])=>blurb)).map(blurb=>lang("p",blurb));
+  if(!set&&selectedIssue.curated&&selectedIssue.scope)insights.push(lang("p",selectedIssue.scope));
   if(!selectedIssue.curated&&meta?.signals?.length){
     const signal=meta.signals.map(k=>k.name+" "+k.count).join(" · ");
     insights.unshift(lang("p","题名中反复出现的方向："+signal+"。同一论文可以命中多个方向；这不是点赞或质量排序。"));
@@ -328,7 +347,7 @@ function updateIndex(sync=false){
   $("brief").hidden=cross||!insights.length;
   $("insights").replaceChildren(...insights);
   const needles=norm(raw).split(/\s+/).filter(Boolean);
-  const source=cross?studyPapers().sort((a,b)=>(b.first||b.batch||b.date||"").localeCompare(a.first||a.batch||a.date||"")):sameBatch();
+  const source=cross?studyPapers().sort((a,b)=>(b.first||b.batch||b.date||"").localeCompare(a.first||a.batch||a.date||"")):set?set.papers.map(id=>byId.get(id)?.p).filter(Boolean):sameBatch();
   const shown=source.filter(p=>{
     const words=topicNames(p);
     if(selectedTopic&&!words.includes(selectedTopic))return false;
@@ -355,12 +374,12 @@ function updateIndex(sync=false){
   });
   $("papers").replaceChildren(...(groups.length?groups:selectedIssue.automated&&!cross?[]:[el("p","No matching papers.","muted empty")]));
   const extra=$("supplemental");
-  const followup=cross?[]:(selectedIssue.supplemental??[]);
+  const followup=cross||set?[]:(selectedIssue.supplemental??[]);
   extra.hidden=!followup.length;
   extra.replaceChildren(...(followup.length?[el("h2","Additional Deep Dives"),...followup.map(p=>renderCard(p,raw))]:[]));
   renderCompare(shown);
-  renderCommunity(cross?[]:communityPapers(),cross?[]:(selectedIssue.additional??[]),raw);
-  renderBatchIndex(cross?null:meta);
+  renderCommunity(cross||set?[]:communityPapers(),cross||set?[]:(selectedIssue.additional??[]),raw);
+  renderBatchIndex(cross||set?null:meta);
   pruneMedia();
 }
 function renderCompare(rows){
@@ -409,13 +428,14 @@ function selectNav(){
 function showIndex(){
   const old=location.hash.match(/^#paper-(\d{4}\.\d{4,5})$/);
   if(old && byId.has(old[1])){
-    location.replace(paperUrl(old[1],selectedIssue.key,selectedTopic,params.get("q")));
+    location.replace(paperUrl(old[1],selectedIssue.key,selectedTopic,params.get("q"),readingSet()?.id));
     return;
   }
   $("search").value=params.get("q")??"";
   renderEditions();
   $("issue").addEventListener("change",event=>{
     selectedIssue=descending.find(x=>x.key===event.target.value)??issueDefault;
+    activeSetId=null;
     selectedTopic="";$("search").value="";updateIndex(true);
   });
   $("search-form").addEventListener("submit",e=>e.preventDefault());
@@ -512,7 +532,7 @@ async function showPaper(){
   const body=$("paper-body");
   const requestedIssue=params.get("issue");
   const matchingIssue=findIssue(requestedIssue);
-  $("back-to-digest").href=searchUrl({issue:matchingIssue?.key??requestedIssue,topic:params.get("topic"),q:params.get("q")});
+  $("back-to-digest").href=searchUrl({issue:matchingIssue?.key??requestedIssue,set:matchingIssue?.readingSets?.find(set=>set.id===params.get("set"))?.id,topic:params.get("topic"),q:params.get("q")});
   const id=params.get("id");
   if(!validId(id)){body.append(el("h1","Paper not found"));return;}
   let p=byId.get(id)?.p;
@@ -537,7 +557,9 @@ async function showPaper(){
   document.title=p.en+" · Robotics Digest";
   const head=el("header",null,"reader-header");
   head.append(el("h1",p.en));
+  if(p.titleZh)head.append(lang("p",p.titleZh));
   if(authors(p))head.append(el("p",authors(p),"authors"));
+  if(p.org&&p.titleZh)head.append(lang("p",p.org,"muted"));
   const date=p.first?formatDate(p.first):p.batch?"arXiv batch · "+batchLabel(p.batch):formatDate(p.date);
   const facts=el("p",[date,data.revision?version(p)+" updated "+formatDate(data.revision):"",p.sourceDepth,
       Number.isInteger(p.upvotes)?"Robotica · "+p.upvotes+" upvotes":""].filter(Boolean).join(" · "),"muted");
