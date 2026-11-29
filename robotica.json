@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-11-28T12:15:14.374000+00:00",
+  "fetchedAt": "2026-11-29T12:16:44.127000+00:00",
   "papers": {
     "2611.33144": {
       "id": "2611.33144",
       "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
-      "upvotes": 43,
+      "upvotes": 44,
       "date": "2026-11-24"
     },
     "2611.28732": {
