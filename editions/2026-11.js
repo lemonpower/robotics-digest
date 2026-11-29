@@ -1,12 +1,12 @@
-// Beijing editions; the official batch date is separate.
+// One edition per official arXiv announcement date (ET).
 issues.push({
-  "key": "beijing-2026-11-27",
-  "date": "2026-11-27",
+  "key": "arxiv-2026-11-26",
+  "date": "2026-11-26",
   "batch": "2026-11-26",
+  "aliases": ["2026-11-27", "2026-11-28", "2026-11-29", "beijing-2026-11-27", "beijing-2026-11-28", "beijing-2026-11-29"],
   "title": "Agentic Robots & Robot RL",
   "curated": true,
-  "time": "08:11（北京时间）",
-  "scope": "arXiv Robotics：89 条主分类新提交、20 条交叉收录、51 条版本替换。以下五篇首发均核对全文。",
+  "scope": "arXiv Robotics：89 条主分类新提交、20 条交叉收录、51 条版本替换。五篇主精读与两篇补充精读均来自本批次，并核对了全文。",
   "insights": [
     [
       "agentic",
@@ -22,6 +22,16 @@ issues.push({
       "shared",
       "Research Outlook",
       "趋势推断：固定低层控制器再比较高层调用、恢复成功率和端到端耗时；长动作跟踪应单列漂移与早停，不能只报短片段平均值。"
+    ],
+    [
+      "agentic",
+      "Reading Note",
+      "X-Harness 的对照显示，运行时干预不一定提高成功率；应先约束触发条件，再衡量干预是否挽救任务。"
+    ],
+    [
+      "rl",
+      "Reading Note",
+      "iMFPO 的一步对照有助于分辨收益来自更少积分步数，还是训练目标本身；动作生成耗时不等于整机控制延迟。"
     ]
   ],
   "papers": [
@@ -217,32 +227,8 @@ issues.push({
       "caption": "原文图 2：预张力弹簧与接触面共享节点，载荷传播会影响相邻落脚点。",
       "project": "https://fly-pigth.github.io/wave_rider/"
     }
-  ]
-});
-
-issues.push({
-  "key": "beijing-2026-11-28",
-  "date": "2026-11-28",
-  "batch": null,
-  "curated": true,
-  "readingOnly": true,
-  "sourceBatch": "2026-11-26",
-  "title": "Latest Batch · X-Harness",
-  "time": "08:59（北京时间）",
-  "scope": "检索时最新官方公布批次仍为美东 2026-11-26，与上一期相同；本期选自这一最新批次，补充解读之前尚未精读的论文。",
-  "insights": [
-    [
-      "agentic",
-      "Batch status",
-      "最新批次与上一期相同。从该批次选取尚未精读的 X-Harness，对比在同一 VLA 上改变高层执行框架能带来多少收益。"
-    ],
-    [
-      "agentic",
-      "Reading note",
-      "选题线索，不是今日趋势：运行时干预并不必然更好；先约束何时触发，再衡量干预是否实际挽救了任务。"
-    ]
   ],
-  "papers": [
+  "supplemental": [
     {
       "id": "2611.34778",
       "name": "X-Harness",
@@ -280,33 +266,7 @@ issues.push({
       "picture": "https://arxiv.org/html/2611.34778v1/fig_improve.png",
       "caption": "原文图 7：离线策略代码随迭代轮次改善；曲线来自未见仿真评测。",
       "sourceDepth": "Reviewed paper"
-    }
-  ]
-});
-
-issues.push({
-  "key": "beijing-2026-11-29",
-  "date": "2026-11-29",
-  "batch": null,
-  "curated": true,
-  "readingOnly": true,
-  "sourceBatch": "2026-11-26",
-  "title": "Latest Batch · iMFPO",
-  "time": "08:11（北京时间）",
-  "scope": "检索时最新官方公布批次仍为美东 2026-11-26，与上一期相同；本期选自这一最新批次，补充解读之前尚未精读的论文。",
-  "insights": [
-    [
-      "rl",
-      "Batch status",
-      "最新批次与上一期相同。从该批次选取尚未精读的 iMFPO，区分生成动作的推理时延、整机控制时延和训练效率。"
-    ],
-    [
-      "rl",
-      "Reading note",
-      "选题线索，不是今日趋势：对照一步 RFPO 和一步 MFPO，才能看出提升来自减少积分步数，还是训练目标本身。"
-    ]
-  ],
-  "papers": [
+    },
     {
       "id": "2611.33922",
       "name": "iMFPO",

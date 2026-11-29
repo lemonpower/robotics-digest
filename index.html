@@ -11,8 +11,8 @@
   <script defer src="data.js?v=4"></script>
   <script defer src="editorial.js?v=4"></script>
   <script defer src="reviews.js?v=8"></script>
-  <script defer src="editions/2026-11.js?v=20261129b"></script>
-  <script defer src="app.js?v=10"></script>
+  <script defer src="editions/2026-11.js?v=20261129-et"></script>
+  <script defer src="app.js?v=11"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -41,7 +41,7 @@
         </form>
       </div>
       <div class="toolbar">
-        <label for="issue">Edition <select id="issue"></select></label>
+        <label for="issue">Batch / Topic <select id="issue"></select></label>
         <div id="active-filter"></div>
       </div>
       <div class="issue-heading">
@@ -49,11 +49,12 @@
         <p id="issue-label" class="muted"></p>
       </div>
       <details class="issue-brief" id="brief">
-        <summary>In this edition</summary>
+        <summary>Reading Notes</summary>
         <div id="insights" lang="zh-CN"></div>
       </details>
       <p class="sr" id="count" role="status"></p>
       <div id="papers"></div>
+      <section id="supplemental" hidden></section>
       <details id="batch-index" class="batch-index" hidden>
         <summary id="batch-index-label">All Papers in This Batch</summary>
         <p id="batch-index-count" class="muted"></p>

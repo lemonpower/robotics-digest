@@ -3,8 +3,12 @@
 const $ = id => document.getElementById(id);
 const appUrl = new URL($("paper-page") ? "../" : "./", location.href);
 const params = new URLSearchParams(location.search);
-const descending = [...issues].sort((a,b) => b.date.localeCompare(a.date));
-const byId = new Map(issues.flatMap(issue => [...issue.papers,...(issue.additional??[]),...(issue.community??[])].map(p => [p.id,{p,issue}])));
+const batchKey = day => "arxiv-"+day;
+const descending = issues.map(issue => issue.batch
+  ? {...issue, legacyKey:issue.key, key:batchKey(issue.batch), date:issue.batch,
+      aliases:[...(issue.aliases??[]),issue.key,...(issue.date!==issue.batch?[issue.date,"beijing-"+issue.date]:[])]}
+  : issue).sort((a,b) => b.date.localeCompare(a.date));
+const byId = new Map(descending.flatMap(issue => [...issue.papers,...(issue.supplemental??[]),...(issue.additional??[]),...(issue.community??[])].map(p => [p.id,{p,issue}])).reverse());
 let liveSnapshot=null;
 const focused = Object.values(focusTopics).map(t => t.name);
 const catalog = [...new Set([...focused,...otherTopics.map(t => t.name),"Robot Foundation Models"])];
@@ -27,12 +31,13 @@ const pdf = p => "https://arxiv.org/pdf/"+p.id+version(p);
 const html = p => "https://arxiv.org/html/"+p.id+version(p);
 const EnglishDate = new Intl.DateTimeFormat("en",{year:"numeric",month:"short",day:"numeric",timeZone:"UTC"});
 const formatDate = day => /^\d{4}-\d{2}-\d{2}$/.test(day ?? "") ? EnglishDate.format(new Date(day+"T00:00:00Z")) : "";
-const titleOf = issue => oldNames[issue.key] ?? issue.title;
-const editionName = issue => issue.curated ? formatDate(issue.date)+" · Beijing"+(issue.readingOnly?" · Batch Continuation":"") : issue.batch ? formatDate(issue.batch) : titleOf(issue);
-const findIssue = key => descending.find(issue=>issue.key===key) ?? descending.find(issue=>issue.curated&&issue.date===key) ?? descending.find(issue=>issue.automated&&issue.batch===key);
+const titleOf = issue => oldNames[issue.legacyKey??issue.key] ?? issue.title;
+const batchLabel = day => formatDate(day)+" (ET)";
+const editionName = issue => issue.batch ? batchLabel(issue.batch) : titleOf(issue);
+const findIssue = key => key ? (descending.find(issue=>issue.key===key) ?? descending.find(issue=>issue.aliases?.includes(key)) ?? descending.find(issue=>issue.batch===key)) : undefined;
 const validId = id => /^\d{4}\.\d{4,5}$/.test(id ?? "");
 const safeHTTPS = s => typeof s==="string" && /^https:\/\//i.test(s);
-const issueDefault = descending.find(issue=>issue.curated||issue.batch);
+const issueDefault = descending.find(issue=>issue.batch);
 let selectedIssue = findIssue(params.get("issue")) ?? issueDefault;
 let selectedTopic = params.get("topic") ?? focusTopics[params.get("track")]?.name ?? "";
 let snapshotPromise;
@@ -291,7 +296,7 @@ function renderCard(p,query){
   copy.append(title);
   const names=authors(p,true);
   if(names)copy.append(el("p",names,"authors"));
-  const date=p.first?formatDate(p.first):(p.batch?"arXiv batch · "+formatDate(p.batch):formatDate(p.date));
+  const date=p.first?formatDate(p.first):(p.batch?"arXiv batch · "+batchLabel(p.batch):formatDate(p.date));
   const kind=[date,p.sourceDepth,Number.isInteger(p.upvotes)?"Robotica · "+p.upvotes+" upvotes":""].filter(Boolean);
   if(kind.length)copy.append(el("p",kind.join(" · "),"muted"));
   const summary=p.cardSummary??p.summary;
@@ -305,18 +310,17 @@ function renderCard(p,query){
 }
 function updateIndex(sync=false){
   const raw=$("search").value.trim();
-  if(sync)history.replaceState(null,"",searchUrl({issue:selectedIssue.key===issueDefault.key?"":selectedIssue.key,topic:selectedTopic,q:raw}));
+  if(sync)history.replaceState(null,"",searchUrl({issue:selectedIssue.key,topic:selectedTopic,q:raw}));
   $("issue").value=selectedIssue.key;
   const filter=$("active-filter");
   filter.replaceChildren();
-  if(selectedTopic)filter.append(a(selectedTopic+" ×",searchUrl({issue:selectedIssue.key===issueDefault.key?"":selectedIssue.key,q:raw}),"chip"));
+  if(selectedTopic)filter.append(a(selectedTopic+" ×",searchUrl({issue:selectedIssue.key,q:raw}),"chip"));
   const cross=!!(selectedTopic||raw);
   $("issue-title").textContent=selectedTopic || (raw ? "Search results" : titleOf(selectedIssue));
   const meta=infoFor(selectedIssue.batch);
-  $("issue-label").textContent=cross?"":selectedIssue.batch?"arXiv batch · "+formatDate(selectedIssue.batch):selectedIssue.noAnnouncements?formatDate(selectedIssue.date):"Selected readings";
-  if(!cross&&selectedIssue.curated)$("issue-label").textContent="Beijing edition · "+formatDate(selectedIssue.date)+"  /  "+(selectedIssue.readingOnly?"最新批次续读 · "+formatDate(selectedIssue.sourceBatch)+" (ET) · 批次未更新":$("issue-label").textContent+" (ET)");
+  $("issue-label").textContent=cross?"":selectedIssue.batch?"arXiv batch · "+batchLabel(selectedIssue.batch):"Selected readings";
   const insights=(selectedIssue.insights??[]).map(([, ,blurb])=>lang("p",blurb));
-  if(selectedIssue.curated&&selectedIssue.scope)insights.push(lang("p","检索："+selectedIssue.time+"。"+selectedIssue.scope));
+  if(selectedIssue.curated&&selectedIssue.scope)insights.push(lang("p",selectedIssue.scope));
   if(!selectedIssue.curated&&meta?.signals?.length){
     const signal=meta.signals.map(k=>k.name+" "+k.count).join(" · ");
     insights.unshift(lang("p","题名中反复出现的方向："+signal+"。同一论文可以命中多个方向；这不是点赞或质量排序。"));
@@ -349,7 +353,11 @@ function updateIndex(sync=false){
     block.append(h,...items.map(p=>renderCard(p,raw)));
     return block;
   });
-  $("papers").replaceChildren(...(groups.length?groups:selectedIssue.noAnnouncements&&!cross?[el("p","arXiv Robotics published no new batch on this date.","muted empty")]:selectedIssue.automated&&!cross?[]:[el("p","No matching papers.","muted empty")]));
+  $("papers").replaceChildren(...(groups.length?groups:selectedIssue.automated&&!cross?[]:[el("p","No matching papers.","muted empty")]));
+  const extra=$("supplemental");
+  const followup=cross?[]:(selectedIssue.supplemental??[]);
+  extra.hidden=!followup.length;
+  extra.replaceChildren(...(followup.length?[el("h2","Additional Deep Dives"),...followup.map(p=>renderCard(p,raw))]:[]));
   renderCompare(shown);
   renderCommunity(cross?[]:communityPapers(),cross?[]:(selectedIssue.additional??[]),raw);
   renderBatchIndex(cross?null:meta);
@@ -401,7 +409,7 @@ function selectNav(){
 function showIndex(){
   const old=location.hash.match(/^#paper-(\d{4}\.\d{4,5})$/);
   if(old && byId.has(old[1])){
-    location.replace(paperUrl(old[1],params.get("issue"),selectedTopic,params.get("q")));
+    location.replace(paperUrl(old[1],selectedIssue.key,selectedTopic,params.get("q")));
     return;
   }
   $("search").value=params.get("q")??"";
@@ -418,10 +426,7 @@ function showIndex(){
   getSnapshot().then(data=>{
     liveSnapshot=data;
     for(const day of [data?.latestBatch,...Object.keys(data?.editions??{})]){
-      if(validEdition(day)&&!descending.some(i=>i.batch===day))descending.push({key:"arxiv-"+day,batch:day,date:day,title:"Daily Papers",automated:true,papers:[]});
-    }
-    for(const day of data?.week?.noAnnouncements??[]){
-      if(validEdition(day)&&!descending.some(i=>i.key===day||i.date===day))descending.push({key:day,date:day,title:"No arXiv Batch",noAnnouncements:true,papers:[]});
+      if(validEdition(day)&&!descending.some(i=>i.batch===day))descending.push({key:batchKey(day),batch:day,date:day,title:"Daily Papers",automated:true,papers:[]});
     }
     descending.sort((a,b)=>b.date.localeCompare(a.date));
     const requested=findIssue(params.get("issue"));
@@ -434,14 +439,15 @@ function showIndex(){
 }
 function renderEditions(){
   const options=[], archive=[];
-  for(const issue of [...descending].sort((a,b)=>Number(Boolean(b.batch||b.noAnnouncements||b.curated))-Number(Boolean(a.batch||a.noAnnouncements||a.curated))||b.date.localeCompare(a.date))){
-    const option=el("option",issue.noAnnouncements?formatDate(issue.date)+" · No batch":editionName(issue));option.value=issue.key;options.push(option);
+  for(const issue of [...descending].sort((a,b)=>Number(Boolean(b.batch))-Number(Boolean(a.batch))||b.date.localeCompare(a.date))){
+    const option=el("option",editionName(issue));option.value=issue.key;options.push(option);
     const entry=a("",searchUrl({issue:issue.key}),"archive-entry");
     const edition=batchData(issue.batch);
     const count=issue.curated?issue.papers.length:Math.min(5,new Set([...issue.papers.map(p=>p.id),...(edition?.picks??[]).map(p=>p.id)]).size);
     const meta=infoFor(issue.batch);
-    const caption=issue.noAnnouncements?"No new papers":meta?.total?meta.total+" listed · "+count+" selected":count+(count===1?" paper":" papers");
-    entry.append(el("time",formatDate(issue.curated?issue.date:issue.batch??issue.date)),el("strong",titleOf(issue)),el("span",caption));
+    const caption=meta?.total?meta.total+" listed · "+count+" selected":count+(count===1?" paper":" papers");
+    if(issue.batch)entry.append(el("time",batchLabel(issue.batch)));
+    entry.append(el("strong",titleOf(issue)),el("span",caption));
     archive.push(entry);
   }
   $("issue").replaceChildren(...options);$("archive-list").replaceChildren(...archive);
@@ -504,7 +510,9 @@ function displayPapers(data,day){
 const validEdition = day => /^\d{4}-\d{2}-\d{2}$/.test(day??"");
 async function showPaper(){
   const body=$("paper-body");
-  $("back-to-digest").href=searchUrl({issue:params.get("issue"),topic:params.get("topic"),q:params.get("q")});
+  const requestedIssue=params.get("issue");
+  const matchingIssue=findIssue(requestedIssue);
+  $("back-to-digest").href=searchUrl({issue:matchingIssue?.key??requestedIssue,topic:params.get("topic"),q:params.get("q")});
   const id=params.get("id");
   if(!validId(id)){body.append(el("h1","Paper not found"));return;}
   let p=byId.get(id)?.p;
@@ -513,7 +521,7 @@ async function showPaper(){
     const snapshot=await getSnapshot();
     let listed=[...snapshotRows(snapshot),...(snapshot?.latestPapers??[]),
       ...[...(snapshot?.topics??[]),...(snapshot?.archivedTopics??[])].flatMap(t=>t.papers??[])].find(p=>p.id===id);
-    const requestedBatch=findIssue(params.get("issue"))?.batch??params.get("issue");
+    const requestedBatch=matchingIssue?.batch??requestedIssue?.replace(/^arxiv-/,"");
     if(!listed&&validEdition(requestedBatch)){
       const batch=await loadBatch(requestedBatch);
       listed=batch?.papers?.find(p=>p.id===id);
@@ -530,7 +538,7 @@ async function showPaper(){
   const head=el("header",null,"reader-header");
   head.append(el("h1",p.en));
   if(authors(p))head.append(el("p",authors(p),"authors"));
-  const date=p.first?formatDate(p.first):p.batch?"arXiv batch · "+formatDate(p.batch):formatDate(p.date);
+  const date=p.first?formatDate(p.first):p.batch?"arXiv batch · "+batchLabel(p.batch):formatDate(p.date);
   const facts=el("p",[date,data.revision?version(p)+" updated "+formatDate(data.revision):"",p.sourceDepth,
       Number.isInteger(p.upvotes)?"Robotica · "+p.upvotes+" upvotes":""].filter(Boolean).join(" · "),"muted");
   head.append(facts);
@@ -663,7 +671,7 @@ async function renderRadar(){
   radarDrawn=true;
   const status=$("radar-status"), dest=$("radar-topics");
   if(!data?.latestBatch){status.textContent="No batch available yet.";return;}
-  const asOf=formatDate(data.latestBatch);
+  const asOf=batchLabel(data.latestBatch);
   status.textContent=asOf+" · "+data.paperCount+" papers · "+data.batchCount+(data.batchCount===1?" batch":" batches")+
     (data.roboticaStatus==="live"?" · Robotica linked":data.roboticaStatus==="cached"?" · Robotica cached":"");
   const valid=t=>/^[\w-]+$/.test(t.id);
