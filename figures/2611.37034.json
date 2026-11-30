@@ -1,0 +1,10 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2611.37034v1/real-world-tasks-html.png",
+      "caption": "Figure 4",
+      "anchor": "S4.F4"
+    }
+  ]
+}

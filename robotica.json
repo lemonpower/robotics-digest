@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-11-29T12:16:44.127000+00:00",
+  "fetchedAt": "2026-11-30T20:14:51.712000+00:00",
   "papers": {
-    "2611.33144": {
-      "id": "2611.33144",
-      "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
-      "upvotes": 44,
-      "date": "2026-11-24"
+    "2611.35081": {
+      "id": "2611.35081",
+      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "upvotes": 105,
+      "date": "2026-11-25"
     },
     "2611.28732": {
       "id": "2611.28732",
       "title": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
-      "upvotes": 34,
+      "upvotes": 35,
       "date": "2026-11-25"
     },
-    "2611.34811": {
-      "id": "2611.34811",
-      "title": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction",
-      "upvotes": 23,
+    "2611.34043": {
+      "id": "2611.34043",
+      "title": "WISER-RL: A Wake-Sleep Learning Mechanism for Robot Reinforcement Learning from One Demonstration",
+      "upvotes": 28,
       "date": "2026-11-25"
     },
-    "2611.32649": {
-      "id": "2611.32649",
-      "title": "ICLWorld: Benchmarking In-Context Learning of Agents from Digital to Physical Worlds",
-      "upvotes": 21,
+    "2611.29912": {
+      "id": "2611.29912",
+      "title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "upvotes": 25,
       "date": "2026-11-24"
     },
-    "2611.33579": {
-      "id": "2611.33579",
-      "title": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
-      "upvotes": 20,
-      "date": "2026-11-25"
+    "2611.36564": {
+      "id": "2611.36564",
+      "title": "LEAP: Lean as Policy for Verifiable Robot Control",
+      "upvotes": 24,
+      "date": "2026-11-26"
     },
-    "2611.34347": {
-      "id": "2611.34347",
-      "title": "AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos",
-      "upvotes": 17,
-      "date": "2026-11-25"
+    "2611.37854": {
+      "id": "2611.37854",
+      "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+      "upvotes": 16,
+      "date": "2026-11-27"
     }
   }
 }

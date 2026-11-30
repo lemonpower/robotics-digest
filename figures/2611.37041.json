@@ -1,0 +1,20 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2611.37041v1/_teaser.png",
+      "caption": "Figure 1",
+      "anchor": "S0.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.37041v1/_data.png",
+      "caption": "Figure 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.37041v1/_agent.png",
+      "caption": "Figure 3",
+      "anchor": "S4.F3"
+    }
+  ]
+}

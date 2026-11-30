@@ -1,0 +1,95 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/eponax-framework.png",
+      "caption": "Figure 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/mvtok_details.png",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/pretrain_ppt_slide2.png",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/eponax-navsim-planning-3x2.png",
+      "caption": "Figure 6",
+      "anchor": "S5.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/camera-layout.png",
+      "caption": "Figure 7",
+      "anchor": "S5.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/Table_5.png",
+      "caption": "Figure 7",
+      "anchor": "S5.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/eponax-trajae-cosine-2x2.png",
+      "caption": "Figure 9",
+      "anchor": "S5.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/eponax-attention-2x2.png",
+      "caption": "Figure 9",
+      "anchor": "S5.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/x5.png",
+      "caption": "Figure S1",
+      "anchor": "Ax1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/x6.png",
+      "caption": "论文插图",
+      "anchor": "Ax1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/x7.png",
+      "caption": "论文插图",
+      "anchor": "Ax1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/x8.png",
+      "caption": "论文插图",
+      "anchor": "Ax1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/x9.png",
+      "caption": "论文插图",
+      "anchor": "Ax1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/x10.png",
+      "caption": "Figure S3",
+      "anchor": "Ax1.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/x11.png",
+      "caption": "Figure S4",
+      "anchor": "Ax1.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/epona_series_compressed.png",
+      "caption": "Figure S5",
+      "anchor": "Ax1.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/trajae_cos.png",
+      "caption": "Figure S6",
+      "anchor": "Ax1.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.35081v1/attention_cases.png",
+      "caption": "Figure S7",
+      "anchor": "Ax1.F7"
+    }
+  ]
+}

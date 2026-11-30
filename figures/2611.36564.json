@@ -1,0 +1,35 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2611.36564v1/harness.png",
+      "caption": "Figure 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36564v1/cup.png",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36564v1/real_rollout.png",
+      "caption": "Figure 5",
+      "anchor": "S5.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36564v1/robot_data.png",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36564v1/figs/marvin_strip.jpg",
+      "caption": "Figure 8",
+      "anchor": "S5.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36564v1/figs/marvin2_strip.jpg",
+      "caption": "Figure 8",
+      "anchor": "S5.F8"
+    }
+  ]
+}
