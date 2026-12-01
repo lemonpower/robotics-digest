@@ -323,3 +323,212 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-11-30",
+  "date": "2026-11-30",
+  "batch": "2026-11-30",
+  "title": "Compiled Robot Reasoning & Learning from Physical Feedback",
+  "curated": true,
+  "scope": "arXiv Robotics：143 条主分类新提交、34 条交叉收录、69 条版本替换；本期精读 5 篇主分类首发预印本，均已核对 v1 全文。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：PCW 把经过故障检验的规则留给执行时回退；COMPASS 把高层判断编译为动作段筛选规则。二者都不用在控制循环中反复查询大模型，但只有 PCW 显式复查并回退已完成的子目标。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：GroundedDream 用真机指标检验视频世界模型能否改善策略；COACT 把接触纳入参考和伙伴训练；VIRGO 检验仿真专家向机载视觉学生的迁移。三篇都依赖具体物理或视觉反馈，不应仅用外观或单一平均分判断。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：后续宜在相同低层策略下比较编译式控制与在线重规划，把部署前准备时间、执行时延、误回退率和真实任务成功率分开。世界模型也应同时检查任务事件预测和下游真机效果。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2611.36808",
+      "name": "PCW",
+      "en": "Predictive Code Worlds: Write the World First, Then Predict It, for Robot Code Agents",
+      "titleZh": "预测式代码世界：先写出任务世界，再检验动作结果",
+      "authors": [
+        "Ge Wang",
+        "Zhixin Mai",
+        "Zheng Sun",
+        "Mingkai Jia",
+        "Ziyue Zhu",
+        "Zhen Li"
+      ],
+      "org": "香港中文大学（深圳）、香港中文大学、香港科技大学、南开大学",
+      "track": "agentic",
+      "keywords": [
+        "Code-as-Policy",
+        "Failure Recovery",
+        "Programmatic World Models"
+      ],
+      "first": "2026-11-27",
+      "batch": "2026-11-30",
+      "summary": "PCW 让机器人程序在执行中用事先验证过的规则检查子目标，失效时回到最早失败的一步。80 项 LIBERO-Pro 仿真任务中，同用 Qwen3.8-Flash 并启用自改进时，89.4% 对 ASPIRE 的 63.8%。",
+      "cardSummary": "PCW 让机器人程序在执行中用事先验证过的规则检查子目标，失效时回到最早失败的一步。80 项 LIBERO-Pro 仿真任务中，同用 Qwen3.8-Flash 并启用自改进时，89.4% 对 ASPIRE 的 63.8%。",
+      "abstractZh": "直接把分割、深度和框交给智能体，程序容易缺少明确的状态与成功条件。论文让同一个智能体先写可执行的任务模型，再写策略；它自行提出的检查不能直接接管执行，先在开发回合中接受针对性故障检验。",
+      "why": "机器人即使刚确认抽屉已打开，也可能在转身拿碗后面对被推回的抽屉。如果程序只记进度，不重新看物理状态，就可能把碗放到抽屉外。",
+      "method": "代码世界把观测转成命名事实、定义动作效果和目标；技能先依托这些事实开发。开发时用故障注入收集检查器的真假标签，达标的判定才有资格在运行时触发回退。机器人会重查已完成子目标，并从最早失效处重新执行；评测执行阶段不用再次查询语言模型。这是可执行规则模型，不是视频生成式世界模型。",
+      "result": "LIBERO-Pro 80 项任务，每项 50 个留出种子：同模型带自改进为 89.4% 对 ASPIRE 63.8%。关掉自改进后，原始感知接口 49.4%，加入代码世界 78.2%，再加预测检查达到 83.4%。六项配对扰动测试中，已确认子目标被撤销时，只有代码世界为 11%，完整 PCW 为 29%；把相同程序的预测在执行时关掉则为 14%。Robosuite 和 BEHAVIOR-1K 带自改进分别为 95.1% 和 96.0%，也是仿真。",
+      "caveat": "人工注入的失效模式和可从传感器观察到的子目标限定了检查器能验证什么。撤销子目标条件下即使改进也只有 29%；没有真机结果。下一步应以未知扰动和感知失误检验误回退及恢复代价。",
+      "metric": "同模型 LIBERO-Pro 仿真：89.4% vs 63.8%",
+      "picture": "https://arxiv.org/html/2611.36808v1/fig_method_v10.png",
+      "caption": "原文图 2：故障注入先验证检查器；执行时只有通过验证的失败判定才能触发回退。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2611.37941",
+      "name": "COMPASS",
+      "en": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+      "titleZh": "COMPASS：用编译式任务场连接智能体推理与灵巧策略",
+      "authors": [
+        "Xiaoshen Han",
+        "Jiahang Cao",
+        "Xinghang Li",
+        "Tao Kong",
+        "Hang Lai",
+        "Weinan Zhang"
+      ],
+      "org": "上海交通大学、小米机器人",
+      "track": "agentic",
+      "keywords": [
+        "Compiled Task Fields",
+        "Bimanual Manipulation",
+        "Closed-Loop Control"
+      ],
+      "first": "2026-11-27",
+      "batch": "2026-11-30",
+      "summary": "COMPASS 把视觉语言智能体的决策写入任务场，执行时筛选或纠正冻结策略的动作段。双 ARX X5 真机四项任务各 15 个布局，平均成功率从 6.7% 升至 76.7%。",
+      "cardSummary": "COMPASS 把视觉语言智能体的决策写入任务场，执行时筛选或纠正冻结策略的动作段。双 ARX X5 真机四项任务各 15 个布局，平均成功率从 6.7% 升至 76.7%。",
+      "abstractZh": "在线逐段询问大模型往往使机器人等待，而底层策略虽擅长接触动作，却可能选错目标、顺序或数量。COMPASS 尝试在开始前完成高层判断，在控制时保留策略的局部反应能力。",
+      "why": "机器人会抓物体，却可能把相似干扰物当作正确拼图块；让同一个大模型逐动作接管也可能因延迟而无法完成长任务。",
+      "method": "智能体由初始图像和指令编译带阶段状态的任务势场：吸引正确目标、避开干扰，并为接触操作划定工作区。执行时检查冻结策略提出的动作段；进展合适则保留，偏离则用场纠正，在目标附近将控制交还策略。运行时不发起智能体查询，因此有动作级闭环，但没有在线高层重规划。",
+      "result": "双 ARX X5，装箱、耳机入盒、水果计数、拼图，各 15 个随机测试布局，含已见和未见的目标组合。完整方法 46/60（76.7%），冻结策略单独 4/60（6.7%）。拼图为 11/15，没有对照超过 2/15。耳机入盒中只按路点引导为 1/15，完整任务场为 11/15；逐段在线智能体在 20 分钟限额下为 0/60。拼图默认智能体编译平均 339±55 秒，不计作控制循环延迟。",
+      "caveat": "任务场依赖初始布局；物体被大幅挪动时需要重新编译，自动触发还没验证。分割和单目深度误差会影响目标位置。下一步应把编译等待算进总时间，并做意外扰动下的在线重编译对照。",
+      "metric": "四项真机双臂任务：76.7% vs 6.7%",
+      "picture": "https://arxiv.org/html/2611.37941v1/figure2-puzzle-overview-v23.png",
+      "caption": "原文图 2：任务场在运行中选择、纠正动作段，到目标附近由原策略处理接触。",
+      "sourceDepth": "Reviewed paper",
+      "project": "https://compass-field.github.io/"
+    },
+    {
+      "id": "2611.36926",
+      "name": "GroundedDream",
+      "en": "GroundedDream: Aligning Physical Dynamics in World Models for Policy Optimization",
+      "titleZh": "GroundedDream：对齐世界模型物理动力学以优化策略",
+      "authors": [
+        "Hui Liu",
+        "Fangqi Zhu",
+        "Junhao Li",
+        "Xiaoyi Pang",
+        "Huang Jiarui",
+        "Zhuo Han",
+        "Yue Lin",
+        "Ying Chen",
+        "Hongrui Yin",
+        "Xuanzhi Feng",
+        "Jie Zhang",
+        "Song Guo"
+      ],
+      "org": "香港科技大学",
+      "track": "rl",
+      "keywords": [
+        "Model-Based RL",
+        "Video World Models",
+        "Physical Dynamics Alignment"
+      ],
+      "first": "2026-11-27",
+      "batch": "2026-11-30",
+      "summary": "GroundedDream 对齐多段动作视频的潜在动力学，再在模型内优化策略。AgileX 双臂四项真机任务各 50 次，平均成功率 51%，未对齐模型内 RL 为 39%，初始监督策略为 31%。",
+      "cardSummary": "GroundedDream 对齐多段动作视频的潜在动力学，再在模型内优化策略。AgileX 双臂四项真机任务各 50 次，平均成功率 51%，未对齐模型内 RL 为 39%，初始监督策略为 31%。",
+      "abstractZh": "视频看起来真实并不保证动作后果正确；夹爪抓空仍可能生成物体被带走的画面。作者以跨动作段的动力学一致性作为世界模型训练信号，再用真实执行检验在想象中优化出的策略。",
+      "why": "像素级去噪偏重占画面较大的视觉细节，接触状态变化可能只占很小区域。逐段优化也无法约束前一段的错误沿后续片段积累。",
+      "method": "在初始图像、动作和指令一致的条件下，用冻结 V-JEPA 2 提取潜在轨迹。可微条件 critic 用 Wasserstein 目标区分真实与生成的多段轨迹，共同对齐各段；逐段流匹配保留画面质量。对齐模型作为想象环境评估 WAM/VLA，并训练策略。与 SuperMimic 的相似点是重视动力学预测；这里可微 critic 主要训练视频世界模型，并非 SuperMimic 的直接复现或后续。",
+      "result": "LIBERO 等受控实验评价预测与闭环策略表现。预测对照：未对齐 0.791 AUROC、物体中心误差 8.06 px；配对特征回归 0.813、7.23 px；完整 PDA 0.849、5.47 px。AgileX 双臂的世界模型用 80 条真机交互轨迹训练；扶瓶、抓笔、叠杯、插试管，每条件每项 50 次，平均 51% 对未对齐 RL 39%、初始 SFT 31%。其中抓笔为 30/50、20/50、13/50。Spatial 默认模型训练用 8 张 H100，墙钟约 1–2 天，不是策略训练时间或环境交互步数。",
+      "caveat": "真机仍是一个平台和四项任务，完整系统均值只有 51%。外推到未见形态、接触机制和长任务仍需验证；可优先测试想象模型是否保留不同策略的排序，以及优化后是否利用了想象环境的漏洞。",
+      "metric": "四项真机：51% vs 未对齐 RL 39% vs SFT 31%",
+      "picture": "https://arxiv.org/html/2611.36926v1/method.png",
+      "caption": "原文图 2：在匹配动作条件下对齐多段潜在轨迹，再用世界模型评测与优化策略。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2611.35808",
+      "name": "COACT",
+      "en": "COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking",
+      "titleZh": "COACT：用接触引导的运动跟踪学习人形机器人协作搬运",
+      "authors": [
+        "Yibo Xia",
+        "Rui Li",
+        "RongSheng Qu",
+        "Weixin Li",
+        "Yunhong Wang"
+      ],
+      "org": "北京航空航天大学、中关村学院（原文列 Zhongguancun Academy）",
+      "track": "rl",
+      "keywords": [
+        "Humanoid Control",
+        "Contact-Guided Tracking",
+        "Human–Robot Collaboration",
+        "Sim-to-Real"
+      ],
+      "first": "2026-11-26",
+      "batch": "2026-11-30",
+      "summary": "COACT 让同一策略从未接触状态学会抬起、搬运、放下和松手。Unitree G1 与三名人类搭档在 7 个物体、12 条动作序列上完成 92/120 次；仿真大幅扰动仍明显影响成功率。",
+      "cardSummary": "COACT 让同一策略从未接触状态学会抬起、搬运、放下和松手。Unitree G1 与三名人类搭档在 7 个物体、12 条动作序列上完成 92/120 次；仿真大幅扰动仍明显影响成功率。",
+      "abstractZh": "从人—物—人的动捕数据中，仅模仿姿态无法保证双手贴住物体。方法同时改进参考运动和训练搭档的模拟方式，让人形机器人在共享物体的动力学反馈下学习完整搬运。",
+      "why": "在许多协作设定中，测试开始时已经抓好物体，绕开了真正困难的接触建立、松手和协调。本文要求从无预接触状态开始，且不手写抬、搬、放的策略切换。",
+      "method": "把 CORE4D 真人协作动作经 OmniRetarget 重定向到 29 自由度 G1，再用多尺度接触奖励与身体分部穿透约束精修轨迹。Isaac Lab 中的物理搭档根据接触与物体动态施力，与人形策略通过共享载荷耦合；以 PPO 训练跟踪控制，训练和真机策略控制频率均为 50 Hz。不是 SuperMimic 的直接后续。",
+      "result": "50 条训练参考和由 12 条参考构建的扰动集（平移 0.2 m、偏航 ±45°），每轨迹 3 种子、每种子 512 并行环境。完整 Carry SR：83.86%／46.78%；无搭档 56.37%／6.01%；只换参考来源、用 OmniRetarget 为 75.38%／36.25%。真机用 VIVE 外部追踪，三名人类搭档、7 物体、12 序列各 10 次，成功 92/120。教师、学生各训练 20,000 迭代，分别用 4 张和 2 张 RTX 4090，每卡 4,096 环境、每次更新 24 步；这里不把迭代数写成总交互步数或 GPU 小时。",
+      "caveat": "仿真扰动是已演示参考的变形，不等于全新任务或物体类别；真机搭档执行示范中的角色，并依赖外部物体与骨盆跟踪，没有同口径真机基线。后续可验证机载感知和搭档意图改变时的表现。",
+      "metric": "G1 真机：92/120；扰动仿真 46.78% vs 无搭档 6.01%",
+      "picture": "https://arxiv.org/html/2611.35808v1/teaser.png",
+      "caption": "原文图 1：真机从未接触开始完成抬、搬、放和释放，并展示不同物体与载荷。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2611.35328",
+      "name": "VIRGO",
+      "en": "VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction",
+      "titleZh": "VIRGO：用统一视觉运动策略实现人形机器人全身交互",
+      "authors": [
+        "Jinxian Zhou",
+        "Lin Wu",
+        "Xiangyu Huang",
+        "Yifan Sun",
+        "Siyuan Li",
+        "Peiqi Yu",
+        "Ziyu Xu",
+        "Changliu Liu"
+      ],
+      "org": "卡内基梅隆大学、格拉斯哥大学",
+      "track": "rl",
+      "keywords": [
+        "Humanoid Motion Tracking",
+        "Sim-to-Real",
+        "DAgger",
+        "Visuomotor Policies"
+      ],
+      "first": "2026-11-25",
+      "batch": "2026-11-30",
+      "summary": "VIRGO 把多组状态型 RL 专家蒸馏成一套用第一视角点云的策略。30 条留出物体交互参考的仿真平均轨迹完成比例 0.828，同架构离线 BC 为 0.259；真机为零样本演示。",
+      "cardSummary": "VIRGO 把多组状态型 RL 专家蒸馏成一套用第一视角点云的策略。30 条留出物体交互参考的仿真平均轨迹完成比例 0.828，同架构离线 BC 为 0.259；真机为零样本演示。",
+      "abstractZh": "纯运动跟踪器可能准确模仿身体，却不看正在移动的物体。VIRGO 依靠人类示范训练仿真专家，再蒸馏到一个利用视觉反馈的扩散策略，不需要遥操作机器人数据。",
+      "why": "条件参考负责说清要做什么；执行时仍需要感知身体和物体的相对偏差。论文研究如何在不丢失多类动作的同时，把有特权状态的专家能力迁移给只读机载感知的学生。",
+      "method": "将人类动捕重定向为机器人参考，训练按动作族组织的 PPO 跟踪专家；混合行为克隆与 DAgger，在学生实际访问的状态补教师动作。统一扩散学生以参考、本体感知和分割后的第一视角点云为输入；部署用同一冻结策略跟踪动捕或视频重建的参考。此工作不是 SuperMimic 的直接后续。",
+      "result": "Isaac Sim / G1：物体交互 40 条已见和 30 条留出参考，攀爬 10/7、坐下 7/4。留出物体平均轨迹完成比例 0.828，对 SONIC 0.365、OmniRetarget 0.269、同架构离线 BC 0.259；特权专家为 0.848，且本文物体位置误差 17.35 cm，高于离线 BC 的 13.55 cm，不能只看完成比例。已见物体任务保留轨迹扰动时进度 0.849，去掉降至 0.521。专家使用 RTX 3090 共 64 GPU 小时；视觉蒸馏一张 RTX A4000 加一张 RTX A6000，墙钟 24 小时、合计 48 GPU 小时。",
+      "caveat": "0.828 是轨迹完成比例，不是成功率。真实 G1 展示零样本跟踪，不把展示换算成整队列成功率；大偏差需要换交互方式时可能不能恢复。下一步可用真机固定留出场景和明确终止指标，区分仅跟完轨迹与完成物理任务。",
+      "metric": "留出物体仿真：完成比例 0.828 vs 离线 BC 0.259",
+      "picture": "https://arxiv.org/html/2611.35328v1/Fig2_pipeline_v20.png",
+      "caption": "原文图 2：按动作族训练仿真专家，再通过混合 BC 与 DAgger 蒸馏为视觉学生。",
+      "sourceDepth": "Reviewed paper",
+      "project": "https://virgo-humanoid.github.io/"
+    }
+  ]
+});
