@@ -1,0 +1,110 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/intro_comparison_cropped.png",
+      "caption": "Figure 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/overview.png",
+      "caption": "Figure 3",
+      "anchor": "S2.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/goat_v7.6_object_memory_compact.png",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/02_map_callouts.png",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/ablation_cases_v40_editable.png",
+      "caption": "Figure 6",
+      "anchor": "S5.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/r2r_00000.png",
+      "caption": "Figure S1",
+      "anchor": "A5.F1.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/rxr_00152.png",
+      "caption": "Figure S2",
+      "anchor": "A5.F2.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/mp3d_0002.png",
+      "caption": "Figure S3",
+      "anchor": "A5.F3.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/hm3dv2_0607.png",
+      "caption": "Figure S4",
+      "anchor": "A5.F4.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/goat-bench_zt1r.png",
+      "caption": "Figure S5",
+      "anchor": "A5.F5.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/hmeqa_0461.png",
+      "caption": "Figure S6",
+      "anchor": "A5.F6.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/mthm3d_0005.png",
+      "caption": "Figure S7",
+      "anchor": "A5.F7.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/express_0020.png",
+      "caption": "Figure S8",
+      "anchor": "A5.F8.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/ai2thor_03012.png",
+      "caption": "Figure S9",
+      "anchor": "A5.F9.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/procthor_000.png",
+      "caption": "Figure S10",
+      "anchor": "A5.F10.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/embodiedeval_0042.png",
+      "caption": "Figure S11",
+      "anchor": "A5.F11.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/ai2thor_03000.png",
+      "caption": "Figure S12",
+      "anchor": "A5.F12.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/ai2thor_05535.png",
+      "caption": "Figure S13",
+      "anchor": "A5.F13.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/hmeqa_0296.png",
+      "caption": "Figure S14",
+      "anchor": "A5.F14.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/mthm3d_0012.png",
+      "caption": "Figure S15",
+      "anchor": "A5.F15.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39655v1/rxr_01853.png",
+      "caption": "Figure S16",
+      "anchor": "A5.F16.fig1"
+    }
+  ]
+}

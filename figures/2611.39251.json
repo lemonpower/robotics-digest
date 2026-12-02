@@ -1,0 +1,1410 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/highlight/air_strip.png",
+      "caption": "Figure 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/highlight/water_strip.jpg",
+      "caption": "Figure 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/schema/asm_rope.jpg",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/schema/asm_cards.jpg",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/sim/sim10_rope.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/sim/sim10_shoelace.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/sim/sim10_shirt.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/sim/sim10_cards.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/sim/sim10_foldplane.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/sim/sim10_box.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/sim/sim10_water.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/sim/sim10_pipette.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/sim/sim10_plane.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/sim/sim10_harp.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/sim/sim10_bread.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/sim/sim10_snow.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/highlight/gas_0.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/highlight/gas_1.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/highlight/gas_2.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/highlight/snow_0.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/highlight/snow_1.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/highlight/snow_2.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/highlight/cards_0.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/highlight/cards_1.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/highlight/cards_2.jpg",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/shoelace_human.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/shoelace_sim0.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/shoelace_real0.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/shoelace_sim1.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/shoelace_real1.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/shoelace_sim2.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/shoelace_real2.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/tshirt_human.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/tshirt_sim0.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/tshirt_real0.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/tshirt_sim1.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/tshirt_real1.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/tshirt_sim2.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/tshirt_real2.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/box_human.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/box_sim0.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/box_real0.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/box_sim1.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/box_real1.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/box_sim2.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/box_real2.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/air_human.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/air_sim0.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/air_real0.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/air_sim1.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/air_real1.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/air_sim2.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/r2s2r/air_real2.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/fig6-work-area-closer.png",
+      "caption": "Figure 6",
+      "anchor": "A8.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_human0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_human1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_human2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_human3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_human4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_human5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_human6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_sim0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_sim1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_sim2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_sim3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_sim4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_sim5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_sim6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_real0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_real1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_real2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_real3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_real4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_real5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/rope_real6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_human0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_human1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_human2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_human3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_human4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_human5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_human6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_sim0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_sim1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_sim2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_sim3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_sim4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_sim5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_sim6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_real0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_real1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_real2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_real3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_real4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_real5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/shoelace_real6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_human0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_human1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_human2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_human3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_human4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_human5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_human6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_sim0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_sim1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_sim2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_sim3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_sim4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_sim5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_sim6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_real0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_real1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_real2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_real3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_real4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_real5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/tshirt_real6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_human0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_human1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_human2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_human3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_human4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_human5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_human6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_sim0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_sim1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_sim2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_sim3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_sim4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_sim5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_sim6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_real0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_real1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_real2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_real3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_real4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_real5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/cards_real6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_human0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_human1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_human2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_human3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_human4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_human5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_human6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_sim0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_sim1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_sim2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_sim3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_sim4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_sim5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_sim6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_real0.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_real1.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_real2.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_real3.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_real4.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_real5.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/paper_real6.jpg",
+      "caption": "Figure 7",
+      "anchor": "A9.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_human0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_human1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_human2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_human3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_human4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_human5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_human6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_sim0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_sim1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_sim2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_sim3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_sim4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_sim5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_sim6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_real0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_real1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_real2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_real3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_real4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_real5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/box_real6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_human0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_human1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_human2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_human3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_human4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_human5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_human6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_sim0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_sim1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_sim2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_sim3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_sim4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_sim5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_sim6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_real0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_real1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_real2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_real3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_real4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_real5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/pipette_real6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_human0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_human1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_human2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_human3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_human4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_human5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_human6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_sim0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_sim1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_sim2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_sim3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_sim4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_sim5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_sim6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_real0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_real1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_real2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_real3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_real4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_real5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/bread_real6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_human0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_human1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_human2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_human3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_human4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_human5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_human6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_sim0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_sim1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_sim2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_sim3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_sim4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_sim5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_sim6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_real0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_real1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_real2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_real3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_real4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_real5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/snow_real6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_human0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_human1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_human2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_human3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_human4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_human5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_human6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_sim0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_sim1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_sim2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_sim3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_sim4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_sim5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_sim6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_real0.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_real1.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_real2.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_real3.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_real4.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_real5.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/h2s2r/air_real6.jpg",
+      "caption": "Figure 8",
+      "anchor": "A9.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/fig9-five-cloth-frames.png",
+      "caption": "Figure 9",
+      "anchor": "A9.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p1_0.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p1_1.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p1_2.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p1_3.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p1_4.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p1_5.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p1_6.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p1_7.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p2_0.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p2_1.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p2_2.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p2_3.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p2_4.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p2_5.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p2_6.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.39251v1/figures/supp/pose/p2_7.jpg",
+      "caption": "Figure 10",
+      "anchor": "A9.F10"
+    }
+  ]
+}

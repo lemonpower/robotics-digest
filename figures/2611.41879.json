@@ -1,0 +1,20 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2611.41879v1/DNA.png",
+      "caption": "Fig. 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.41879v1/adaptive_perception.png",
+      "caption": "Fig. 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.41879v1/skill_tool_evolution.png",
+      "caption": "Fig. 5",
+      "anchor": "S4.F5"
+    }
+  ]
+}

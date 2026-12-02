@@ -1,0 +1,35 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2611.41434v1/abstract.png",
+      "caption": "Figure 1",
+      "anchor": "S0.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.41434v1/red_blue_runtime_attack_generation.png",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.41434v1/AgentDoG-Family.png",
+      "caption": "Figure 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.41434v1/agentdog-step-pipeline.png",
+      "caption": "Figure 15",
+      "anchor": "S4.F15"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.41434v1/AgentDoG_Duet_Harness_Evolution_Editable_Corgi_v2.png",
+      "caption": "Figure 18",
+      "anchor": "S5.F18"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.41434v1/AgentDoG_Duet_Policy_Evolution_v4_corgi.png",
+      "caption": "Figure 19",
+      "anchor": "S5.F19"
+    }
+  ]
+}

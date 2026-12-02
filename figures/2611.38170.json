@@ -1,0 +1,345 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/fig02-rt2c-architecture.png",
+      "caption": "Figure 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/fig03-execution-timeline.png",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/fig04-dexterous-manipulation-tasks.png",
+      "caption": "Figure 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-blueberry-success-01.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-blueberry-success-02.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-blueberry-success-03.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-blueberry-success-04.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-blueberry-success-05.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bread-success-01.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bread-success-02.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bread-success-03.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bread-success-04.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bread-success-05.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-spray-success-01.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-spray-success-02.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-spray-success-03.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-spray-success-04.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-spray-success-05.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-slime-success-01.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-slime-success-02.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-slime-success-03.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-slime-success-04.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-slime-success-05.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-dropper-success-01.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-dropper-success-02.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-dropper-success-03.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-dropper-success-04.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-dropper-success-05.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-card-success-01.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-card-success-02.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-card-success-03.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-card-success-04.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-card-success-05.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-trash-success-01.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-trash-success-02.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-trash-success-03.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-trash-success-04.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-trash-success-05.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bottle-cap-success-01.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bottle-cap-success-02.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bottle-cap-success-03.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bottle-cap-success-04.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bottle-cap-success-05.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bulb-success-01.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bulb-success-02.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bulb-success-03.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bulb-success-04.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-bulb-success-05.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-container-success-01.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-container-success-02.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-container-success-03.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-container-success-04.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/success/fig05-container-success-05.jpg",
+      "caption": "Figure 5",
+      "anchor": "A2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-trash-failure-01.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-trash-failure-02.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-trash-failure-03.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-container-failure-01.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-container-failure-02.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-container-failure-03.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-card-failure-01.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-card-failure-02.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-card-failure-03.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-slime-failure-01.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-slime-failure-02.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-slime-failure-03.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-bottle-cap-failure-01.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-bottle-cap-failure-02.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.38170v1/sec/appendix/figures/failure/fig06-bottle-cap-failure-03.jpg",
+      "caption": "论文插图",
+      "anchor": "A2.F6"
+    }
+  ]
+}

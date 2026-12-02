@@ -1,0 +1,25 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2611.36464v1/Figure2.png",
+      "caption": "Figure 1",
+      "anchor": "S0.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36464v1/Figure3.png",
+      "caption": "Figure 2",
+      "anchor": "S4.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36464v1/Figure4.png",
+      "caption": "Figure 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36464v1/error_analysis_example.png",
+      "caption": "Figure S1",
+      "anchor": "A4.F1"
+    }
+  ]
+}
