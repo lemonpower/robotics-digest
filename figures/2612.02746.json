@@ -1,0 +1,55 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.02746v1/task-replication.png",
+      "caption": "Figure 2",
+      "anchor": "S5.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02746v1/figures/variance.png",
+      "caption": "Figure 3",
+      "anchor": "S6.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02746v1/figures/agespectrum.png",
+      "caption": "Figure 4",
+      "anchor": "S6.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02746v1/figures/envsteps.png",
+      "caption": "Figure 5",
+      "anchor": "S6.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02746v1/figures/gapscaling.png",
+      "caption": "Figure 6",
+      "anchor": "S6.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02746v1/figures/passes.png",
+      "caption": "Figure 7",
+      "anchor": "S6.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02746v1/figures/curve.png",
+      "caption": "Figure 8",
+      "anchor": "A4.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02746v1/figures/biasanatomy.png",
+      "caption": "Figure 9",
+      "anchor": "A4.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02746v1/figures/traj.png",
+      "caption": "Figure 10",
+      "anchor": "A4.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02746v1/figures/regime.png",
+      "caption": "Figure 11",
+      "anchor": "A5.F11"
+    }
+  ]
+}

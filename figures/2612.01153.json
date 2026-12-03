@@ -1,0 +1,225 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/illustration.png",
+      "caption": "Figure 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/VIMC_method_overview_v1.png",
+      "caption": "Figure 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/fig3_update_latency.png",
+      "caption": "论文插图",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/six_games.png",
+      "caption": "Figure 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/minigrid/0.png",
+      "caption": "论文插图",
+      "anchor": "A7.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/minigrid/1.png",
+      "caption": "论文插图",
+      "anchor": "A7.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/minigrid/2.png",
+      "caption": "论文插图",
+      "anchor": "A7.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/minigrid/3.png",
+      "caption": "论文插图",
+      "anchor": "A7.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/cleaner/0.png",
+      "caption": "论文插图",
+      "anchor": "A7.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/cleaner/3.png",
+      "caption": "论文插图",
+      "anchor": "A7.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/cleaner/5.png",
+      "caption": "论文插图",
+      "anchor": "A7.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/cleaner/8.png",
+      "caption": "论文插图",
+      "anchor": "A7.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/cleaner/10.png",
+      "caption": "论文插图",
+      "anchor": "A7.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/cleaner/13.png",
+      "caption": "论文插图",
+      "anchor": "A7.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/tetris/0.png",
+      "caption": "论文插图",
+      "anchor": "A7.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/tetris/5.png",
+      "caption": "论文插图",
+      "anchor": "A7.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/tetris/9.png",
+      "caption": "论文插图",
+      "anchor": "A7.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/tetris/14.png",
+      "caption": "论文插图",
+      "anchor": "A7.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/tetris/18.png",
+      "caption": "论文插图",
+      "anchor": "A7.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/tetris/23.png",
+      "caption": "论文插图",
+      "anchor": "A7.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/minesweeper/0.png",
+      "caption": "论文插图",
+      "anchor": "A7.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/minesweeper/4.png",
+      "caption": "论文插图",
+      "anchor": "A7.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/minesweeper/8.png",
+      "caption": "论文插图",
+      "anchor": "A7.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/minesweeper/13.png",
+      "caption": "论文插图",
+      "anchor": "A7.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/minesweeper/17.png",
+      "caption": "论文插图",
+      "anchor": "A7.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/minesweeper/21.png",
+      "caption": "论文插图",
+      "anchor": "A7.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/maze/0.png",
+      "caption": "论文插图",
+      "anchor": "A7.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/maze/9.png",
+      "caption": "论文插图",
+      "anchor": "A7.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/maze/18.png",
+      "caption": "论文插图",
+      "anchor": "A7.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/maze/28.png",
+      "caption": "论文插图",
+      "anchor": "A7.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/maze/37.png",
+      "caption": "论文插图",
+      "anchor": "A7.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/maze/46.png",
+      "caption": "论文插图",
+      "anchor": "A7.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/pac_man/0.png",
+      "caption": "论文插图",
+      "anchor": "A7.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/pac_man/39.png",
+      "caption": "论文插图",
+      "anchor": "A7.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/pac_man/77.png",
+      "caption": "论文插图",
+      "anchor": "A7.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/pac_man/116.png",
+      "caption": "论文插图",
+      "anchor": "A7.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/pac_man/154.png",
+      "caption": "论文插图",
+      "anchor": "A7.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/pac_man/193.png",
+      "caption": "论文插图",
+      "anchor": "A7.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/donkey/0.jpg",
+      "caption": "论文插图",
+      "anchor": "A7.F13"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/donkey/39.jpg",
+      "caption": "论文插图",
+      "anchor": "A7.F13"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/donkey/78.jpg",
+      "caption": "论文插图",
+      "anchor": "A7.F13"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/donkey/117.jpg",
+      "caption": "论文插图",
+      "anchor": "A7.F13"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/donkey/156.jpg",
+      "caption": "论文插图",
+      "anchor": "A7.F13"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.01153v1/figs/case_studies/donkey/195.jpg",
+      "caption": "论文插图",
+      "anchor": "A7.F13"
+    }
+  ]
+}

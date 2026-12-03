@@ -1,0 +1,60 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.04362v1/gallery.png",
+      "caption": "Figure 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.04362v1/drift.png",
+      "caption": "Figure 3",
+      "anchor": "S2.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.04362v1/evaluation-pipeline.png",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.04362v1/embodiverse-100.png",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.04362v1/interaction-strategies.png",
+      "caption": "Figure 8",
+      "anchor": "S4.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.04362v1/locomotion-cases.png",
+      "caption": "Figure 8",
+      "anchor": "S4.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.04362v1/dexterity-overview.png",
+      "caption": "Figure 10",
+      "anchor": "S4.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.04362v1/embodiment-adaptation.png",
+      "caption": "Figure 11",
+      "anchor": "S4.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.04362v1/interactive-perception.png",
+      "caption": "Figure 12",
+      "anchor": "S4.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.04362v1/experiment_four_panels.png",
+      "caption": "Figure 13",
+      "anchor": "S4.F13"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.04362v1/physical-grounding-cases.png",
+      "caption": "Figure 14",
+      "anchor": "S4.F16"
+    }
+  ]
+}

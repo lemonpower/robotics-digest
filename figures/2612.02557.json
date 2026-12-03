@@ -1,0 +1,60 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.02557v1/neso-training-overview.png",
+      "caption": "Figure 1",
+      "anchor": "S0.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02557v1/robot-policy-comparison.png",
+      "caption": "Figure 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02557v1/training-pipeline.png",
+      "caption": "Figure 3",
+      "anchor": "S2.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02557v1/realrobot_category_fit_selection.png",
+      "caption": "Figure 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02557v1/dojo_fullsuccess.png",
+      "caption": "Figure 6",
+      "anchor": "S3.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02557v1/robodojo_reasoning_abcd.png",
+      "caption": "Figure 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02557v1/libero_enhance_overview.png",
+      "caption": "Figure 10",
+      "anchor": "A4.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02557v1/libero_kitchen_3tasks_long.png",
+      "caption": "Figure 11",
+      "anchor": "A5.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02557v1/dojo_raw_3tasks_long.png",
+      "caption": "Figure 12",
+      "anchor": "A5.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02557v1/dojo_depth_3tasks_long.png",
+      "caption": "Figure 13",
+      "anchor": "A5.F13"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02557v1/openarm_3new_tasks_long.png",
+      "caption": "Figure 14",
+      "anchor": "A5.F14"
+    }
+  ]
+}

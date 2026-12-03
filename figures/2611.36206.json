@@ -1,0 +1,195 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/asset_boundaries.png",
+      "caption": "Figure 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/data_construction_pipeline_editable.png",
+      "caption": "Figure 3",
+      "anchor": "S2.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/editing_task_compact.png",
+      "caption": "Figure 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-indoor-026/reference.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-indoor-026/astra.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-indoor-026/sol.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-indoor-026/glm.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-indoor-026/kimi.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-indoor-026/opus.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-indoor-026/deepseek.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-indoor-026/qwen.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-outdoor-015/reference.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-outdoor-015/astra.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-outdoor-015/sol.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-outdoor-015/glm.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-outdoor-015/kimi.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-outdoor-015/opus.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-outdoor-015/deepseek.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/task1-outdoor-015/qwen.jpg",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/memory.png",
+      "caption": "Figure 9",
+      "anchor": "A1.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/01_barber_shop_front.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/02_traditional_hall_front_right.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/03_classroom_front.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/04_office_front_high.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/012_urban_street.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/10_clothing_store_front.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/11_warehouse_front.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/12_hospital_ward_front.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/05_landscaped_garden_front.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/06_fantasy_village_front_right.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/07_playground_front_left.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/08_outdoor_restaurant_front_left.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/13_farm_front.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/14_grassland_camping_front.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/15_train_station_front.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix/datasets/017_subway_station.jpg",
+      "caption": "Figure 10",
+      "anchor": "A2.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/more_trajectories.png",
+      "caption": "Figure 11",
+      "anchor": "A3.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2611.36206v1/fig/appendix_physical.png",
+      "caption": "Figure 12",
+      "anchor": "A3.F12"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_follow_1.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_follow_3.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_follow_4.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_tl_turn.jpg",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/head_robot.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/head_front.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/head_side.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_follow_1.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_follow_2.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_follow_3.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_follow_4.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_follow_2.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_cond_1.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_cond_2.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_cond_3.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_cond_4.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_cond_1.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_cond_2.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_cond_3.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_cond_4.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_bin_1.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_bin_2.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_bin_3.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_bin_4.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_bin_1.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_bin_2.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_bin_3.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_bin_4.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_reflex_1.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_reflex_2.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_reflex_3.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_reflex_4.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_turn_1.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_turn_2.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_turn_3.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_turn_4.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_thermal_1.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_thermal_2.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_thermal_3.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/trial_thermal_4.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_thermal_1.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_thermal_2.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_thermal_3.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.02952v1/figures/rv_thermal_4.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S3.F5"
+    }
+  ]
+}

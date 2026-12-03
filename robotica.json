@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-12-02T04:19:30.084000+00:00",
+  "fetchedAt": "2026-12-03T08:16:36.182000+00:00",
   "papers": {
-    "2611.36464": {
-      "id": "2611.36464",
-      "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
-      "upvotes": 83,
+    "2612.02557": {
+      "id": "2612.02557",
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "upvotes": 35,
+      "date": "2026-12-01"
+    },
+    "2611.40699": {
+      "id": "2611.40699",
+      "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+      "upvotes": 32,
+      "date": "2026-11-30"
+    },
+    "2611.36206": {
+      "id": "2611.36206",
+      "title": "ReWorldBench: Evaluating Code-Based Reconstruction and Editing of Realistic 3D Scenes",
+      "upvotes": 20,
       "date": "2026-11-26"
     },
-    "2611.41434": {
-      "id": "2611.41434",
-      "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
-      "upvotes": 54,
-      "date": "2026-11-30"
+    "2611.34115": {
+      "id": "2611.34115",
+      "title": "A Simple Yet Effective Agent for Open-World Aerial Object Search",
+      "upvotes": 19,
+      "date": "2026-11-25"
     },
-    "2611.31098": {
-      "id": "2611.31098",
-      "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
-      "upvotes": 27,
-      "date": "2026-11-23"
+    "2612.01153": {
+      "id": "2612.01153",
+      "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+      "upvotes": 15,
+      "date": "2026-12-01"
     },
-    "2611.41879": {
-      "id": "2611.41879",
-      "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-      "upvotes": 25,
-      "date": "2026-11-30"
-    },
-    "2611.39655": {
-      "id": "2611.39655",
-      "title": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
-      "upvotes": 23,
-      "date": "2026-11-29"
-    },
-    "2611.41846": {
-      "id": "2611.41846",
-      "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
-      "upvotes": 13,
-      "date": "2026-11-30"
+    "2612.04362": {
+      "id": "2612.04362",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "upvotes": 11,
+      "date": "2026-12-02"
     }
   }
 }

@@ -1,0 +1,10 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.03626v1/mujoco.png",
+      "caption": "Figure 2",
+      "anchor": "S6.F2"
+    }
+  ]
+}
