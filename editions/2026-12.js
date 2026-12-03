@@ -201,3 +201,206 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-02",
+  "date": "2026-12-02",
+  "batch": "2026-12-02",
+  "title": "Tactile Memory, Interactive Navigation & Robot RL",
+  "curated": true,
+  "scope": "arXiv Robotics：115 条主分类新提交、35 条交叉收录、73 条版本替换；五篇均为主分类首发，已核对 v1 全文。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：TouchMem 用结构化触觉和记忆更新动作；HarnessNav-0 用语义地图及执行反馈做交互重规划。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：三篇分别用可微世界模型、基础策略残差、团队运动场，约束不同层级的策略搜索。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：固定感知器、控制器或资源预算，再单独替换记忆、残差和运动场，更容易定位真正收益。现有真机证据不能外推到跨任务泛化。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.01109",
+      "name": "TouchMem",
+      "en": "TouchMem: Improving Embodied Coding Agents with Tactile Memory",
+      "titleZh": "用触觉记忆增强具身代码智能体",
+      "authors": [
+        "Jizhong Li",
+        "Mufan Shi",
+        "Nan Min",
+        "DaLi Zhou",
+        "Shunlin Lu",
+        "Ziyi Ye",
+        "Zuxuan Wu",
+        "Yu-Gang Jiang"
+      ],
+      "org": "复旦大学可信具身智能研究院、上海多模态具身智能重点实验室、NeoteAI",
+      "track": "agentic",
+      "first": "2026-12-01",
+      "batch": "2026-12-02",
+      "keywords": [
+        "Tactile Perception",
+        "Code-as-Policy",
+        "Contact Memory"
+      ],
+      "summary": "遮挡下，RGB 难以判断接触、受力和滑移。TouchMem 把触觉转成物理量、把成功尝试存成分层记忆，让智能体能在执行中查询并调整。8 项仿真各 30 次，结构化触觉成功率 86.3%，纯视觉 10.8%；真机拧灯泡为 16/20 对 2/20。",
+      "cardSummary": "遮挡下，RGB 难以判断接触、受力和滑移。TouchMem 把触觉转成物理量、把成功尝试存成分层记忆，让智能体能在执行中查询并调整。8 项仿真各 30 次，结构化触觉成功率 86.3%，纯视觉 10.8%；真机拧灯泡为 16/20 对 2/20。",
+      "abstractZh": "代码智能体能调用机器人接口，但难以从原始触觉图判断接触是否可靠，更难记住前一次失败时何种动作有效。TouchMem 在 CaP-X 上提供结构化触觉接口，把经过验证的接触记录和控制技能分开储存。正文分别做了触觉表示和记忆消融，二者的增益不应混为一谈。",
+      "why": "透明部件、夹爪遮挡和受力不可见时，机器人需要在过程中决定何时继续转动、何时调整，预先编好的动作轨迹无法给出答案。",
+      "method": "从接触深度与标记运动等信号提取物理特征，代码策略在执行时读取；下层记忆按情境索引接触经验，上层保存经证据验证的可复用技能。不同于把原始触觉交给视觉模型，也不试图重建被遮挡的 RGB 像素。",
+      "result": "TouchMem-Bench 8 项仿真、每项 30 个种子：结构化触觉 86.3%，纯视觉 10.8%，原始触觉图 12.5%，触觉文字 20.0%。独立记忆对照为 77.5% 对普通技能库 68.3%。真机每任务 20 次，表示对照中称重分类 15/20 对纯视觉 8/20，拧灯泡 16/20 对 2/20；记忆对照中的称重分类是 13/20，对 SkillOpt 为 14/20。",
+      "caveat": "同框架表示对照有辨别力，真机只覆盖两项。结构化触觉不是所有条件下都优于最强记忆基线；值得固定策略，对比触觉直连、原图与视觉补全在接触判定及整任务上的收益。",
+      "metric": "8 项仿真：86.3% vs 10.8%；真机拧灯泡：16/20 vs 2/20",
+      "picture": "https://arxiv.org/html/2612.01109v1/TouchMem_Figure1_two_tier_compact_v10.png",
+      "caption": "原文图 1：结构化触觉如何进入代码执行和两层记忆。",
+      "sourceDepth": "Reviewed paper",
+      "project": "https://flyingc2004.github.io/TouchMem/"
+    },
+    {
+      "id": "2612.01281",
+      "name": "HarnessNav-0",
+      "en": "HarnessNav-0: A Generalizable Agentic Framework for Interactive Vision-Language Navigation",
+      "titleZh": "面向交互式视觉语言导航的通用智能体框架",
+      "authors": [
+        "Yifei Wang",
+        "Delun Li",
+        "Rui Chen",
+        "Xueyao Wei",
+        "Xiheng Yu",
+        "Qi Wang",
+        "Xingyu Chen",
+        "Junzhi Yu"
+      ],
+      "track": "agentic",
+      "first": "2026-12-01",
+      "batch": "2026-12-02",
+      "keywords": [
+        "Interactive Navigation",
+        "Semantic Mapping",
+        "Replanning"
+      ],
+      "summary": "当导航任务要求先开柜门或绕开障碍，单次路径规划不够。HarnessNav-0 让视觉语言智能体管理子任务、调用导航和交互工具，并用执行反馈重规划。MultiNav-Bench 交互任务成功率 22.73%，迁移复跑 SPOC 为 10.16%。",
+      "cardSummary": "当导航任务要求先开柜门或绕开障碍，单次路径规划不够。HarnessNav-0 让视觉语言智能体管理子任务、调用导航和交互工具，并用执行反馈重规划。MultiNav-Bench 交互任务成功率 22.73%，迁移复跑 SPOC 为 10.16%。",
+      "abstractZh": "系统把语言导航与对象交互放在同一运行回路。高层利用语义拓扑图、环境反馈和任务进度决定下一步；底层通过工具接口执行，保留替换控制器和接入 ROS 2 的能力。真实部署展示了导航迁移，但未验证自主物理交互。",
+      "why": "只把机器人带到目标附近不足以完成涉及容器、工具或环境状态变化的任务；动作失败后还要能修正任务计划。",
+      "method": "VLM 根据当前观测、语义拓扑图与已完成／进行中／待执行子任务决策；感知、导航和交互作为独立工具调用，观察执行反馈后更新地图、切换子任务或重规划。ROS 2 适配器承接真机执行。",
+      "result": "MultiNav-Bench（MolmoSpaces／MuJoCo）：纯导航 34.1%，对照原榜单 DualVLN 21.0%（评测口径不与迁移复跑等同）。交互任务 22.73% 对迁移复跑 SPOC 10.16%；去掉 VLN 模块为 11.92%，去掉高层 Agent 为 19.82%。真实 Go2 做了两个室内案例，由人完成需要机械臂的物理交互。",
+      "caveat": "仿真交互成功率仍低于四分之一；真机案例不能当作自主操作或定量试验。v1 全文首页第一作者写作 Yifei Wang，摘要元数据写作 Yiei Wang；这里用全文拼写。后续宜固定工具并加入扰动，单独测失败恢复。",
+      "metric": "交互仿真：22.73% vs 10.16% SPOC",
+      "picture": "https://arxiv.org/html/2612.01281v1/fig2.png",
+      "caption": "原文图 2：计划、语义地图、工具执行和反馈构成在线循环。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.01123",
+      "name": "DexIC",
+      "en": "DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models",
+      "titleZh": "基于世界模型的人形机器人灵巧物体交互控制与技能组合",
+      "authors": [
+        "Dongting Li",
+        "Shilong Tao",
+        "Tianyi Zhang",
+        "Jie Hu",
+        "Zipeng Ye",
+        "Yuchen Xie"
+      ],
+      "org": "美团、清华大学、北京大学、北京工业大学",
+      "track": "rl",
+      "first": "2026-12-01",
+      "batch": "2026-12-02",
+      "keywords": [
+        "Differentiable World Models",
+        "Humanoid Whole-Body Control",
+        "Dexterous Manipulation"
+      ],
+      "summary": "人形机器人既要保持全身平衡，也要在正确时机建立手指接触。DexIC 用可微世界模型优化低层技能，再用脚本串联技能。G1-Inspire 固定起点的未见轨迹成功 6/10，同奖励 PPO 为 0/10。",
+      "cardSummary": "人形机器人既要保持全身平衡，也要在正确时机建立手指接触。DexIC 用可微世界模型优化低层技能，再用脚本串联技能。G1-Inspire 固定起点的未见轨迹成功 6/10，同奖励 PPO 为 0/10。",
+      "abstractZh": "作者将人形全身运动、手指和被操作物体放进可微动力学预测，并将短滚动优化用于技能训练。上层可组合移动、抓取和放置。与 SuperMimic 属于相邻优化路线，原文未建立直接后续关系。",
+      "why": "灵巧手和全身一起控制时，单纯缩小手与物体的距离不能保证接触时机和手指对握，普通 PPO 在稀疏成功条件下也可能难以起步。",
+      "method": "分组建模机器人、手指和物体状态，显式使用正向运动学；对接触时机和拇指对握设置奖励，在预测的短轨迹末端接入价值估计。LLM 编写的技能脚本先静态检查、执行时再核验阶段边界。HOI-Retarget 有八类、4,881 条轨迹。",
+      "result": "约 9 小时墙钟、两种子、20 条训练和 5 条未见 G1-Inspire 轨迹，同奖励 PPO：固定起点已见 34/40 对 0/40，未见 6/10 对 0/10；参考状态初始化分别 93/120 对 13/120、23/30 对 0/30。H2 仿真固定低层控制器，GPT 脚本 8/10 对随机脚本 2/10。真机 G1 搬运 1.3 kg 箱子 10/10。",
+      "caveat": "约 9 小时是墙钟，不是 GPU 小时或样本效率。真机用标准非灵巧手及外部物体位姿，无同协议实机基线；不能据此推断灵巧技能也已定量迁移。",
+      "metric": "未见轨迹固定起点：6/10 vs 0/10 PPO",
+      "picture": "https://arxiv.org/html/2612.01123v1/method.png",
+      "caption": "原文图 2：低层世界模型优化与上层技能组合是两个阶段。",
+      "sourceDepth": "Reviewed paper",
+      "project": "https://ldt29.github.io/DexIC/"
+    },
+    {
+      "id": "2612.01035",
+      "name": "RRL-AC",
+      "en": "Regularized Online Residual RL for High-Dimensional Action Chunks",
+      "titleZh": "高维动作块的正则化在线残差强化学习",
+      "authors": [
+        "Minsung Yoon",
+        "Yonghoon Dong",
+        "Seonil Son",
+        "Seongmin Lee",
+        "Jeongwon Pyo",
+        "Sung-Eui Yoon"
+      ],
+      "org": "KAIST、RLWRLD",
+      "track": "rl",
+      "first": "2026-12-01",
+      "batch": "2026-12-02",
+      "keywords": [
+        "Residual Reinforcement Learning",
+        "Action Chunking",
+        "Online Adaptation"
+      ],
+      "summary": "整段动作一起微调会遇到高维估值和在线训练瓶颈。RRL-AC 冻结基础策略，仅学习动作块残差，并对 critic 做正则化。真实双臂水壶装配的 580 维动作块，在线约 150 分钟后由 10/30 提升到 24/30。",
+      "cardSummary": "整段动作一起微调会遇到高维估值和在线训练瓶颈。RRL-AC 冻结基础策略，仅学习动作块残差，并对 critic 做正则化。真实双臂水壶装配的 580 维动作块，在线约 150 分钟后由 10/30 提升到 24/30。",
+      "abstractZh": "该方法以冻结动作策略为先验，只学如何修改它输出的一段未来动作。通过保守价值学习与不确定度约束避免夸大未见动作的收益，并用异步采集和缓存降低高维训练开销。",
+      "why": "高维动作块虽能让技能运动更连贯，但逐块在线优化时，即使很小的价值误差也可能把策略拉出训练分布；昂贵的冻结模型反复推理也会拖慢迭代。",
+      "method": "残差 actor 修正整个动作块，critic 使用保守约束及分布内 bootstrap；用先验集成的分歧抑制不可靠动作，动态约束偏离行为克隆先验的幅度。采集、回放和学习解耦，缓存可复用的基础策略输出。",
+      "result": "DexJoCo 六项仿真动作块为 264 或 528 维；同预算各 3 小时，资源为 2 张学习 H100、2 张处理 H100、8 张采集 L40S。单独学习器从 0.262 到 22.79 次更新/秒，显存 30.75 到 7.49 GiB；不是整体训练提速 87 倍。三项消融中削弱 critic 或集成会损及效果。真机双臂装配约 150 分钟、200 条轨迹、133,502 个转移后，从 10/30 到 24/30。",
+      "caveat": "真实定量只覆盖一个任务，未与其他在线 RL 方法做同协议真机对照。优势是纠正已有技能，不是从零发现新技能。应继续测基础策略换域与接触失败时残差是否仍有效。",
+      "metric": "真机装配：10/30 → 24/30",
+      "picture": "https://arxiv.org/html/2612.01035v1/fig1_image.png",
+      "caption": "原文图 1：真实双臂水壶装配与高维动作块的应用。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.01924",
+      "name": "TeamField",
+      "en": "TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields",
+      "titleZh": "利用协作运动场训练人形机器人团队",
+      "authors": [
+        "Jinwoo Jang",
+        "Jaewon Lee",
+        "Mangyu Kong",
+        "Minsu Jeon",
+        "HyungGi Jo",
+        "Euntai Kim"
+      ],
+      "org": "延世大学、全北国立大学",
+      "track": "rl",
+      "first": "2026-12-01",
+      "batch": "2026-12-02",
+      "keywords": [
+        "Multi-Robot RL",
+        "Cooperative Transport",
+        "Configuration Space"
+      ],
+      "summary": "多人形机器人搬桌时，任务约束的是桌子与整个团队，而不只是每个机器人避障。TeamField 先在团队配置空间计算平移和旋转，再给个体 RL 控制器下发指令。8 台仿真人形机器人在分布外障碍布局的成功率为 99.3%，HOTICE 为 83.5%。",
+      "cardSummary": "多人形机器人搬桌时，任务约束的是桌子与整个团队，而不只是每个机器人避障。TeamField 先在团队配置空间计算平移和旋转，再给个体 RL 控制器下发指令。8 台仿真人形机器人在分布外障碍布局的成功率为 99.3%，HOTICE 为 83.5%。",
+      "abstractZh": "该方法将团队和载荷当作共享规划几何单元，再把整体运动分解为个体速度。实验关注协同运输时的绕障、转向和较大桌面的迁移；论文没有物理多人形机器人评测。",
+      "why": "只用个体目标或局部避障，可能让机器人相互拉扯，也可能让桌面边缘撞上障碍，即使所有机器人自己的中心都避开了它。",
+      "method": "对团队及载荷的联合占用几何，在配置空间计算全局平移和转动运动场，转换为每个个体的速度命令；用两阶段 RL 训练协作控制。在相同框架下测试去掉团队级命令的影响。",
+      "result": "Isaac Gym，默认 8 台人形机器人、60.5 kg 的 2×1.2 m 桌、控制 30 Hz。表 1：同分布 99.5±0.1% 对 HOTICE 87.4±1.1%，分布外 99.3±0.1% 对 83.5±1.6%。换到 3×1.4 m 桌、不重训，分布外 75.8% 对 3.9%。表 4 独立消融：仍保留两阶段训练但无团队指令，分布外 55.5% 对完整方法 99.4%。",
+      "caveat": "全为仿真，从已抬起桌子的状态开始，依赖已知地图、精确位姿和固定队形。下一步应测试地图误差、通信延迟、个体掉队和不稳定抓握。",
+      "metric": "8 台仿真、分布外：99.3% vs 83.5%",
+      "picture": "https://arxiv.org/html/2612.01924v1/fig1_teaser.png",
+      "caption": "原文图 1：团队协作搬运；规划对象包含载荷及周围机器人。",
+      "sourceDepth": "Reviewed paper"
+    }
+  ]
+});
