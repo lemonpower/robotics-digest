@@ -404,3 +404,199 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-03",
+  "date": "2026-12-03",
+  "batch": "2026-12-03",
+  "title": "Verified Recovery & Contact-Aware Robot Learning",
+  "curated": true,
+  "scope": "arXiv Robotics：86 条主分类新提交、26 条交叉收录、59 条版本替换；五篇均为主分类首发，已核对 v1 全文。SuperMimic 最新为 2026-11-19 v3，本期不重复收录。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：ActiveMoMa 用实跑过的结果教智能体判断失败是否值得重试；ANCHOR 运行时核验目标与执行结果，同主干对照可分辨框架的贡献。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：从源示范切换到学习动作、避障时暂时偏离参考、按落点目标切换击球技能；三个工作都用对照说明什么时候不该照着参考做。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：把错误恢复、任务成功和执行精度分开计量。对触觉研究尤其值得加入直接力反馈基线，并区分换物体后的零样本表现与在线适应后表现。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.03729",
+      "name": "ActiveMoMa",
+      "en": "ActiveMoMa: Distilling Verified Active Recovery for Efficient Agentic Mobile Manipulation",
+      "titleZh": "用执行验证蒸馏移动操作机器人的主动恢复能力",
+      "authors": [
+        "Lin Qian",
+        "Yuehao Huang",
+        "Xinhai Li",
+        "Xiaotao Zhang",
+        "Xuanrui Cui",
+        "Hujun Yin",
+        "Chenjia Bai",
+        "Xuelong Li"
+      ],
+      "org": "中国电信人工智能研究院（TeleAI）、曼彻斯特大学、浙江大学、上海交通大学、Gamma Robotics",
+      "track": "agentic",
+      "keywords": [
+        "Failure Recovery",
+        "Mobile Manipulation",
+        "Execution-Verified Distillation"
+      ],
+      "first": "2026-12-02",
+      "batch": "2026-12-03",
+      "summary": "面对抓取或放置失败，机器人需要判断重试还是换目标。ActiveMoMa 从仿真失败快照实际试跑候选，并把验证结果蒸馏给学生。BEHAVIOR-1K 六项未见实例平均进度得分 72.4%，未验证学生 66.4%；真机 Astribot S1 展示了重试与换目标。",
+      "cardSummary": "面对抓取或放置失败，机器人需要判断重试还是换目标。ActiveMoMa 从仿真失败快照实际试跑候选，并把验证结果蒸馏给学生。BEHAVIOR-1K 六项未见实例平均进度得分 72.4%，未验证学生 66.4%；真机 Astribot S1 展示了重试与换目标。",
+      "abstractZh": "教师能生成候选修复，却未必知道哪条实际能执行。ActiveMoMa 在可恢复的仿真快照中分别执行候选，将有效的动作参数和目标以及未找到有效重试时的重规划决策作为监督。最终部署的学生直接根据图像、历史和工具的实测报告发出下一次调用，不需在线运行仿真验证。",
+      "why": "盲目多试既浪费时间也可能把系统留在不可达目标上；只留成功修复的训练样本，又训练不出及时放弃的能力。",
+      "method": "把候选生成和结果核验分离，按决策、动作参数、替代目标逐层验证。部署时感知、规划、抓取等工具回报实测结果。与模仿教师的首选不同，学生从同一失败状态下执行过的备选方案学习。",
+      "result": "BEHAVIOR-1K 表 1：完整学生在不可恢复／可恢复测试状态的重规划率 54%／13%，教师 38%／24%，未验证同学生 3%／0%。六项各 20 个未见实例，学生双轮均值：平均任务得分 72.4%，未验证 66.4%，教师 73.4%；三个难任务无效调用 5.2 次/回合，未验证 8.9。单张 RTX 5090 上每次决策中位数 1.65 秒。真机换目标案例 16 次调用完成；同一混合搬运任务与教师各 26 次调用，10.4 对 17.4 分钟。",
+      "caveat": "可恢复性只相对所试候选与工具定义。真机换目标与计时是案例，不是大规模对照；后续可按失败类别报告重复真机试验和误判代价。",
+      "metric": "六项未见仿真进度：72.4% vs 66.4%（未验证）",
+      "picture": "https://arxiv.org/html/2612.03729v1/teaser.png",
+      "caption": "原文图 1：仿真中执行候选以产生监督；部署时根据工具报告选择重试、换目标或重规划。",
+      "sourceDepth": "Reviewed paper",
+      "project": "https://activemoma.github.io/"
+    },
+    {
+      "id": "2612.02981",
+      "name": "ANCHOR",
+      "en": "ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation",
+      "titleZh": "用于零样本视觉语言导航与移动操作的运行时执行框架",
+      "authors": [
+        "Aathman Tharmasanthiran",
+        "Robin M. A. Eshraghi",
+        "Jayanth Srinivasa",
+        "Akshay Jajoo",
+        "Upinder Kaur"
+      ],
+      "org": "普渡大学、Cisco Systems",
+      "track": "agentic",
+      "keywords": [
+        "Vision-Language Navigation",
+        "Runtime Verification",
+        "Mobile Manipulation"
+      ],
+      "first": "2026-12-02",
+      "batch": "2026-12-03",
+      "summary": "语言模型说对了下一步，不代表机器人真的穿过了正确的门。ANCHOR 独立检查动作目标、审核运动结果并管理空间记忆。R2R-CE 同 Qwen3.8-27B 对照，成功率 63.0% 对 AgenticNav 48.0%；实验证据来自仿真。",
+      "cardSummary": "语言模型说对了下一步，不代表机器人真的穿过了正确的门。ANCHOR 独立检查动作目标、审核运动结果并管理空间记忆。R2R-CE 同 Qwen3.8-27B 对照，成功率 63.0% 对 AgenticNav 48.0%；实验证据来自仿真。",
+      "abstractZh": "ANCHOR 把高层视觉语言规划从执行责任中拆开。底层把图像和地图提示变成度量目标并调用导航、分割和抓取组件；执行框架自己做核验、缓存和恢复。研究通过固定主干与逐项移除模块，检验提升是否真来自运行时。",
+      "why": "规划器提出了语义正确的目的地，底层到达容差却不懂门进错了没有；在长任务里这种错误会向后累积。",
+      "method": "无状态 VLM 只能调用带类型的语义原语。移动前通过几何与语义检查拒绝或修正目的点；移动中监控是否停滞；结束后用沿途关键帧审计是否走错门。持久化地点访问记忆与诊断能触发重定位或后退。",
+      "result": "同一 Qwen3.8-27B 主干的 R2R-CE：SR 63.0% vs AgenticNav 48.0%，SPL 43.80 vs 33.57，停止误差 4.33 m vs 5.65 m；去掉运动后审计 SR 28.0%，去掉访问记忆 32.0%。OmniGibson 五项适配 R1Pro 家务任务各五种随机配置，部分完成 q-score 均值 67.3% vs 示范训练 RLC 26.6%，不是整任务成功率。",
+      "caveat": "无实体机器人评测；操作前核验主要是几何检查，不能解决封闭柜门、抽屉等接触任务。更换 Gemma 主干无需改工具，但 SR 降至 24.0%，说明架构可换模型不代表性能不依赖模型。",
+      "metric": "同主干导航仿真：63.0% vs 48.0%",
+      "picture": "https://arxiv.org/html/2612.02981v1/x1.png",
+      "caption": "原文图 3：一次 R2R-CE 导航中，系统在运动前核验门口目标，在运动后确认是否穿过正确的门。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.02847",
+      "name": "Replay and Reinforce",
+      "en": "Replay and Reinforce: Reusing One Demonstration to Learn Cross-Object Contact-Rich Manipulation",
+      "titleZh": "复用单条示范学习跨物体接触操作",
+      "authors": [
+        "Chengyandan Shen",
+        "Wilbert Peter Empleo",
+        "Iñigo Iturrate"
+      ],
+      "org": "南丹麦大学 SDU Robotics、Maersk McKinney Møller Institute",
+      "track": "rl",
+      "keywords": [
+        "Real-World RL",
+        "Demonstration Reuse",
+        "Force Feedback"
+      ],
+      "first": "2026-12-01",
+      "batch": "2026-12-03",
+      "summary": "原示范在新物体上会过力或脱离接触。R²RL 用力和力矩状态及不确定性感知价值门控，每步选择回放还是换成学习动作。UR5e 真机上，OpenBox、PlugIn 无目标示范各 10/10，直接回放均 0/10。",
+      "cardSummary": "原示范在新物体上会过力或脱离接触。R²RL 用力和力矩状态及不确定性感知价值门控，每步选择回放还是换成学习动作。UR5e 真机上，OpenBox、PlugIn 无目标示范各 10/10，直接回放均 0/10。",
+      "abstractZh": "一条源物体示范即使不能在目标物体上复现，也可以作为在线探索的候选行为。R²RL 保留时间索引回放策略，再按当前接触状态判断要不要执行对应动作。真实训练不经过仿真；两条源示范覆盖两个迁移组。",
+      "why": "物体刚度、摩擦及装配公差不同，直接复现原轨迹可能推力过大或提前滑脱；持续使用示范当固定残差底座也可能限制探索。",
+      "method": "UR5e 状态含运动和力／力矩。每步用五个 critic 的估计及分歧比较示范动作与 RL 动作，由胜出者直接控制；不必叠加到示范动作上。在线收集的目标域经验用 IQL 价值更新与行为正则训练。",
+      "result": "20 Hz 笛卡尔速度控制，真机训练重复 3 次。表 I 每项 10 次：SnapOpen 100%、OpenBox 100%、PegInHole 90%、PlugIn 100%；回放分别 100%、0%、20%、0%。无目标示范的 OpenBox、PlugIn，对照 RLPD 即使用十条源示范仍 0/10、0/10，IBRL 为 5/10、1/10。另有 SnapOpenNew 力曲线和五任务总体 90–100%、10–30 分钟在线训练报告。OpenBox 消融中，两种残差变体回报接近零；不确定门控加行为正则更早获得回报。",
+      "caveat": "目标物体仍需在线交互；迁移组依赖人为设定的任务坐标与接触时序相近，并非零样本跨任意物体。状态是力／力矩而非触觉图，适合作为触觉补全方案的直接接触反馈对照。",
+      "metric": "真机跨物体：OpenBox、PlugIn 各 10/10 vs 回放 0/10",
+      "picture": "https://arxiv.org/html/2612.02847v1/figures/fx_snapopen_openbox_three_trajectory_comparison.png",
+      "caption": "原文图 3：直接回放的过力与脱离接触，对比在线学习后维持接触的法向力曲线。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.03087",
+      "name": "Safety-Conditioned Motion Tracking",
+      "en": "Safety-Conditioned Motion Tracking for Humanoid Robots",
+      "titleZh": "人形机器人的安全条件化运动跟踪",
+      "authors": [
+        "Daniel Morton",
+        "Marco Pavone",
+        "Carmelo Sferrazza",
+        "Koushil Sreenath"
+      ],
+      "org": "Amazon FAR、斯坦福大学、NVIDIA Research、加州大学伯克利分校",
+      "track": "rl",
+      "keywords": [
+        "Humanoid Motion Tracking",
+        "Safety Curriculum",
+        "Sim-to-Real"
+      ],
+      "first": "2026-12-02",
+      "batch": "2026-12-03",
+      "summary": "跟踪参考动作时，机器人应只在障碍附近改动作。该工作给预训练跟踪策略加入局部近障信息，先罚碰撞再引入终止。LAFAN1 八种动作仿真中，球障场景累计违约量平均下降 97.35%；G1 仅做实机演示。",
+      "cardSummary": "跟踪参考动作时，机器人应只在障碍附近改动作。该工作给预训练跟踪策略加入局部近障信息，先罚碰撞再引入终止。LAFAN1 八种动作仿真中，球障场景累计违约量平均下降 97.35%；G1 仅做实机演示。",
+      "abstractZh": "在不放弃已有全身跟踪能力的前提下，作者将障碍信息接入既有控制策略，并用碰撞惩罚和提前终止训练让步行为。用训练中未出现的圆柱和围栏评估障碍几何泛化。它与 SuperMimic 共享全身跟踪问题，但不是可微世界模型，也未核实为直接后续。",
+      "why": "敏捷参考动作与避障冲突时，单纯追踪会撞；简单停住也可能因姿态和动量而站不稳。",
+      "method": "用球体近似身体，编码与障碍的距离、方向及相对运动。新增输入零初始化以保留初始策略行为；先用穿透惩罚微调，再结合概率终止，并保留少量从已违规状态起步的训练以练习脱离冲突。",
+      "result": "八种 LAFAN1 参考动作，MuJoCo 评测。球障累计违约量均值 1.75 → 0.46 → 0.06 m·s（原策略／加惩罚／完整课程）。表 II 报告按动作的平均降幅：球障 97.35%、未见几何圆柱 97.62%、围栏 99.40%。最难 sprint1 球障降幅 86.02%。训练用 4 张 L40S、每卡 4,096 个环境，名义／惩罚／终止分别 30k／20k／20k 次迭代，不是环境步或 GPU 小时。真机 G1 在 3×4 m 动捕区域跟踪 dance1 并避让移动锥桶。",
+      "caveat": "累计违约量降低不等于无碰撞保证；高速冲刺仍难，G1 依赖外部动捕、没有系列对照的碰撞率。后续可在相同目标动作上测试感知误差和延迟下的最差违约。",
+      "metric": "球障仿真：1.75 → 0.06 m·s",
+      "picture": "https://arxiv.org/html/2612.03087v1/headline.png",
+      "caption": "原文图 2：球障是训练分布相近的几何，圆柱与围栏用来检查对未见几何的泛化。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.03794",
+      "name": "Beyond Hitting",
+      "en": "Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control",
+      "titleZh": "不只打到球：学习多种人形羽毛球技能与定向回球",
+      "authors": [
+        "Chenhao Liu",
+        "Ningyuan Tian",
+        "Leyun Jiang",
+        "Kairan Yao",
+        "Jincheng Fu",
+        "Yu Zhang",
+        "Xiaoyu Ren"
+      ],
+      "org": "Phybot Technology（广州）",
+      "track": "rl",
+      "keywords": [
+        "Humanoid Whole-Body Control",
+        "Skill Selection",
+        "Sim-to-Real"
+      ],
+      "first": "2026-12-02",
+      "batch": "2026-12-03",
+      "summary": "碰到羽毛球与把球送到指定区域是两件事。Beyond Hitting 以三个风格先验训练单一全身策略，再按来球与目标落点选择技能。5 个目标区真机测试，有效击球率 81.0%，但按目标回球成功率只有 25.5%。",
+      "cardSummary": "碰到羽毛球与把球送到指定区域是两件事。Beyond Hitting 以三个风格先验训练单一全身策略，再按来球与目标落点选择技能。5 个目标区真机测试，有效击球率 81.0%，但按目标回球成功率只有 25.5%。",
+      "abstractZh": "作者把上手击球、下手正手和下手反手放进同一控制策略，并分阶段从移动、击球训练到落点控制。对照表显示，只把击中作为目标会得到更高击球率，却明显牺牲落点控制。",
+      "why": "运动策略既要及时到达截击点、保持稳定，又要控制拍面与出球状态，打到球不能代替对任务目标的检验。",
+      "method": "用 2 分 44 秒重定向人体动作建立三个独立 AMP 风格判别器；非对称 actor-critic PPO 训练 24 关节全身策略，按球的预测截击状态、机器人状态和目标区域选技能，挥拍过程保持技能编号。",
+      "result": "Isaac Gym 仿真按训练轨迹库采样来球：有效击球率 88.9%，定向回球成功率 81.5%；最弱上手技能分别 75.2% 与 68.5%。去掉学习式选择器回球降至 74.0%；去掉落点奖励，有效击球升至 97.7% 但定向回球降到 19.1%。5 个真机目标区各约 40 球：81.0% 击球、25.5% 定向回球，平均落点误差 1.218 m（仿真 0.450 m）。固定回球区域的人机对拉另计，三位对手都出现超过 40 拍的回合，平均为 11 拍。",
+      "caveat": "仿真来球来自训练轨迹生成分布，不是未见轨迹基准；真机依赖 8 台外部动捕相机并缺少同协议硬件基线。回合长度不能替代定向落点成功；值得先补上碰撞与气动建模、早期球轨迹估计的对照。",
+      "metric": "真机击球 81.0%，定向回球 25.5%",
+      "picture": "https://arxiv.org/html/2612.03794v1/system_overview_1.png",
+      "caption": "原文图 2：三个风格先验、击球技能选择和目标落点如何接入全身控制。",
+      "sourceDepth": "Reviewed paper"
+    }
+  ]
+});
