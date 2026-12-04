@@ -1,0 +1,45 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.05163v1/method_overview.png",
+      "caption": "Figure 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05163v1/tool_use_combined.png",
+      "caption": "Figure 5",
+      "anchor": "S5.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05163v1/sample_analysis.png",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05163v1/case_mindcube.png",
+      "caption": "Figure 9",
+      "anchor": "S10.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05163v1/case_spar.png",
+      "caption": "Figure 10",
+      "anchor": "S10.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05163v1/case_vigil_grounding.png",
+      "caption": "Figure 11",
+      "anchor": "S11.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05163v1/case_vigil_approach.png",
+      "caption": "Figure 12",
+      "anchor": "S11.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05163v1/case_eb_alf.png",
+      "caption": "Figure 13",
+      "anchor": "S11.F13"
+    }
+  ]
+}

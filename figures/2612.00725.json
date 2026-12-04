@@ -1,0 +1,85 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/escape3dbench_overview_gapless.png",
+      "caption": "Figure 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/escape3dbench_trajectory.png",
+      "caption": "Figure 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/escape3dbench_construction.png",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/x1.png",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/x2.png",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/x3.png",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/figures/escape3dbench_statistics.png",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/figures/puzzlemixescape_stats_pie_palette.png",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/figures/puzzlemixescape_stats_pie_label_colors.png",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/figures/puzzlemixescape_stats_difficulty_bars.png",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/figures/coordmem_method.png",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/puzzlemixescape_analysis_medium_a_success_xy.png",
+      "caption": "Figure 6",
+      "anchor": "S5.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/puzzlemixescape_analysis_medium_a_failure_xy.png",
+      "caption": "Figure 6",
+      "anchor": "S5.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/figures/puzzlemixescape_analysis_failure_feedback.png",
+      "caption": "Figure 6",
+      "anchor": "S5.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/validation-game-actions.png",
+      "caption": "Figure a",
+      "anchor": "A1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.00725v1/d-puzzle-formats-cards.png",
+      "caption": "Figure b",
+      "anchor": "A4.F2"
+    }
+  ]
+}
