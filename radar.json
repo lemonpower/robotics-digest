@@ -646,7 +646,7 @@
         "Jing Li",
         "Yixiao Ge"
       ],
-      "upvotes": 35
+      "upvotes": 39
     },
     {
       "id": "2612.05191",
@@ -2067,7 +2067,7 @@
         "Jing Li",
         "Yixiao Ge"
       ],
-      "upvotes": 35,
+      "upvotes": 39,
       "brief": "We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction.",
       "reading": {
         "method": "We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction.",
@@ -2194,31 +2194,13 @@
   ],
   "communityPicks": [
     {
-      "id": "2612.04362",
-      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-      "upvotes": 242,
-      "date": "2026-12-02",
-      "brief": "We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios.",
-      "abstract": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVerse incorporates disruptions encountered in practical deployment, evaluating adaptation to missing configuration information, sensor faults, and actuator faults. Extensive experiments reveal emerging embodiment awareness and online identification as frontier foundation models perform manipulation and locomotion across diverse morphologies. Yet translating this understanding into reliable, safe action remains challenging for precise contact control and continuous dynamic stabilization. By open-sourcing EmbodiVerse, we provide a shared platform for advancing physical AI in the open world.",
-      "reading": {
-        "method": "We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios.",
-        "depth": "Abstract brief"
-      },
-      "batch": "2026-12-03",
-      "picture": "https://arxiv.org/html/2612.04362v1/gallery.png",
-      "caption": "Figure 2"
-    },
-    {
       "id": "2612.00725",
       "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
-      "upvotes": 97,
+      "upvotes": 234,
       "date": "2026-12-01",
       "brief": "We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity.",
-      "abstract": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do more than interpret a curated frame: they must actively explore an environment, synthesize scattered clues, and act reliably as their own interventions reshape the world. Yet existing benchmarks rarely disentangle whether an agent fails to find evidence, reason over it, or execute multi-stage dependencies. We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity. Across six frontier MLLMs, we uncover a striking knowing--doing chasm: models readily solve standalone puzzles---and reach up to 81.8% escape rates when clues are localized---yet collapse to 9.1% when complex puzzles must be solved alongside extensive exploration, whereas human players escape every level. Trajectory diagnostics show that models usually locate key clues and act purposefully, but struggle to perceive failed physical actions visually and to sustain multi-stage plans. To mitigate long-horizon state loss, we propose CoordMem, an evidence-grounded memory architecture that decouples memory curation from action selection; selectively surfacing task-relevant context lifts escape rate by +4.2%, whereas dumping full memory yields zero gain.",
-      "reading": {
-        "method": "We introduce PuzzleMixEscape, an interactive 3D escape-room benchmark of 94 levels spanning six core capabilities and four difficulty tiers that cross exploration scope with puzzle complexity.",
-        "depth": "Abstract brief"
-      },
+      "abstract": "",
+      "reading": {},
       "batch": null,
       "picture": "https://arxiv.org/html/2612.00725v1/escape3dbench_overview_gapless.png",
       "caption": "Figure 1"
@@ -2226,7 +2208,7 @@
     {
       "id": "2612.03411",
       "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
-      "upvotes": 36,
+      "upvotes": 45,
       "date": "2026-12-02",
       "brief": "To address these limitations, we introduce USDCraft v2, which formulates everyday-object generation as self-improving physics-typed programmatic modeling with a coding agent. Experiments show that USDCraft v2 generates more stable and functional objects than prior generators, and that policies trained in simulation on our generated deformable objects transfer successfully to a real robot.",
       "abstract": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-object generation as self-improving physics-typed programmatic modeling with a coding agent. We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects. The loop improves three modules of this system, namely stability rules that set the solver parameters of each part from its material and geometry, simulation-free validation that statically checks the physical validity of each edit, and in-simulation validation, which the loop runs on development assets under a library of everyday actions. To represent everyday objects, the agent writes an executable part program in which every part is typed as a rigid body, rod, shell or volume, and the parts are joined by couplings. We further build DailyAct, a benchmark that tests the stability and function of generated assets under everyday actions. Experiments show that USDCraft v2 generates more stable and functional objects than prior generators, and that policies trained in simulation on our generated deformable objects transfer successfully to a real robot. We also test the self-improving loop on deformable objects and liquids, and show that the improvements the agent makes by itself carry over to objects it has not seen.",
@@ -2238,9 +2220,24 @@
       "batch": "2026-12-03",
       "picture": "https://arxiv.org/html/2612.03411v1/fig_program_teddy_img.png",
       "caption": "Figure 2"
+    },
+    {
+      "id": "2612.05396",
+      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+      "upvotes": 32,
+      "date": "2026-12-03",
+      "brief": "We introduce WBench-Long, a benchmark of 840 first-person navigation sessions across 120 environments, with durations from one minute to one hour.",
+      "abstract": "Interactive world models must follow navigation commands and preserve spatial memory over long interactions. Existing benchmarks rarely evaluate interactions beyond several minutes. We introduce WBench-Long, a benchmark of 840 first-person navigation sessions across 120 environments, with durations from one minute to one hour. Our evaluation uses shared equal-duration inverse-action scripts, local motion estimation to limit accumulated pose estimation drift, and gated revisit verification to exclude stationary or collapsed rollouts. We validate the metrics through controlled failure tests and human studies. Evaluation of 17 open-weight models reveals three failure modes missed by short-session benchmarks. Nearly half reach their native generation limits within minutes and rarely recover earlier places after restarts. Of the 9 models that generate continuously for an hour, 6 show a statistically significant rise in rotation error on identical commands. Optical flow confirms a loss of turn direction in 3 of these models. Revisit success also declines with the interval between visits across all architectures. Even the strongest model passes 82.52% of revisits within 2 minutes but only 19.39% beyond 10 minutes. Sustained control and spatial memory remain open challenges for hour-long interactive world modeling.",
+      "reading": {
+        "method": "We introduce WBench-Long, a benchmark of 840 first-person navigation sessions across 120 environments, with durations from one minute to one hour.",
+        "depth": "Abstract brief"
+      },
+      "batch": null,
+      "picture": "https://arxiv.org/html/2612.05396v1/stats.png",
+      "caption": "Figure 2"
     }
   ],
-  "roboticaUpdated": "2026-12-04T12:13:04.109000+00:00",
+  "roboticaUpdated": "2026-12-05T16:09:43.944000+00:00",
   "roboticaStatus": "live",
   "topics": [
     {

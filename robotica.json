@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-12-04T12:13:04.109000+00:00",
+  "fetchedAt": "2026-12-05T16:09:43.944000+00:00",
   "papers": {
-    "2612.04362": {
-      "id": "2612.04362",
-      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-      "upvotes": 242,
-      "date": "2026-12-02"
-    },
     "2612.00725": {
       "id": "2612.00725",
       "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
-      "upvotes": 97,
+      "upvotes": 234,
       "date": "2026-12-01"
     },
     "2612.03411": {
       "id": "2612.03411",
       "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
-      "upvotes": 36,
+      "upvotes": 45,
       "date": "2026-12-02"
     },
     "2612.05163": {
       "id": "2612.05163",
       "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "upvotes": 35,
+      "upvotes": 39,
       "date": "2026-12-03"
     },
     "2612.05396": {
       "id": "2612.05396",
       "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
-      "upvotes": 29,
+      "upvotes": 32,
       "date": "2026-12-03"
     },
     "2612.03306": {
       "id": "2612.03306",
       "title": "Rethinking Active Perception with Passive VLMs",
-      "upvotes": 26,
+      "upvotes": 29,
       "date": "2026-12-02"
+    },
+    "2612.02821": {
+      "id": "2612.02821",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "upvotes": 26,
+      "date": "2026-12-01"
     }
   }
 }
