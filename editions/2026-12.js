@@ -600,3 +600,199 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-04",
+  "date": "2026-12-04",
+  "batch": "2026-12-04",
+  "title": "Tactile Verification, Adaptive Control & SuperMimic Follow-up",
+  "curated": true,
+  "scope": "arXiv Robotics：106 条主分类新提交、21 条交叉收录、48 条版本替换。五篇均为主分类首发，已核对 v1 全文；Taming First-Order Gradients 是直接改进工作，而非 SuperMimic 新版本（原论文仍为 11 月 19 日 v3）。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：ADLIB 在编辑动作和重规划间按需切换，SnowBall 用带证据的经验改写执行；TACMI 只负责动作核验，不是完整智能体。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：可微世界模型的梯度修正降低达到原版 SuperMimic 误差阈值的 GPU 小时；DexTacHIL-RL 的视触觉真机消融改善遮挡下抓稳判定。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：可固定动作专家，比较直接接触信号、候选动作重排和图像补全。单独拆开触觉进入策略还是进入训练奖励。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.05318",
+      "name": "Taming First-Order Gradients",
+      "en": "Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control",
+      "titleZh": "改善可微世界模型的一阶梯度以实现敏捷人形控制",
+      "authors": [
+        "Han Yu",
+        "Yubiao Ma"
+      ],
+      "org": "Humanoid Robotics (Shanghai)、北京理工大学",
+      "track": "rl",
+      "keywords": [
+        "Differentiable World Models",
+        "Humanoid Motion Tracking",
+        "SuperMimic"
+      ],
+      "first": "2026-12-03",
+      "batch": "2026-12-04",
+      "summary": "直接改进 SuperMimic 的训练环：抑制接触梯度尖峰、校准终端价值导数、提高困难起点的采样权重。G1 仿真 440 个动作、同单卡 RTX 4090，达到原版收敛误差所需 GPU 小时分别缩短 2.7 倍和 3.1 倍。",
+      "cardSummary": "直接改进 SuperMimic 的训练环：抑制接触梯度尖峰、校准终端价值导数、提高困难起点的采样权重。G1 仿真 440 个动作、同单卡 RTX 4090，达到原版收敛误差所需 GPU 小时分别缩短 2.7 倍和 3.1 倍。",
+      "abstractZh": "沿用 SuperMimic 的策略架构、世界模型、奖励和模拟器，将改进集中在训练梯度。对两种坐标表示都使用同一套算法，在三种子试验中改善收敛跟踪和扰动鲁棒性；未做真机验证。",
+      "why": "接触会引起梯度尖峰，短时想象又截断长期影响；拟合值函数标量不保证其导数正确，均匀采样还会漏掉困难状态。",
+      "method": "将世界模型滚动延长到 48 步并用中位数约束尖峰；把失败风险与跟踪价值拆开，用真实模拟器窗口对齐终端导数；优先选择高误差起点，并让早期逆动力学残差先验随训练衰减至零。辅助模块都只在训练期使用。",
+      "result": "29 自由度 G1、MuJoCo-Warp 4,096 个环境、1 张 RTX 4090，440 个参考动作含 81 个敏捷动作，三种子均用 20,000 次更新、每次相同外部模拟器步数。最终全库 MPJPE-L：广义坐标 38.76→29.00 mm，最大坐标 36.29→28.00 mm；同目标 GPU 小时少 2.7/3.1 倍，但跑满更新的用量分别为 2.02 vs 1.23、1.94 vs 1.15 GPU·h。对未见摩擦、负载和推扰，误差约低 15–25%。早期移除分解 critic 的消融损失最大。",
+      "caveat": "这是直接改进论文，不是原论文新版本。两种表示均只有仿真证据；81 条敏捷动作是训练动作库的子集，未见的是物理扰动。比较的是同目标算力，不是相同更新数下更省算力；早期消融不能替代完整收敛消融。",
+      "metric": "同目标：GPU 小时少 2.7/3.1 倍；G1 仿真",
+      "picture": "https://arxiv.org/html/2612.05318v1/fig1_qualitative_strip.png",
+      "caption": "原文图 4：模拟 G1 的六类敏捷动作比较，两种坐标表示都与原版对照。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.05756",
+      "name": "DexTacHIL-RL",
+      "en": "DexTacHIL-RL: Task-Constrained Human Intervention for Visuo-Tactile Dexterous Reinforcement Learning",
+      "titleZh": "任务约束的人机干预式视触觉灵巧强化学习",
+      "authors": [
+        "Ruiqiang Wang",
+        "Fucai Zhu",
+        "Yanhou Lai",
+        "Koichi Hashimoto"
+      ],
+      "org": "日本东北大学",
+      "track": "rl",
+      "keywords": [
+        "Tactile Perception",
+        "Human-in-the-Loop RL",
+        "Dexterous Manipulation"
+      ],
+      "first": "2026-12-03",
+      "batch": "2026-12-04",
+      "summary": "把 16 自由度手部动作压缩成任务路径上的进度，人和策略用同一个接口纠错；让指尖触觉同时进入策略和奖励判定。Denso＋LEAP 四项真机、每项 20 次，加入触觉后平均成功率 43%→90%。",
+      "cardSummary": "把 16 自由度手部动作压缩成任务路径上的进度，人和策略用同一个接口纠错；让指尖触觉同时进入策略和奖励判定。Denso＋LEAP 四项真机、每项 20 次，加入触觉后平均成功率 43%→90%。",
+      "abstractZh": "作者针对人工接管难以同时控制许多指关节、视觉又常看不清抓持是否建立的问题，先用少量关键手型定义低维路径，再用 HIL-SERL 在线学习。触觉形变热图既辅助选择动作，也改善接触成功的训练标签。",
+      "why": "手指遮挡目标会让视觉奖励误判抓稳；直接遥操作 16 个关节又难在短时间内做稳定调整。",
+      "method": "人工示教关键手型，在线投影到分段线性路径，以一维进度控制手指，并与机械臂笛卡尔位姿增量一起输出。9DTact 原始信号转成形变热图，与图像和本体状态融合；接管片段额外进示范缓冲。",
+      "result": "四项各 20 次，触觉前后成功率：拿球放置 15→85%、扭瓶盖 80→85%、翻转 40→90%、插管 35→100%。同动作接口下 HG-DAgger 和扩散策略平均 23%、45%，完整法 90%。单台 RTX 5090 工作站训练墙钟均值 3.8→2.8 小时，以选定的评测检查点计；两项任务按两段子策略训练时间求和。",
+      "caveat": "手型路径需要按任务人工设计，无跨任务通用手策略证据。触觉同时改变策略输入和奖励分类器，43→90% 不能归因于其中任一项；可固定策略和奖励分别做 2×2 消融。",
+      "metric": "四项各 20 次真机：43%→90%（视觉→视触觉）",
+      "picture": "https://arxiv.org/html/2612.05756v1/tactile.png",
+      "caption": "原文图 5：在拿球等任务中，触觉区分遮挡下是否实际抓稳。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.05833",
+      "name": "ADLIB",
+      "en": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
+      "titleZh": "按需重规划与动作改写的人形移动操作",
+      "authors": [
+        "Wontaek Kim",
+        "Daesol Cho",
+        "Jeongeun Park",
+        "Minjung Kim",
+        "Chan Lee",
+        "Jennifer G. Kim",
+        "Sehoon Ha"
+      ],
+      "org": "佐治亚理工学院、Neuromeka",
+      "track": "agentic",
+      "keywords": [
+        "On-Demand Reasoning",
+        "Humanoid Loco-Manipulation",
+        "Motion Editing"
+      ],
+      "first": "2026-12-03",
+      "batch": "2026-12-04",
+      "summary": "目标有小幅变化时，让快模块直接改写动作；改不到才叫慢速语言智能体重想。15 项仿真、150 回合成功率 80.7%，改进后最好基线 36.7%；真机移动托盘案例 6 次局部更新无需重新问语言模型。",
+      "cardSummary": "目标有小幅变化时，让快模块直接改写动作；改不到才叫慢速语言智能体重想。15 项仿真、150 回合成功率 80.7%，改进后最好基线 36.7%；真机移动托盘案例 6 次局部更新无需重新问语言模型。",
+      "abstractZh": "ADLIB 用慢语言模型从动作库决定做什么，并让快速、非生成式视觉语言模块不断检查正在执行的动作还能否适配当前场景。可行时直接编辑动作，不可行时停止并触发新的计划。",
+      "why": "固定程序不能覆盖意外变化，逐步询问大模型又来不及追随移动目标。",
+      "method": "动作库存储控制点、节奏与姿态参考。快模块根据机载 RGB-D 调整手部轨迹，能根据目标运动做预判；无可行编辑才把决策交还给语言智能体。步行、跪下和爬行仍调用已有控制器。",
+      "result": "15 项仿真、每项 10 种子：ADLIB 80.7%，经练习的 HuGo+ 36.7%、AgP+ 33.3%；去掉静默重编辑降到 39.3%，去掉重想降到 58.7%。单次场景变化测试中，可达位置变化正确处理 45/47（中位 0.3 秒），不可达 15/17（新动作中位 7.5 秒）。真机托盘总移动 34 cm，局部改写 6 次，每次约滞后 0.35 秒；另有钻桌和摘摆动香蕉案例。",
+      "caveat": "真机是案例而非重复试验成功率。手部编辑受手工动作库限制；慢层仍可能等数秒，无法把案例外推为任意全身动作。",
+      "metric": "15 项仿真：80.7% vs 36.7% HuGo+",
+      "picture": "https://arxiv.org/html/2612.05833v1/teaser_fig.png",
+      "caption": "原文图 1：机载视觉驱动的摘香蕉、跟随托盘、双手迷宫与钻桌取物真机案例。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.05284",
+      "name": "SnowBall",
+      "en": "Robots Should Not Start Over",
+      "titleZh": "机器人不应每次从头做起",
+      "authors": [
+        "Zeyu Lou",
+        "Yanhong Zeng",
+        "Shaohan Yu",
+        "Yong Wang",
+        "Ken Li",
+        "Jiazhe Wei",
+        "Wende Tan",
+        "Yujun Shen",
+        "Yukang Cao",
+        "Chenyang Si"
+      ],
+      "org": "南京大学、蚂蚁集团、浙江大学、帝国理工学院、南洋理工大学",
+      "track": "agentic",
+      "keywords": [
+        "Robot Memory",
+        "Evidence-Grounded Reuse",
+        "Closed-Loop Control"
+      ],
+      "first": "2026-12-03",
+      "batch": "2026-12-04",
+      "summary": "将过往执行整理成有适用条件、能追溯证据的经验；执行 VLM 根据新画面决定照搬还是重新测量。Franka 四任务各 10 次，同执行主干对照 30/40 vs Native Codex 17/40。",
+      "cardSummary": "将过往执行整理成有适用条件、能追溯证据的经验；执行 VLM 根据新画面决定照搬还是重新测量。Franka 四任务各 10 次，同执行主干对照 30/40 vs Native Codex 17/40。",
+      "abstractZh": "SnowBall 分离执行 VLM 与记忆智能体，模型权重固定。前者决定末端动作和观察边界，后者从成功与失败记录中整理带条件的案例并按结果修订。已有知识并非固定轨迹，而是下一次控制决策的参考。",
+      "why": "简单保留完整日志既耗上下文，也可能把上一个物体的位姿误用到当前物体。经验必须说明什么时候、为什么能用。",
+      "method": "检索先返回带适用条件的知识及链接的案例和图像。执行 VLM 根据坐标系、物体和接触条件决定复用参数或重新测量，并记录引用。记忆代理保存支持与冲突证据，经来源和一致性检查后修订。",
+      "result": "RoboDojo 42 项×50 轮：按维度宏平均 56.50%，合并为 1,167/2,100。固定主干、工具和调用预算的四项留出试验，任务均值 27.3%→35.5%（133/480→171/480）。去几何工具的独立消融 52.4%→29.4%。Franka 放鸭、推苹果、写数字、倒水各十次，完整系统 30/40 vs Native Codex 17/40；Piper 经验迁移到 UR、ARX 为 14/20、9/20，对空库 11/20、7/20。",
+      "caveat": "真机完整系统对照不只差一个记忆模块；隔离记忆效果要看仿真留出对照。后来成功试验调用减少的分析只计成功样本，不能推断全部试验都更快。",
+      "metric": "Franka 四任务：30/40 vs 17/40，同执行主干",
+      "picture": "https://arxiv.org/html/2612.05284v1/fig2_execution.png",
+      "caption": "原文图 2：带视觉证据的执行检查如何产生新经验并反馈给未来决策。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.05625",
+      "name": "TACMI",
+      "en": "Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval",
+      "titleZh": "以视觉提议动作、以触觉验证：通过触觉记忆适配插入任务",
+      "authors": [
+        "Takuma Tsukakoshi",
+        "Yang-Sen Lin",
+        "Toshihiko Fukushima",
+        "Masashi Hamaya",
+        "Mai Nishimura"
+      ],
+      "org": "OMRON SINIC X、早稻田大学、阳明交通大学",
+      "track": "agentic",
+      "keywords": [
+        "Tactile Verification",
+        "Contact-Rich Insertion",
+        "Action Reranking"
+      ],
+      "first": "2026-12-03",
+      "batch": "2026-12-04",
+      "summary": "VLA 只用视语言产生候选，不直接读触觉；外部验证器按实时触力和经验重排动作块。UR5e 五种插销每配置各 32 次，未见星形 18.8%→75.0%。只覆盖闭环的动作核验模块。",
+      "cardSummary": "VLA 只用视语言产生候选，不直接读触觉；外部验证器按实时触力和经验重排动作块。UR5e 五种插销每配置各 32 次，未见星形 18.8%→75.0%。只覆盖闭环的动作核验模块。",
+      "abstractZh": "在不改 VLA 输入的前提下，TACMI 用小型非参数记忆为动作候选打分。公开结果比较同一微调 VLA 有无核验器，以及记忆是否包含脱困原语。",
+      "why": "插销卡住和已对齐在相机里可能相近；仅用少量示范微调很难让预训练模型学好罕见的纠偏动作。",
+      "method": "π0.5-LoRA 看视觉和指令并采样多个动作块；TACMI 将每个候选与当前腕部力／力矩及分布式指尖力配对，在插入与恢复原语库中做近邻检索，选择最匹配动作后执行。",
+      "result": "UR5e、Hand-e、PapillArray、打印插销配孔公差 2 mm。每种各 32 次：圆形 84.4→100%、方形 65.6→84.4%；未见三角 59.4→87.5%、五边 65.6→93.8%、星形 18.8→75.0%。方形用含恢复库比仅插入库高 12.5 个百分点；换用另一批示范微调的较弱 VLA，完整库 31.2→75.0%，仅插入库仅到 34.4%。",
+      "caveat": "它是动作核验与恢复模块，不是完整智能体；不能选出 VLA 没提出的动作。评测集中在单臂插入及同传感器，几何泛化不能外推到其他任务，部分条件下仍有保护停机。",
+      "metric": "未见星形插销：18.8%→75.0%，各 32 次",
+      "picture": "https://arxiv.org/html/2612.05625v1/inference.png",
+      "caption": "原文图 3：候选动作来自 VLA，触觉和力只进入外部排序器。",
+      "sourceDepth": "Reviewed paper"
+    }
+  ]
+});
