@@ -794,5 +794,77 @@ issues.push({
       "caption": "原文图 3：候选动作来自 VLA，触觉和力只进入外部排序器。",
       "sourceDepth": "Reviewed paper"
     }
+  ],
+  "supplemental": [
+    {
+      "id": "2612.04415",
+      "name": "InSync",
+      "en": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+      "titleZh": "用强化学习对齐智能体机器人的高层规划与低层执行",
+      "authors": [
+        "Junwei Yu",
+        "Tsung-Han Wu",
+        "Zirui Wang",
+        "Fangzhou Zhao",
+        "Guanyou Li",
+        "Joseph E. Gonzalez",
+        "Adam Yala",
+        "David M. Chan",
+        "XuDong Wang",
+        "Trevor Darrell"
+      ],
+      "org": "加州大学伯克利分校、加州大学旧金山分校、杜克大学（按原文列示）",
+      "track": "agentic",
+      "keywords": [
+        "Planner–Executor Alignment",
+        "Turn-Level Credit",
+        "World-State Verification"
+      ],
+      "first": "2026-12-01",
+      "batch": "2026-12-04",
+      "summary": "低层抓取失败后，高层不该继续下达放置指令。InSync 冻结执行策略，用模拟器核验每轮状态，专门惩罚造成不一致的高层决策。Qwen3.5-4B 的 EB-ALFRED 仿真成功率 83.7%，对 GRPO 72.7%；未见 EB-Habitat 为 56.3% 对 43.3%。",
+      "abstractZh": "在高层 VLM 发指令、低层技能执行的系统里，实际执行跟计划可能不同。作者使用模拟器可验证的状态转换定位错误发生在哪一轮，再以强化学习训练高层规划器。目标是让规划器在下一轮根据执行结果决策，而非把子技能指令当成已发生的事实。",
+      "why": "仅有任务成败会把多个决策混为一谈，无法指出哪一轮忽略了抓取未实现、物体状态未变化等低层反馈。",
+      "method": "冻结 System 1（符号技能、VLA 或世界动作模型），由 System 2 VLM 与环境多轮交互。训练时状态核验器识别预定义的规划—执行不一致；总任务成功仍有主奖励，对不一致单独扣分，并把信用分配到发生错误的轮次，而不是只改变回合平均回报。",
+      "result": "Qwen3.5-4B 在 EB-ALFRED 官方 300 回合：InSync 83.7%／不一致率 2.18%，GRPO 72.7%／7.65%；若只加回合级不一致惩罚，是 75.7%／7.85%。到 GRPO 最佳成功率及最低不一致分别用约 1/3.9、1/4.5 的训练 FLOPs，不是墙钟或 GPU 小时。EB-Habitat 300 回合不重训：56.3% 对 43.3%，每百次动作违规 0.69 对 2.16。冻结 π0.5 的 RoboLab 模糊指令 97 项留出任务：27.1% 对 23.0% GRPO。",
+      "caveat": "全部为仿真；训练期核验依赖特权状态，只能标注预定义错误，不能证明传感器在遮挡中可靠识别接触。可用腕力、触觉或视觉估计替换状态核验，单独量化误报、漏报及闭环成果。",
+      "metric": "EB-ALFRED 仿真：83.7% vs 72.7%（GRPO）",
+      "picture": "https://arxiv.org/html/2612.04415v1/insync_fig2_v4.png",
+      "caption": "原文图 2：比较高层计划与实际执行状态，给造成不一致的轮次提供定向训练信号。",
+      "sourceDepth": "Reviewed paper",
+      "cardSummary": "低层抓取失败后，高层不该继续下达放置指令。InSync 冻结执行策略，用模拟器核验每轮状态，专门惩罚造成不一致的高层决策。Qwen3.5-4B 的 EB-ALFRED 仿真成功率 83.7%，对 GRPO 72.7%；未见 EB-Habitat 为 56.3% 对 43.3%。"
+    },
+    {
+      "id": "2612.05206",
+      "name": "DC-HIL + VRA",
+      "en": "Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL",
+      "titleZh": "冻结 VLA 的残差强化学习：双通道人类干预与自适应修正幅度",
+      "authors": [
+        "Shohei Kamiguchi",
+        "Fabio Cuccaro",
+        "Cristian C. Beltran Hernandez",
+        "Masashi Hamaya"
+      ],
+      "org": "OMRON SINIC X",
+      "track": "rl",
+      "keywords": [
+        "Human-in-the-Loop RL",
+        "Residual Policy",
+        "Frozen VLA"
+      ],
+      "first": "2026-12-03",
+      "batch": "2026-12-04",
+      "summary": "冻结 π0.5 后，不把人工接管只当普通回放数据：同时监督残差、纠正接管前的价值估计，并学习修正幅度。UR5e 真机 6,000 步插销 24/30 vs 冻结 EXPO-FT 6/30；移动烤面包机后的拨杆任务在同幅度上限和 4,000 步下为 21/30 vs 2/30。",
+      "abstractZh": "作者研究单张 GPU 上如何更新小型残差控制器而保留大模型。关键是把人工干预拆成三种可学习信息：操作者如何改动作、什么原动作导致接管，以及策略应允许多大修正。",
+      "why": "普通回放告诉策略人做了什么，却没有区分纠正的是哪个候选动作，或接管前的动作是否导致失误。预设残差太小又可能无法纠正分布变化。",
+      "method": "每项任务用 15 条示范微调 π0.5 后冻结；基础 VLA 提议动作块，actor 添加有界残差，critic 同时给原候选与修正候选评分。接管时用相对原动作的纠偏量监督 actor，下调与接管矛盾的 critic 目标，并按人的修正是否超界学习残差上限。",
+      "result": "UR5e 10 Hz、平移和夹爪控制，单张 RTX PRO 6000 Blackwell。6,000 环境步：抓方块 23/35 vs EXPO-FT 12/35；固定幅度 DC-HIL 为 20/35，冻结 π0.5 为 15/35。插销 24/30 vs 6/30，冻结 π0.5 零成功。拨杆 4,000 步、同修正幅度 β=1.0，21/30 vs 2/30。robosuite 抓取 6,000 步：25/30 vs 19/30。真机结果是无人接管评测，不是训练中含人工救场的成功率。",
+      "caveat": "任务级结果来自单次训练曲线，不能推断多种子效率；作者也未在三项真机任务都做完整组件消融。同幅度拨杆对照排除了仅靠较大幅度，但不能单独量化 actor、critic 各贡献多少。",
+      "metric": "真机插销：24/30 vs 6/30（6,000 环境步）",
+      "picture": "https://arxiv.org/html/2612.05206v1/figures/task_cube_cell.jpg",
+      "caption": "原文图 4(a)：用于无人接管评测的 UR5e 抓方块工位。",
+      "sourceDepth": "Reviewed paper",
+      "cardSummary": "冻结 π0.5 后，不把人工接管只当普通回放数据：同时监督残差、纠正接管前的价值估计，并学习修正幅度。UR5e 真机 6,000 步插销 24/30 vs 冻结 EXPO-FT 6/30；移动烤面包机后的拨杆任务在同幅度上限和 4,000 步下为 21/30 vs 2/30。"
+    }
   ]
 });
