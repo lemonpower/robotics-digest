@@ -1,0 +1,50 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.06973v1/Teaser_v2.png",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.06973v1/Workflow2_v3.png",
+      "caption": "Fig. 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.06973v1/combined_6_tasks_success_rate_large_font.png",
+      "caption": "Fig. 3",
+      "anchor": "S5.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.06973v1/combined_2_tasks_success_rate_ablation.png",
+      "caption": "Fig. 4",
+      "anchor": "S5.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.06973v1/Traj_stat_hist.png",
+      "caption": "Fig. 5",
+      "anchor": "S5.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.06973v1/real_robot_demo.png",
+      "caption": "Fig. 6",
+      "anchor": "S5.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.06973v1/Workflow1_v3.png",
+      "caption": "Fig. 7",
+      "anchor": "A0.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.06973v1/combined_3_tasks_success_rate_large_font_DP.png",
+      "caption": "Fig. 8",
+      "anchor": "A0.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.06973v1/combined_trajectories.png",
+      "caption": "Fig. 9",
+      "anchor": "A0.F9"
+    }
+  ]
+}

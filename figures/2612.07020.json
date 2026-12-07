@@ -1,0 +1,10 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.07020v1/fig_mode_usage.png",
+      "caption": "Fig. 5",
+      "anchor": "S7.F5"
+    }
+  ]
+}

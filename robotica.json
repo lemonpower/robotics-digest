@@ -1,40 +1,40 @@
 {
-  "fetchedAt": "2026-12-06T04:13:35.882000+00:00",
+  "fetchedAt": "2026-12-07T15:48:31.352000+00:00",
   "papers": {
     "2612.00725": {
       "id": "2612.00725",
       "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
-      "upvotes": 234,
+      "upvotes": 238,
       "date": "2026-12-01"
     },
     "2612.03411": {
       "id": "2612.03411",
       "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
-      "upvotes": 45,
+      "upvotes": 47,
       "date": "2026-12-02"
     },
     "2612.05163": {
       "id": "2612.05163",
       "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "upvotes": 39,
+      "upvotes": 42,
       "date": "2026-12-03"
     },
     "2612.05396": {
       "id": "2612.05396",
       "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
-      "upvotes": 32,
+      "upvotes": 33,
       "date": "2026-12-03"
     },
     "2612.03306": {
       "id": "2612.03306",
       "title": "Rethinking Active Perception with Passive VLMs",
-      "upvotes": 29,
+      "upvotes": 32,
       "date": "2026-12-02"
     },
     "2612.02821": {
       "id": "2612.02821",
       "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
-      "upvotes": 26,
+      "upvotes": 30,
       "date": "2026-12-01"
     }
   }
