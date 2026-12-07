@@ -865,6 +865,70 @@ issues.push({
       "caption": "原文图 4(a)：用于无人接管评测的 UR5e 抓方块工位。",
       "sourceDepth": "Reviewed paper",
       "cardSummary": "冻结 π0.5 后，不把人工接管只当普通回放数据：同时监督残差、纠正接管前的价值估计，并学习修正幅度。UR5e 真机 6,000 步插销 24/30 vs 冻结 EXPO-FT 6/30；移动烤面包机后的拨杆任务在同幅度上限和 4,000 步下为 21/30 vs 2/30。"
+    },
+    {
+      "id": "2612.04919",
+      "name": "Post-Grasp Retrieval",
+      "en": "Post-Grasp Retrieval in Cluttered Scenes via Zero-Shot VLM-guided Spatial Reasoning and Active Perception",
+      "titleZh": "利用零样本视觉语言空间推理与主动感知，从杂乱场景取出已抓住的物体",
+      "authors": [
+        "Seung Hoon Jeong",
+        "Eric Minjun Kim",
+        "Hansol Ryu",
+        "Jeongho Noh",
+        "Ayoung Kim"
+      ],
+      "org": "首尔大学机械工程系",
+      "track": "agentic",
+      "keywords": [
+        "Post-Grasp Retrieval",
+        "Active Perception",
+        "Spatial Reasoning"
+      ],
+      "first": "2026-12-03",
+      "batch": "2026-12-04",
+      "cardSummary": "抓住物体后有时不能直接往上提。该模块主动换视角，用 VLM 判断周围物体关系，再用几何间隙筛选实际取出方向。Franka Panda 同十个场景完成 10/10，垂直提取为 6/10；平均周边位移不一定全项目占优。",
+      "abstractZh": "本文只解决抓稳之后如何取出的问题。周围物体可能压住目标、支撑目标或遮挡边缘，点云也不一定完整。作者将主动观察、跨视角语义方向判断与几何空间检查结合，在不训练任务策略的情况下决定取出方向。",
+      "why": "把提取当成单纯的避障路径规划，可能因为初始接触判定无解或因为重建有缺口而误判安全。有些低扰动方向需结合材质、遮挡和周边物体的物理关系。",
+      "method": "体素地图选能补齐目标周边未知区域的观察位姿；若某次观测未消除目标体素的不确定性，对它降权。VLM 对候选方向在多个视图中的投影打分，汇回三维，再用 TSDF 重建表面对扫掠体积的间隙作二次评分并执行。该模块不接管整任务，也未演示执行卡住后的恢复。",
+      "result": "Isaac Sim 表 I：30 场景、270 次尝试的对照中，完整法提取成功率 96.2%，FetchBench 89.6%，带目标几何的 cuRobo 91.5%；非目标物体平移／旋转扰动 4.05 cm／40.44°，FetchBench 9.38 cm／83.10°、带目标 cuRobo 7.93 cm／65.02°。去掉观察失败惩罚，扰动升到 6.002 cm／56.22°，成功率仍 96.2%。真机 Franka Panda＋L515 同十场景：完整法 10/10，垂直和 RRT-C 均 6/10，几何单用 8/10，单视角 GPT-5.5 也是 10/10 但 ArUco 位移 17.50 cm，完整法 9.39 cm；垂直 8.02 cm 不能解读为完整法全指标优胜。",
+      "caveat": "初始抓取不计入任务成功率；扰动口径与成功率有不同筛选条件。真机只有十场景，主要用 ArUco 间接估计扰动；未证明拥挤货架、抽屉或隐藏力约束下也能恢复。对遮挡研究，可固定控制器比较主动视角、几何与触觉补全。",
+      "metric": "真机抓后取出：10/10 vs 垂直 6/10",
+      "picture": "https://arxiv.org/html/2612.04919v1/fig2_5.png",
+      "caption": "原文图 2：主动取景、VLM 三维方向评分和 TSDF 间隙检查组成抓后取出模块。",
+      "sourceDepth": "Reviewed paper",
+      "summary": "抓住物体后有时不能直接往上提。该模块主动换视角，用 VLM 判断周围物体关系，再用几何间隙筛选实际取出方向。Franka Panda 同十个场景完成 10/10，垂直提取为 6/10；平均周边位移不一定全项目占优。"
+    },
+    {
+      "id": "2612.04822",
+      "name": "UA-WMP",
+      "en": "UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains",
+      "titleZh": "以不确定性感知的世界模型改善复杂地形中的足式运动",
+      "authors": [
+        "Jimin Song",
+        "Yongsik Jin",
+        "Sang Jun Lee"
+      ],
+      "org": "全北国立大学、大邱庆北科学技术院",
+      "track": "rl",
+      "keywords": [
+        "World Model Perception",
+        "Uncertainty",
+        "Quadruped Locomotion"
+      ],
+      "first": "2026-12-03",
+      "batch": "2026-12-04",
+      "cardSummary": "深度越不可靠，策略越不应把它当真。UA-WMP 将预测不确定性输入 PPO，并让旧观测按置信度加权。A1 仿真六类地形每类 100 条评测，平面速度均方误差 0.044→0.029 (m/s)²，同为 10,000 次更新。",
+      "abstractZh": "在世界模型驱动的四足感知控制中，深度预测有误时，单一隐状态不告诉策略是否应该相信它。UA-WMP 在世界模型里学习位置相关的深度不确定性，再把该信号同时用于历史融合、控制输入、风险速度惩罚。",
+      "why": "斜窄通道和低净空需要精确地形感知，深度边缘或旧观察出错时仍以同样权重决策可能浪费可用信息。",
+      "method": "世界模型输出深度和空间不确定度，也估计后验与先验隐状态分歧。历史循环状态置信加权后与本体、当前隐状态一起给 PPO；低置信度时高速运动受到额外惩罚。PPO 梯度不经不确定性估计器反传，因此这不是 SuperMimic 式的可微想象策略优化。",
+      "result": "Isaac Lab 的 Unitree A1，4,096 个并行模拟体，控制 50 Hz、深度与模型每五步更新。WMP 与 UA-WMP 同为第 10,000 次迭代，每地形 100 条：六地形平均速度 MSE 0.044→0.029 (m/s)²；Tilt 0.114→0.020，Crawl 0.048→0.005；Gap 反而由 0.071→0.107，Tilt 回报也由 34.99→31.30。两个以 3DGS 重建的场景共四个上下行条件，MSE 平均 0.0213→0.0149 (m/s)²，但两项下行略差。",
+      "caveat": "全部是仿真，真实重建不等于真机。基线原论文训练到 100,000 次，这里只能说明同 10,000 次迭代的效果，不能断言收敛或 GPU 小时优势；未见逐项移除不确定性特征、历史加权、风险惩罚的对照。适合借鉴到遮挡补全：把补全置信度作为单独变量，观察控制器是否在补全不可靠时退回原图。",
+      "metric": "六地形速度 MSE：0.044→0.029 (m/s)²",
+      "picture": "https://arxiv.org/html/2612.04822v1/Figure/Figure1.jpg",
+      "caption": "原文图 2：相对 WMP 的新增模块以红色示出，不确定性进入历史融合、策略和速度惩罚。",
+      "sourceDepth": "Reviewed paper",
+      "summary": "深度越不可靠，策略越不应把它当真。UA-WMP 将预测不确定性输入 PPO，并让旧观测按置信度加权。A1 仿真六类地形每类 100 条评测，平面速度均方误差 0.044→0.029 (m/s)²，同为 10,000 次更新。"
     }
   ]
 });
