@@ -1,0 +1,20 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.09071v1/method.png",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09071v1/new_scene_overview.png",
+      "caption": "Fig. 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09071v1/trajectories_new.png",
+      "caption": "Fig. 8",
+      "anchor": "S3.F8"
+    }
+  ]
+}

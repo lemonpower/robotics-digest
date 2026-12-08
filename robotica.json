@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-12-07T15:48:31.352000+00:00",
+  "fetchedAt": "2026-12-08T04:10:24.905000+00:00",
   "papers": {
-    "2612.00725": {
-      "id": "2612.00725",
-      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
-      "upvotes": 238,
-      "date": "2026-12-01"
-    },
-    "2612.03411": {
-      "id": "2612.03411",
-      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
-      "upvotes": 47,
-      "date": "2026-12-02"
-    },
-    "2612.05163": {
-      "id": "2612.05163",
-      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-      "upvotes": 42,
-      "date": "2026-12-03"
-    },
-    "2612.05396": {
-      "id": "2612.05396",
-      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
-      "upvotes": 33,
-      "date": "2026-12-03"
-    },
-    "2612.03306": {
-      "id": "2612.03306",
-      "title": "Rethinking Active Perception with Passive VLMs",
-      "upvotes": 32,
-      "date": "2026-12-02"
-    },
-    "2612.02821": {
-      "id": "2612.02821",
-      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+    "2612.05701": {
+      "id": "2612.05701",
+      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
       "upvotes": 30,
-      "date": "2026-12-01"
+      "date": "2026-12-03"
+    },
+    "2612.05699": {
+      "id": "2612.05699",
+      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+      "upvotes": 21,
+      "date": "2026-12-03"
+    },
+    "2612.05284": {
+      "id": "2612.05284",
+      "title": "Robots Should Not Start Over",
+      "upvotes": 17,
+      "date": "2026-12-03"
+    },
+    "2612.07941": {
+      "id": "2612.07941",
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "upvotes": 15,
+      "date": "2026-12-04"
+    },
+    "2611.40739": {
+      "id": "2611.40739",
+      "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+      "upvotes": 14,
+      "date": "2026-11-30"
+    },
+    "2612.06455": {
+      "id": "2612.06455",
+      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+      "upvotes": 14,
+      "date": "2026-12-03"
     }
   }
 }

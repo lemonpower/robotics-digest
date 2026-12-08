@@ -1,0 +1,10 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.10615v1/fig_overview.png",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    }
+  ]
+}

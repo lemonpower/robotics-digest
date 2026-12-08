@@ -1,0 +1,70 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.09653v1/fig_teaser_reflex.png",
+      "caption": "Figure 1",
+      "anchor": "S0.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09653v1/fig_encoder.png",
+      "caption": "Figure 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09653v1/fig_slots_v2.png",
+      "caption": "Figure 3",
+      "anchor": "S2.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09653v1/fig_data.png",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09653v1/fig_qc_examples.png",
+      "caption": "Figure 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09653v1/fig_touchanything.png",
+      "caption": "Figure 6",
+      "anchor": "S3.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09653v1/fig_annotation_examples.png",
+      "caption": "Figure 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09653v1/touchwam_architecture_v3_reflex.png",
+      "caption": "Figure 8",
+      "anchor": "S4.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09653v1/fig_attention.png",
+      "caption": "Figure 9",
+      "anchor": "S4.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09653v1/fig_reflex.png",
+      "caption": "Figure 10",
+      "anchor": "S4.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09653v1/fig_real_all.png",
+      "caption": "Figure 11",
+      "anchor": "S6.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09653v1/fig_encoder_eval.png",
+      "caption": "Figure 15",
+      "anchor": "S6.F15"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.09653v1/figures/hand_crop_15x6_pressure_temporal_white.png",
+      "caption": "Figure 16",
+      "anchor": "S16.F16"
+    }
+  ]
+}

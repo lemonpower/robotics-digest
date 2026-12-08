@@ -1,0 +1,50 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.05284v1/fig2_execution.png",
+      "caption": "Figure 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05284v1/fig_franka_setup.png",
+      "caption": "Figure 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05284v1/fig_cross_task_experience.png",
+      "caption": "Figure 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05284v1/fig10_evaluation.png",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05284v1/fig_transfer_platforms.png",
+      "caption": "Figure 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05284v1/fig_transfer_sorting.png",
+      "caption": "Figure 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05284v1/fig_supp_toast.png",
+      "caption": "Figure D1",
+      "anchor": "A4.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05284v1/fig_supp_button.png",
+      "caption": "Figure E1",
+      "anchor": "A5.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05284v1/fig_supp_reuse.png",
+      "caption": "Figure E1",
+      "anchor": "A5.F2"
+    }
+  ]
+}

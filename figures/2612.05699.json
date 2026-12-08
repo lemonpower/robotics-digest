@@ -1,0 +1,105 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/method_overview_2.png",
+      "caption": "Figure 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/benchmark_examples.png",
+      "caption": "Figure 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/benchmark_construction_v2.png",
+      "caption": "Figure 7",
+      "anchor": "S6.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/correlation_heatmap_mv.png",
+      "caption": "Figure 8",
+      "anchor": "S7.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/correlation_heatmap_mvs.png",
+      "caption": "Figure 9",
+      "anchor": "S7.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/visual_pca_depth_by_model.png",
+      "caption": "Figure 10",
+      "anchor": "S7.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/case_study_rgb.png",
+      "caption": "Figure 12",
+      "anchor": "S8.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/case_study_size.png",
+      "caption": "Figure 13",
+      "anchor": "S8.F13"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/human_review_interface.png",
+      "caption": "Figure 14",
+      "anchor": "S9.F14"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/rejected_examples.png",
+      "caption": "Figure 15",
+      "anchor": "S9.F15"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/A01_cross_view_match.png",
+      "caption": "论文插图",
+      "anchor": "S9.SS3.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/A03_low_error_recognition_classification.png",
+      "caption": "论文插图",
+      "anchor": "S9.SS3.fig2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/A02_long_horizon_planning.png",
+      "caption": "论文插图",
+      "anchor": "S9.SS3.fig3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/A08_task_centric_perception_reasoning.png",
+      "caption": "论文插图",
+      "anchor": "S9.SS3.fig4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/A05_progress_recognition.png",
+      "caption": "论文插图",
+      "anchor": "S9.SS3.fig5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/A06_relative_distance_perception.png",
+      "caption": "论文插图",
+      "anchor": "S9.SS3.fig6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/A07_relative_position_localization.png",
+      "caption": "论文插图",
+      "anchor": "S9.SS3.fig7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/A04_next_step_planning.png",
+      "caption": "论文插图",
+      "anchor": "S9.SS3.fig8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/A09_trajectory_decision.png",
+      "caption": "论文插图",
+      "anchor": "S9.SS3.fig9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.05699v1/A10_viewpoint_translation.png",
+      "caption": "论文插图",
+      "anchor": "S9.SS3.fig10"
+    }
+  ]
+}
