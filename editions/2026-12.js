@@ -932,3 +932,214 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-07",
+  "date": "2026-12-07",
+  "batch": "2026-12-07",
+  "curated": true,
+  "title": "Closing the Loop from Task Plans to Contact Dynamics",
+  "scope": "arXiv Robotics：61 条主分类新提交、13 条交叉收录、36 条版本替换。五篇均为主分类首发并已核对 v1 全文。SuperMimic 原文最新仍是 v3（11 月 19 日），本期两篇 Robot RL 不是直接后续。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：三份工作分别把故障反馈、技能结果和实际物体响应接回控制。一个是多机器人端到端系统，另外两个是落在不同环节的模块。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：两篇分别把深度残差接入人形策略的部署端，以及把接触力先验接入 PPO 的训练端；两者不应都当成真机力反馈。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：对触觉与闭环控制，最值得做的是保持控制器不变，单独引入主动探测或直接接触信号，对比整任务成功、恢复正确率与最差场景。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.06597",
+      "name": "Context-Aware Failure Recovery",
+      "en": "Context-Aware Failure Recovery for Long-Horizon Agentic Robot Task Execution",
+      "titleZh": "面向长程智能体机器人任务的上下文感知失败恢复",
+      "authors": [
+        "Gyuree Kang",
+        "David Hyunchul Shim"
+      ],
+      "org": "韩国科学技术院（KAIST）电气工程系",
+      "track": "agentic",
+      "keywords": [
+        "Failure Recovery",
+        "Replanning",
+        "Mobile Manipulation"
+      ],
+      "first": "2026-12-03",
+      "cardSummary": "长程执行里，规划出错和动作没执行到位都会让机器人停住。作者用同一个恢复模块读目标、当前状态和失败历史，再决定重规划、补一步动作或终止。100 条留出恢复样本上正确率 87%，直接生成基线 70%；真机 30 次执行故障中 28 次响应正确，按故障事件而非整任务计。",
+      "abstractZh": "机器人规划和物理执行通常各有一套错误处理。本文把两种故障放到同一个上下文接口：恢复器判断原计划是否还可用、选择可落地的修补动作，必要时把控制权交回规划器。验证覆盖独立测试集与移动操作机器人。",
+      "why": "同一个抓取失败，可能要先调整站位，也可能说明原计划根本不可行。只根据报错标签重试会重复错误；让大模型整段重写则可能丢掉仍然有效的步骤。",
+      "method": "VLM 生成技能序列，符号 Plan Critic 检查前置条件，执行器调用导航、接近和操作等技能。两个环节的失败都转交恢复器，输入任务目标、现场状态、失败动作与历史。模型先判恢复类型，再做动作选择或给已有、与现场对象绑定的候选动作排序；辅助监督预测状态谓词。新增点是让规划与执行共享恢复接口，并约束恢复动作必须在已有技能里可执行。",
+      "result": "训练 10,139 条，验证 200 条，测试 100 条。完整法正确率 87%，直接微调生成 70%，同结构去掉谓词监督 80%；单样本恢复推理 0.025 秒，直接生成 0.277 秒，不含机器人动作。三项真机任务、42 次任务规划尝试中，规划阶段 59/60 个恢复触发处理正确；物理执行阶段 28/30 个恢复事件响应正确，其中 Approach 类 24/26。",
+      "caveat": "恢复事件正确率不等于任务完成率；执行证据偏向重新接近或调整站位，跨楼层送咖啡是演示，不是成组对照。下一步应用同一规划器、技能库与故障脚本，对比统一恢复、单一重试和完整重规划的端到端成功率及恢复耗时。",
+      "metric": "恢复分类：87% vs 直接生成 70%；真机执行恢复 28/30",
+      "picture": "https://arxiv.org/html/2612.06597v1/figures/overview.jpg",
+      "caption": "原文图 1：规划检查与物理执行把错误反馈到同一个恢复模块，再决定如何继续。",
+      "batch": "2026-12-07",
+      "summary": "长程执行里，规划出错和动作没执行到位都会让机器人停住。作者用同一个恢复模块读目标、当前状态和失败历史，再决定重规划、补一步动作或终止。100 条留出恢复样本上正确率 87%，直接生成基线 70%；真机 30 次执行故障中 28 次响应正确，按故障事件而非整任务计。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.06958",
+      "name": "Genie Master-Harness",
+      "en": "Genie Master-Harness: An Embodied Continual Harness for Persistent Multi-Robot Work",
+      "titleZh": "Genie Master-Harness：面向持续多机器人作业的具身执行框架",
+      "authors": [
+        "JianHeng Song",
+        "Mingjie Pan",
+        "Yue Zhou",
+        "Sukai Wang",
+        "Runkun Ju",
+        "Xiaowei Cai",
+        "Shijie Wu",
+        "Shaowei Li",
+        "Long Zhang",
+        "Youlun Peng",
+        "Wangzheng Wang",
+        "JiangHan",
+        "Yifei Wei",
+        "Xiaoya Lu",
+        "Sen Chen",
+        "Zonghua Chen",
+        "Xindong He",
+        "Maoqing Yao",
+        "Guanghui Ren"
+      ],
+      "org": "智元机器人（上海）、北京大学、北京航空航天大学、上海交通大学、同济大学",
+      "track": "agentic",
+      "keywords": [
+        "Multi-Robot Orchestration",
+        "Execution Feedback",
+        "Persistent Memory"
+      ],
+      "first": "2026-12-04",
+      "cardSummary": "机器人团队做服务任务时，发出指令还不够，系统得知道每台机器人能做什么、刚才是否做成以及中断后从哪里继续。Genie 用结构化的执行协议连接智能体与低层策略，读回结果并重新选择动作；六项真机任务的端到端平均成功率为 78.67%，VLM 双系统基线为 38.83%。",
+      "abstractZh": "论文研究持续多机器人作业：把任务分配、视觉指引、低层动作、结果核验与持久状态串到同一运行框架。实际比较了系统能否完成整项任务与能推进多少步骤，而不是只看规划文本。",
+      "why": "自然语言接口很难同时传清楚目标物、操作姿态、动作完成条件和跨机器人的交接状态。复杂任务中的失败，有些其实出在接口与反馈，并非规划器不知道下一步。",
+      "method": "EEP 约定四类信息：技能能力、目标指引、执行反馈和任务连续性。高层智能体选机器人与技能，可以下发文本、标注图像或参考图；控制器完成动作后回传可核验状态，框架据此重试、继续或交接。任务状态跨时间和机器人保存。与只传文本指令的双系统相比，改进点是使提示、执行结果和持续状态可被后续决策直接使用。",
+      "result": "六项真实场景任务等权平均：完整任务成功率 78.67%，VLM Dual-system 38.83%；部分完成度 89.71% vs 61.31%。完整系统表现最低的接待客人任务只有 45% 成功。独立拣货消融：每种配置 100 次随机摆放，目标引导 83%，再加参考图 94%；成功试次所用时间 32→16 秒。",
+      "caveat": "主结果对比的是完整系统：调度、提示与低层策略都可能贡献增益，不能归因于长期记忆单一模块；成功试次耗时也不能代表包含失败的平均工时。适合借鉴的是固定技能控制器，只切换执行反馈或跨机器人状态，测交接和恢复的独立贡献。",
+      "metric": "六项真机宏平均成功率：78.67% vs VLM Dual-system 38.83%",
+      "picture": "https://arxiv.org/html/2612.06958v1/gm_framework-styled.png",
+      "caption": "原文图 2：执行协议把机器人能力、动作指引、结果反馈和跨任务状态连起来。",
+      "batch": "2026-12-07",
+      "summary": "机器人团队做服务任务时，发出指令还不够，系统得知道每台机器人能做什么、刚才是否做成以及中断后从哪里继续。Genie 用结构化的执行协议连接智能体与低层策略，读回结果并重新选择动作；六项真机任务的端到端平均成功率为 78.67%，VLM 双系统基线为 38.83%。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.07122",
+      "name": "AP-SysID",
+      "en": "Same Look, Different Physics: Active Online Physical Identification for Precise Manipulation",
+      "titleZh": "外观相同、物理特性不同：面向精细操作的在线主动辨识",
+      "authors": [
+        "Weixing Chen",
+        "Yue Chen",
+        "Tianhao Cai",
+        "Tao Pu",
+        "Yang Liu",
+        "Liang Lin"
+      ],
+      "org": "X-Era AI Lab、中山大学、鹏城实验室",
+      "track": "agentic",
+      "keywords": [
+        "Online System Identification",
+        "Active Probing",
+        "Model Predictive Control"
+      ],
+      "first": "2026-12-04",
+      "cardSummary": "颜色和形状相同的物体也可能有不同摩擦和质心。AP-SysID 观察物体对短动作的响应，更新控制器的物理参数。Franka T 形物体实验每配置仅 3 次：固定参数 MPC 终点 IoU 38.3%，在线辨识 56.0%，再加 20 mm 探测为 74.6%。",
+      "abstractZh": "固定动力学假设在遮挡配重或摩擦变化时会失效。本文识别闭环控制所需的少数物理参数，推理时不更新辨识器权重。它可接到模型预测控制器或给上层物理智能体提供状态，不是独立的完整机器人智能体。",
+      "why": "单帧看不出隐藏配重，高清补全也不一定能解决；关键证据是物体对已知动作的响应。显式地让机器人试探，有助于区分外观相同的物体。",
+      "method": "轻量冻结 MLP 读短窗口里的动作与几何观测，不依赖测力，回归四个物理参数，再投影到物理可行范围。估计更新下游 MPC 的动力学，也可转换为文本给 PhyAgentOS；动作反馈随后再次进入辨识器。创新在于把物理辨识做成共享、可在执行中干预控制的接口。",
+      "result": "VIP-Bench 的固定位置设置比较可见与隐藏配重，每设置 15 个试次：与固定参数 MPC 相比终点 IoU 分别提高 10.23、8.44 个百分点，但严格成功率两者都仅从 0% 升到 6.7%。随机位置每设置 30 次，IoU 上升，严格成功率没有提高。Franka Research 3 每配置 3 次：固定 MPC、在线辨识、加 20 mm 主动探测，平均终点 IoU 依次 38.3%、56.0%、74.6%，成功 1/3、2/3、3/3；PhyAgentOS 接入辨识后 IoU 31.8%→56.9%，成功 0/3→2/3。",
+      "caveat": "真机样本小，不能把 3/3 当稳定成功率。方法还用 10 条真实轨迹的 23 段响应配合模拟回放做训练适配，不是完全零样本迁移。建议在相同 MPC 下比较纯视觉、主动探测和直接触觉或力反馈，并同时报告末端对齐误差与严格任务成功。",
+      "metric": "真机平均终点 IoU：38.3%→56.0%→74.6%，各 3 次",
+      "picture": "https://arxiv.org/html/2612.07122v1/method.png",
+      "caption": "原文图 2：动作和短时观测先估计物理参数，估计结果再反馈给下游控制。",
+      "batch": "2026-12-07",
+      "summary": "颜色和形状相同的物体也可能有不同摩擦和质心。AP-SysID 观察物体对短动作的响应，更新控制器的物理参数。Franka T 形物体实验每配置仅 3 次：固定参数 MPC 终点 IoU 38.3%，在线辨识 56.0%，再加 20 mm 探测为 74.6%。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.06923",
+      "name": "CURRY",
+      "en": "CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation",
+      "titleZh": "CURRY：基于视觉条件残差学习的敏捷全身运动操作",
+      "authors": [
+        "Zhixing Zhang",
+        "Yinhuai Wang",
+        "Zixuan Zhuang",
+        "Yansong Zhang",
+        "Qihan Zhao",
+        "Jiayang He",
+        "Koukou Luo",
+        "Ping Tan"
+      ],
+      "org": "香港科技大学、深圳河套学院",
+      "track": "rl",
+      "keywords": [
+        "Whole-Body Control",
+        "Residual Policy",
+        "Sim-to-Real"
+      ],
+      "first": "2026-12-04",
+      "cardSummary": "让人形机器人一边保持平衡一边跟踪物体。CURRY 用强化学习先学稳定的全身动作，再从第一视角深度学习对关节动作的残差。MuJoCo 零样本跨仿真中，搬箱、接抛球、单手运球分别成功 7/10、10/10、4/10，直接视觉行为克隆三项都是 0/10；真机未能成功运球。",
+      "abstractZh": "一个端到端视觉策略要同时重学平衡和物体反馈，容易对仿真图像和动力学过拟合。CURRY 把动作主体留给本体运动策略，只把需要响应物体的部分交给视觉。",
+      "why": "已学会稳定接球或搬箱的动作先验，不应只因输入多了摄像头就完全重训。关键是把教师知道物体位置时会做的额外动作提取出来。",
+      "method": "先用 PPO 训练不见物体的本体动作跟踪器及能读仿真物体状态的专家。沿专家运行状态同时查询两个冻结策略，以相同状态下的关节指令差作为监督。部署时只用最近四帧机载深度、本体信息和基础动作，预测残差并相加；视觉残差是行为克隆，不是用视觉直接跑 RL。",
+      "result": "Isaac Gym 搬箱、接抛球、运球成功率 86.0%/95.5%/50.5%，直接视觉 BC 79.5%/94.0%/49.0%，视觉 DAgger 60.0%/93.0%/22.5%；无残差三项均 0%。直接与残差 BC 共用 10,000 条教师回合；DAgger 和视觉 RL 各 2,000 万环境步，文中报告 RTX 4090，未给可比的总耗时或 GPU 小时。跨到 MuJoCo 分别 7/10、10/10、4/10，直接 BC 三项 0/10。Unitree G1 以 50 Hz 演示搬箱与接抛球，运球未成功。",
+      "caveat": "三项任务不是同一个任务泛化策略；真实深度缺失、噪声和有限视场使精准的手球接触失败。跨仿真领先值得关注，但没有足量真机对照，不能宣称真机成功率同样提高。可用同一基础策略评估深度、触觉残差与二者组合。",
+      "metric": "MuJoCo 迁移：7/10、10/10、4/10 vs 直接视觉 BC 三项 0/10",
+      "picture": "https://arxiv.org/html/2612.06923v1/figure/framework_overview.png",
+      "caption": "原文图 2：先分别训练本体基础策略和可见物体的专家，再对同状态动作之差做行为克隆。",
+      "batch": "2026-12-07",
+      "summary": "让人形机器人一边保持平衡一边跟踪物体。CURRY 用强化学习先学稳定的全身动作，再从第一视角深度学习对关节动作的残差。MuJoCo 零样本跨仿真中，搬箱、接抛球、单手运球分别成功 7/10、10/10、4/10，直接视觉行为克隆三项都是 0/10；真机未能成功运球。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.07133",
+      "name": "Adversarial Force Priors",
+      "en": "Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour",
+      "titleZh": "超越运动先验：用对抗式力先验改善人形机器人跑酷泛化",
+      "authors": [
+        "Haizhou Wang",
+        "Yiting He",
+        "Chaoyue Xing",
+        "Cailan Ling",
+        "Yulong Fu",
+        "Daqi Liu",
+        "Yiding Ji",
+        "Chencheng Dong"
+      ],
+      "org": "香港科技大学（广州）、智元机器人、澳大利亚国立大学",
+      "track": "rl",
+      "keywords": [
+        "Adversarial Force Prior",
+        "Humanoid Parkour",
+        "Contact Dynamics"
+      ],
+      "first": "2026-12-04",
+      "cardSummary": "人形机器人翻越时，手摸到障碍物不代表借力方向正确。作者把仿真中取得的接触力和链节加速度加入对抗奖励。A3 Ultra 在四个训练范围边界条件各做 5 次真机测试，共成功 19/20，最难的 130 cm 正向障碍为 4/5。",
+      "abstractZh": "研究如何让单个跑酷动作示范迁移到不同高度和角度的障碍。只模仿姿态时，轨迹看着像，实际接触的方向和负载却可能完全不同。力先验让强化学习在训练中模仿相应的接触动力学。",
+      "why": "碰到箱顶和碰到正面都可以记为接触，但前者能提供向上的法向反力，后者可能主要向后顶。二值接触或纯关节姿态难以区分这两种情况。",
+      "method": "在 MJLab 重放一条越过 100 cm 障碍的重定向动作，配以前走、后走、站立片段，获取接触力和线／角加速度。PPO 同时优化任务奖励、运动判别和力判别；判别器按相对障碍的位置和阶段做条件化，课程逐步扩大障碍变体。力是训练信号，部署策略只读本体、机载深度和速度指令。",
+      "result": "31 自由度 A3 Ultra，2 张 RTX 5090 训练 20,000 次迭代，部署 50 Hz。固定仿真消融每配置 100 次：仅运动先验 0%；加入加速度 80%；加入接触力 100%；完整法 100%。在训练范围边界四条件（70 cm、130 cm 正向，100 cm 左右各 30°），完整法每条件仿真 100 次均成功；真机各 5 次共 19/20，130 cm 为 4/5。不能用迭代数替代环境步数、墙钟或 GPU 小时。",
+      "caveat": "真机条件在训练几何范围边界，并非分布外障碍；真机没有逐项复现仿真消融。参考轨迹跟踪沿用 BeyondMimic 设定，不是 SuperMimic 直接后续。下一步应在受控真机条件下分离力先验与课程的影响，并检验材料、形状变化。",
+      "metric": "真机四个范围边界条件：19/20，最差 130 cm 为 4/5",
+      "picture": "https://arxiv.org/html/2612.07133v1/contact_force_guidance.png",
+      "caption": "原文图 3：箱顶和正面接触的法向反力方向不同；箭头为示意，不是真机测得的力。",
+      "batch": "2026-12-07",
+      "summary": "人形机器人翻越时，手摸到障碍物不代表借力方向正确。作者把仿真中取得的接触力和链节加速度加入对抗奖励。A3 Ultra 在四个训练范围边界条件各做 5 次真机测试，共成功 19/20，最难的 130 cm 正向障碍为 4/5。",
+      "sourceDepth": "Reviewed paper"
+    }
+  ]
+});
