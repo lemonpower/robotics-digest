@@ -1143,3 +1143,196 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-08",
+  "date": "2026-12-08",
+  "batch": "2026-12-08",
+  "curated": true,
+  "title": "Contact Feedback, Shared Dynamics, and Executable Transitions",
+  "scope": "arXiv Robotics：212 条主分类新提交、41 条交叉收录、82 条版本替换。五篇均为主分类首发，已核对 v1 全文。SuperMimic 原文最新仍为 11 月 19 日 v3；ContactForge 是灵巧操控的方法延伸，不是 SuperMimic 的版本修订。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：ToaSt 在技能代码内响应触觉，LoopVLN 将完成、中断与局部反馈交还高层。两篇都验证执行接口，而非只评价推理。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：ContactForge 共享接触动力学，LuBan 在四足想象轨迹中处理触地梯度，PhysBridge 以执行结果训练技能衔接。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：触觉应分别评估它对高层决策、低层及时停手和世界模型的价值；效率也要分别记账，不混用 GPU 小时、墙钟和环境步。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.10533",
+      "name": "ToaSt",
+      "en": "ToaSt: Touch as a State for Agentic Robot Manipulation",
+      "titleZh": "把触觉变成状态：面向智能体机器人的操作",
+      "authors": [
+        "Jaewon Youm",
+        "Jimin Lee",
+        "Jinwoo Shin"
+      ],
+      "org": "KAIST、Physics Sim Lab",
+      "track": "agentic",
+      "keywords": [
+        "Tactile Sensing",
+        "Code-as-Policies",
+        "Reactive Manipulation"
+      ],
+      "first": "2026-12-07",
+      "batch": "2026-12-08",
+      "summary": "遮挡下不能等 VLM 看完下一张触觉图再停手。ToaSt 把接触、压入和滑移等转成代码可读状态，低层技能可自行响应。两项持续仿真的反应任务各 20 回合，相对原始触觉图，成功率从 60%→95% 和 0%→85%。",
+      "cardSummary": "遮挡下不能等 VLM 看完下一张触觉图再停手。ToaSt 把接触、压入和滑移等转成代码可读状态，低层技能可自行响应。两项持续仿真的反应任务各 20 回合，相对原始触觉图，成功率从 60%→95% 和 0%→85%。",
+      "abstractZh": "作者比较两种把触觉接进智能体的方式：让大模型直接读触觉图像，或把图像转换成可供模型和控制程序共享的物理状态。后一种不只压缩输入，也允许正在运行的技能判断何时停、何时继续，无需每次接触都再问大模型。",
+      "why": "原始触觉图对视觉语言模型可读，却很难直接作为控制代码中的条件。一旦环境持续推进，抓取、触碰或滑移事件可能在下一次推理前就结束。",
+      "method": "用仿真标签训练六个解释头，结合无接触参考与夹爪开度，从两侧触觉垫估计接触、压入、剪切、接触中心、手内转动、滑移及刚度、粗糙度等字段。直接动作智能体把状态加进观察；Code-as-Policies 智能体通过接口读取状态，原语每步都能检测停止条件。创新是让同一份触觉状态同时服务高层推理和低层实时分支。",
+      "result": "UniVTAC 7 项与 OpenViTac 9 项仿真中，同一 CaP 框架以生成模型使用原始触觉图为对照：Astra 73.6%→85.3%，Fable 78.9%→96.7%，每回合模型调用成本分别下降 15%、31%。持续仿真的 Penetrate Box、Occluded Handover 各 20 回合，成功率 60%→95%、0%→85%。三任务字段消融中，只有完整状态能在每一项都达到至少 90%；单独手内转动字段可把特定插块从 40% 提到 100%，但不能一项通吃。",
+      "caveat": "所有操控评测都是仿真，不能推定解释器适用于真机的传感器漂移或泛化材料。HDMI 插入失败案例还表明触觉状态判断正确也可能因搜索动作不收敛而失败。下一步应固定动作代码，比较图像、结构化触觉和直接力信号，并分别记录误报、停手时延与完成率。",
+      "metric": "持续仿真反应：60%→95%；0%→85%",
+      "picture": "https://arxiv.org/html/2612.10533v1/teaser_wide.png",
+      "caption": "原文图 1：触觉图像被转成可供模型和代码直接读取的物理状态；旁列展示两套仿真基准的成功率与开销。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.08956",
+      "name": "LoopVLN",
+      "en": "LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation",
+      "titleZh": "双环智能体导航：耦合高层推理与 VLA 执行",
+      "authors": [
+        "Ning Yang",
+        "Ziheng He",
+        "Jianhua Yang",
+        "Jiabing Yang",
+        "Qisen Ma",
+        "Bing Wang",
+        "Jing Liu",
+        "Nianfeng Liu",
+        "Yan Huang"
+      ],
+      "org": "南京大学、中国科学院自动化研究所、中国科学院大学、北京航空航天大学、FiveAges",
+      "track": "agentic",
+      "keywords": [
+        "Vision-Language Navigation",
+        "Execution Monitoring",
+        "Replanning"
+      ],
+      "first": "2026-12-05",
+      "batch": "2026-12-08",
+      "summary": "高层 VLM 不必为每小步导航都推理。LoopVLN 让低层 VLA 用新观察闭环执行，高层只在需要改路线或回退时介入。Unitree G1 三个场景各 10 次，30/30 成功；MIP 29/30、LightNav-0 26/30。",
+      "cardSummary": "高层 VLM 不必为每小步导航都推理。LoopVLN 让低层 VLA 用新观察闭环执行，高层只在需要改路线或回退时介入。Unitree G1 三个场景各 10 次，30/30 成功；MIP 29/30、LightNav-0 26/30。",
+      "abstractZh": "论文把语言目标解析、局部动作和纠错分开，还把低层执行的结束条件与报告接回上层。其核心贡献是闭环导航控制，而不是仅提高图像到动作的预测性能。",
+      "why": "长程语言导航既需要知道该走哪个门，也需要低延迟地调整每一步。把所有判断交给远端 VLM 会增加调用开销；完全交给低层策略则缺少全局重规划。",
+      "method": "冻结 VLM 在外环解释指令、选择子目标和工具；小型 VLA 在内环观察更新后连续执行多段动作。监控器处理子目标完成、中断或预算耗尽，带执行报告返回外环；几何回退帮助回到可能错过的开口。差异在于低层不是开环动作翻译器，外环也不只接收新画面，还能读到上次执行的结果。",
+      "result": "OpenNav-100 三轮，同 GPT-6.1 Sol 主干下，成功率 77.7±0.6% 对 HarnessVLN 71.7±1.2%，高层调用 6.9 对 22.4 次/回合，三轮中位耗时的平均 66.8 对 596.2 秒。最佳一轮 78% 去监控降到 70%，去报告降到 75%。R2R-CE 未见验证集 74.3%，RxR-CE 英语 1,000 条未在 RxR 上训练为 72.1%。G1 真机三场景 30 次、无真机微调，成功 30/30，MIP 29/30，LightNav-0 26/30；对 MIP 平均有效耗时 3.8 对 11.9 分钟。",
+      "caveat": "每个真机场景只重复一条指令，三个场景不能覆盖动态障碍、跨楼层或新语言指令。仿真消融支持监控和报告的作用，但硬件未逐项拆解；后续应增加新路线、新指令与人为阻塞，并报告恢复后的任务成功率。",
+      "metric": "G1 三场景：30/30 vs MIP 29/30、LightNav-0 26/30",
+      "picture": "https://arxiv.org/html/2612.08956v1/fig2_v6.png",
+      "caption": "原文图 2：高层选子目标，低层持续看图执行；监控与执行报告负责把控制权交回高层。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.11705",
+      "name": "ContactForge",
+      "en": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+      "titleZh": "共享接触中心世界模型，降低灵巧技能的学习成本",
+      "authors": [
+        "Lifang Liang",
+        "Leiyao Cui",
+        "Lecheng Ruan",
+        "Zihang Zhao"
+      ],
+      "org": "HEC Future Lab",
+      "track": "rl",
+      "keywords": [
+        "Differentiable World Model",
+        "Dexterous Manipulation",
+        "Contact Dynamics"
+      ],
+      "first": "2026-12-07",
+      "batch": "2026-12-08",
+      "summary": "不同灵巧技能可以共用手—物体动力学，不必共用一套控制动作。ContactForge 让各技能共享显式接触的可微世界模型。在 DexHOI 52 条手内旋转的联合学习对照里，88.5% / 0.10 GPU 小时每条，对逐条训练的 SuperMimic 改编基线 84.6% / 0.43。",
+      "cardSummary": "不同灵巧技能可以共用手—物体动力学，不必共用一套控制动作。ContactForge 让各技能共享显式接触的可微世界模型。在 DexHOI 52 条手内旋转的联合学习对照里，88.5% / 0.10 GPU 小时每条，对逐条训练的 SuperMimic 改编基线 84.6% / 0.43。",
+      "abstractZh": "这是一篇明确把 SuperMimic 式想象梯度迁移到灵巧手的工作，不是 SuperMimic 新版本或原人形基准复现。作者分开验证共享世界模型本身的收益，以及在共享模型中显式建模接触的额外收益。",
+      "why": "灵巧手示范间有可复用的碰撞和接触规律，但不同物体、抓法与目标姿态仍可能需要不同的策略。把动力学和控制器全绑在一起会反复学习相同的物理过程。",
+      "method": "用逆运动学把 DexHOI 人手示范重定向到机器人手。多条示范对应的控制策略收集交互，共享模型将接触作为输入并预测接触变化。优化策略时冻结模型，经想象轨迹对动作反传，控制器仍按示范独立。新示范先冻结预训练世界模型优化 100 次迭代，再允许模型与策略一起更新。",
+      "result": "联合训练 80 条拾放与 52 条手内旋转，成功要求物体平移误差低于 20 mm、转角误差低于 30°。拾放完整法和逐条 SuperMimic 改编均为 100%，平均训练终止成本 0.06 对 0.18 GPU 小时/条；旋转 88.5% / 0.10 对 84.6% / 0.43，去接触是 80.8% / 0.12。留出的 8 条旋转，完整法 100% / 0.034，去接触 87.5% / 0.064，逐条改编基线 87.5% / 0.393。留出轨迹结果包含训练，不是零样本。",
+      "caveat": "GPU 小时按每条示范摊销，不是墙钟时间、环境步数或策略吞吐。逐条训练基线不等于 SuperMimic 原文的共享大规模人形设置。实验为仿真；还需真机测接触预测、跨物体迁移，以及同资源下任意共享模型是否有相同收益。",
+      "metric": "DexHOI 旋转 88.5% / 0.10 GPU-h vs 84.6% / 0.43",
+      "picture": "https://arxiv.org/html/2612.11705v1/framework.png",
+      "caption": "原文图 2：多条示范对应的策略共享接触动力学，但仍各自通过想象轨迹优化。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.08572",
+      "name": "LuBan",
+      "en": "LuBan: Learned-Dynamics Unrolled Backpropagation with Adversarial Natural-Gait Priors for Quadruped Locomotion",
+      "titleZh": "用学习动力学反传和对抗式步态先验优化四足运动",
+      "authors": [
+        "Leihong Xu",
+        "Kun Zhang",
+        "Zhaoyang Cai",
+        "Lei Zhang"
+      ],
+      "org": "北京建筑大学智能科学与技术学院",
+      "track": "rl",
+      "keywords": [
+        "Quadruped Locomotion",
+        "Differentiable Dynamics",
+        "Contact Gradients"
+      ],
+      "first": "2026-12-05",
+      "batch": "2026-12-08",
+      "summary": "参考步态只覆盖少量高度和速度，逐帧跟踪会限制迈步幅度。LuBan 从 PPO 初始化，经残差世界模型反传软着陆和步态目标。Isaac Gym 楼梯成功率 46.8% 对匹配 PPO 的 27.5%，微调环境步数为 1.23 亿对 4.915 亿。",
+      "cardSummary": "参考步态只覆盖少量高度和速度，逐帧跟踪会限制迈步幅度。LuBan 从 PPO 初始化，经残差世界模型反传软着陆和步态目标。Isaac Gym 楼梯成功率 46.8% 对匹配 PPO 的 27.5%，微调环境步数为 1.23 亿对 4.915 亿。",
+      "abstractZh": "不是照着示范复刻关节角，而是保留自然步态节奏，同时让速度、步长、身体高度能随指令变化。研究还处理接触离散切换导致的梯度不连续。",
+      "why": "逐帧模仿名义高度的轨迹，很难让同一策略低伏快走或面对不同落脚地形。只有速度奖励又可能以猛烈落地换取速度。",
+      "method": "先用固定 0.30 m 高度的 PPO 步态策略初始化。在仿真回放上学带接触的残差世界模型、训练按步态条件化的判别器；更新策略时在模型中展开 32 步，同时用着陆、碰撞和地形近似梯度，以及随高度调整的步态先验。潜变量对齐让自适应模式借用已经学到的指令步态。引用 SuperMimic 作相关方法，但不是复现或直接后续。",
+      "result": "Isaac Gym 4,096 组并行环境，单张 RTX 2080 Ti。匹配微调 PPO 在 4.915 亿环境步、LuBan 在 1.23 亿环境步时，有效速度 MAE 0.359→0.189 m/s，高度 MAE 5.97→2.73 cm，平均楼梯通过率 27.5%→46.8%。去接触梯度速度误差反而降到 0.161 m/s，但着地速度升至 1.62 m/s，完整法为 1.06；这说明稳定落地与追速度存在权衡。",
+      "caveat": "环境步数比较只针对微调，不含 PPO 初始化或想象步数，也不等于训练耗时或 GPU 小时。自研 Qua 真机用同一检查点演示五步态、低伏、抗推和室外地形，但未报告成组真机成功率。下一步适合在匹配墙钟与硬件下复测更难地形。",
+      "metric": "仿真爬楼 46.8% vs 27.5%；速度 MAE 0.189 vs 0.359 m/s",
+      "picture": "https://arxiv.org/html/2612.08572v1/LuBan_v2.png",
+      "caption": "原文图 2：仿真回放训练残差动力学，策略从 32 步想象轨迹反传接触和步态梯度。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.09024",
+      "name": "PhysBridge",
+      "en": "PhysBridge: Learning Humanoid Skill Transitions to Target Motion States",
+      "titleZh": "PhysBridge：学习通往目标运动状态的人形技能衔接",
+      "authors": [
+        "Jeong tae Lee",
+        "Seokju Lee",
+        "Jeonghyeok Lim",
+        "Doo-Yeol Koh",
+        "Kyung-Soo Kim"
+      ],
+      "org": "KAIST、韩国机械研究院（KIMM）",
+      "track": "rl",
+      "keywords": [
+        "Humanoid Skill Transitions",
+        "Motion Tracking",
+        "Hindsight Relabeling"
+      ],
+      "first": "2026-12-05",
+      "batch": "2026-12-08",
+      "summary": "动作接得顺不等于机器人能接住：若下一技能从腾空开始，前一段必须先建立起跳速度。PhysBridge 让生成器与 PPO 跟踪器交替学习。Isaac Lab 跳跃入口成功率 87.0%，CondMDI 11.7%；真机 G1 有动作演示，没有成组成功率。",
+      "cardSummary": "动作接得顺不等于机器人能接住：若下一技能从腾空开始，前一段必须先建立起跳速度。PhysBridge 让生成器与 PPO 跟踪器交替学习。Isaac Lab 跳跃入口成功率 87.0%，CondMDI 11.7%；真机 G1 有动作演示，没有成组成功率。",
+      "abstractZh": "目标是在当前动作和指定下一个技能的入口之间生成物理可执行的过渡。不只让姿态接得顺，还要让速度与接触状态满足下一段动作的要求。",
+      "why": "关节轨迹插值可能几何上平滑，却未给腾空或转向预留足够动量。仅训练跟踪器很难补救生成器给出的、物理上不合适的参考。",
+      "method": "由运动生成器给出多个桥接候选，部分候选补入目标技能的起跳等准备动作；PPO 跟踪器在仿真执行，生成器用执行结果更新。失败候选也可用：将目标改标为实际到达的状态，形成有效训练对。交替训练让参考和跟踪能力互相适配。",
+      "result": "生成器从 26 条 AMASS 片段训练；Isaac Lab G1 一般衔接、跳跃入口、未见 CMU 技能分别 97.7%、87.0%、98.1%，CondMDI 80.6%、11.7%、84.5%。MuJoCo 一般衔接 97.0% 对 78.0%。跳跃入口去补全为 40.7%、去事后重标为 54.0%；只训跟踪器/生成器为 25.3%/44.0%。交替训练约 20 小时、1 张 RTX 5070 Ti；PPO 迭代不等于环境交互步数。实机 G1 展示八类过渡。",
+      "caveat": "真机结果是演示，桥接长度固定 1.44 秒，入口预先指定；生成使用前一技能参考而不读当时实际机器人状态，理想起点偏差可能导致失败。Jetson Orin 生成约 180 ms，在线应用需提前调度；不属于 SuperMimic 直接后续。",
+      "metric": "跳跃入口：87.0% vs CondMDI 11.7%；未见技能 98.1%",
+      "picture": "https://arxiv.org/html/2612.09024v1/figure/fig4.png",
+      "caption": "原文图 4：八组 G1 实机与仿真动作衔接示例；绿色标记目标入口状态，不代表八次独立成功率统计。",
+      "sourceDepth": "Reviewed paper"
+    }
+  ]
+});
