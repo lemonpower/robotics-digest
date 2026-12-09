@@ -1,0 +1,25 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.12774v1/fig_hero.png",
+      "caption": "Fig. 1",
+      "anchor": "fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.12774v1/fig_tasks.png",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.12774v1/fig_real.png",
+      "caption": "Fig. 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.12774v1/app_auxiliary.png",
+      "caption": "Fig. 8",
+      "anchor": "A0.F8"
+    }
+  ]
+}

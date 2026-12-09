@@ -1,0 +1,45 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.12329v1/Mechanism_and_Sensor.png",
+      "caption": "Figure 1",
+      "anchor": "S3.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.12329v1/workspace_diagnostic.png",
+      "caption": "Figure 2",
+      "anchor": "S4.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.12329v1/workspace_feasible1.png",
+      "caption": "Figure 2",
+      "anchor": "S4.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.12329v1/Auxiliary_height_and_stability.png",
+      "caption": "Figure 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.12329v1/front.png",
+      "caption": "Figure 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.12329v1/head.png",
+      "caption": "Figure 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.12329v1/back.png",
+      "caption": "Figure 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.12329v1/leg.png",
+      "caption": "Figure 4",
+      "anchor": "S4.F4"
+    }
+  ]
+}
