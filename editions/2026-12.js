@@ -1373,3 +1373,204 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-09",
+  "date": "2026-12-09",
+  "batch": "2026-12-09",
+  "curated": true,
+  "title": "Physical Evidence, Contact Models, and Memory Under Occlusion",
+  "scope": "arXiv Robotics：97 条主分类新提交、27 条交叉收录、41 条版本替换。核对五篇同批主分类 v1 全文。SuperMimic 原文仍是 11 月 19 日 v3，ContactWM 为明确的方法延伸。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：PhysGuide 先探测物性再决定动作；GraphGit 用带来源的场景变化核验执行。两者都有定量真机对照。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：ContactWM 用几何接触 token 学动力学，Forget-Me-Not 保存长期深度记忆，ViTacDex 用真实触觉把握局部接触。不是同一种接触信号。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：视触觉遮挡补全应按遮挡程度分层；固定动作专家，分别比较视觉补全、结构化触觉和两者结合。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.13239",
+      "name": "PhysGuide",
+      "en": "PhysGuide: Steering Robotic Actions through Active Physical Perception",
+      "titleZh": "通过主动感知物理参数引导机器人动作",
+      "authors": [
+        "Xiyu Zhu",
+        "Yunfan Lou",
+        "Boxian Yao",
+        "Weile Li",
+        "Zinuo Jin",
+        "Xuan Han",
+        "Zhibo Pang"
+      ],
+      "org": "北京大学、新加坡国立大学、上海科技大学、Institute of AI for Industries",
+      "track": "agentic",
+      "keywords": [
+        "Active Physical Perception",
+        "Visuo-Tactile Sensing",
+        "Physical Reasoning"
+      ],
+      "first": "2026-12-08",
+      "batch": "2026-12-09",
+      "summary": "外观相似的物体可能在摩擦、质量和转动惯量上不同。PhysGuide 先调用规定的探测动作，估计物性，再让高层智能体选择实际控制参数。Franka 真机四任务每方法各 20 次，平均 51.25%，最强基线 π₀.₅ 为 12.50%。",
+      "cardSummary": "外观相似的物体可能在摩擦、质量和转动惯量上不同。PhysGuide 先调用规定的探测动作，估计物性，再让高层智能体选择实际控制参数。Franka 真机四任务每方法各 20 次，平均 51.25%，最强基线 π₀.₅ 为 12.50%。",
+      "abstractZh": "论文比较把物性留给策略从视觉触觉隐式学习，与先测量、再显式推理的两条路线。关键任务不是识别物性本身，而是根据估计结果改变释放速度、平衡位置等动作决策。",
+      "why": "同一轨迹在不同物理条件下可能造成不同结果，尤其是视觉外观几乎不变时。接触前观察和执行后反馈需要在同一个控制会话中使用。",
+      "method": "持久 LLM 会话调用预定义探测协议；冻结的跨任务估计器融合视觉、触觉和本体历史，用任务与物性对应的查询输出数值。高层读取数值、单位、物理公式提示、标定几何和执行反馈，再调可执行机器人原语。探测方案是手工定义的，并非开放式自主发现。",
+      "result": "PhysVarBench 八任务、每任务 100 次，成功率宏平均 68.00% 对 N0-VTLA 20.38%；同样给基线估计值后 N0-VTLA 23.88%。去掉估计器 23.50%，去掉公式提示 57.38%，去标定 24.88%。Franka Research 3 配双侧 Xense、腕部与外部 RGB-D：每方法每任务 20 次，总体 51.25% 对 π₀.₅ 12.50%；最差惯量重定向 15% 对基线最高 5%。",
+      "caveat": "真机每任务采集 100 条带物性标签的主动感知序列训练估计器，基线用各 100 条操作演示；不是零样本或相同训练管线。固定探测、物理提示和标定限制泛化。下一步应在同一动作专家下比较直接触觉、物性估计和补全视觉。",
+      "metric": "真机 4×20 次：51.25% vs π₀.₅ 12.50%",
+      "picture": "https://arxiv.org/html/2612.13239v1/teaser.png",
+      "caption": "原文图 1：机器人先通过交互获得物性证据，再用估计值决定操作。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.13192",
+      "name": "GraphGit",
+      "en": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
+      "titleZh": "带场景图记忆与可核验世界模型的机器人操作",
+      "authors": [
+        "Xin Long",
+        "Yue Cao",
+        "Ziyue Zhang",
+        "Guanqiu Guo",
+        "Chuan Yan",
+        "Haojia Gao",
+        "Zhuo Zou",
+        "Xueqian Wang",
+        "Bokui Chen"
+      ],
+      "org": "清华大学、复旦大学、哈尔滨工业大学",
+      "track": "agentic",
+      "keywords": [
+        "Scene-Graph Memory",
+        "Verifiable Subgoals",
+        "Robot Manipulation"
+      ],
+      "first": "2026-12-08",
+      "batch": "2026-12-09",
+      "summary": "物体放进不透明箱后仍需计数，人与机器人放入的物体也不能混淆。GraphGit 将变化写入带来源的场景图日志，再把下一步变成可核验的差分。Piper X 装箱成功 17/20，对同演示微调的 π₀.₅ 为 8/20。",
+      "cardSummary": "物体放进不透明箱后仍需计数，人与机器人放入的物体也不能混淆。GraphGit 将变化写入带来源的场景图日志，再把下一步变成可核验的差分。Piper X 装箱成功 17/20，对同演示微调的 π₀.₅ 为 8/20。",
+      "abstractZh": "只看当前画面无法判断看不见的物体还有几个、是谁移动了物体。GraphGit 将版本化记忆、子目标预测和执行确认放在同一种关系表示中。",
+      "why": "文本或关键帧有上下文，但不易核对当前动作是否造成了预期状态变化。显式记录状态及行动来源，可在遮挡或人类改变环境后继续推理。",
+      "method": "维护带机器人或环境来源的类型化增删事实；掩码扩散模型根据任务和历史预测下一步所需差分，转为带图像定位的子目标交给 π₀.₅。执行后比较预测事实与新图，确认进展或定位停滞。预测的是任务所需改动，不是通用视频动力学。",
+      "result": "RoboMME 七任务每项 150 次、三种种子，特权图更新下均值 66.5%，无记忆 π₀.₅ 23.0%、重算 MemER 51.3%；最差 StopCube 10.0%。同主干、执行器和数据，文字子目标的全历史 64.7% 对快照 33.0%。Piper X 配对真机：装箱 17/20 对 8/20；找杯 17/18 对 6/18；找回机器人自己放的方块 11/12 对 5/12。",
+      "caveat": "仿真主表用特权图更新，换实际学习式 RGB-D 分割后验证结果 46.9%，不能与主表测试集直接比；实体 ID 切换仍是瓶颈。真机只三类任务，失败仍可能由低层动作造成。值得比较同一感知器的历史与快照，而不是把感知改进归因于记忆。",
+      "metric": "Piper X 三类配对真机：17/20、17/18、11/12",
+      "picture": "https://arxiv.org/html/2612.13192v1/GraphGit-v10.png",
+      "caption": "原文图 1：记录真实场景变化、预测所需变化、执行子目标并核验进展。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.12429",
+      "name": "ContactWM",
+      "en": "Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction",
+      "titleZh": "以接触作为人形全身交互的统一世界模型接口",
+      "authors": [
+        "Yifei Yang",
+        "Yueyue Hou",
+        "Cheng Xu",
+        "Zhexin Zhang",
+        "Zhixin Wu",
+        "Yangyang Xu",
+        "Jiannan Li",
+        "Shengfeng He"
+      ],
+      "org": "新加坡管理大学、哈尔滨工业大学（深圳）、杭州电子科技大学",
+      "track": "rl",
+      "keywords": [
+        "Differentiable World Model",
+        "Whole-Body Control",
+        "Contact Tokens"
+      ],
+      "first": "2026-12-08",
+      "batch": "2026-12-09",
+      "summary": "地面、椅子与移动物体影响全身运动的方式可统一为局部接触。ContactWM 用成对接触 token 替代全局地形编码。在 OmniRetarget 攀台训练片段，MLP 有接触 token 为 56.0%，清距为 38.6%，无几何为 3.5%。",
+      "cardSummary": "地面、椅子与移动物体影响全身运动的方式可统一为局部接触。ContactWM 用成对接触 token 替代全局地形编码。在 OmniRetarget 攀台训练片段，MLP 有接触 token 为 56.0%，清距为 38.6%，无几何为 3.5%。",
+      "abstractZh": "将 SuperMimic 所代表的可微世界模型反传扩展到接触丰富的人形交互，比较对环境几何的不同表示。每个数据集单独训练一个多技能策略，不是一套策略跨全部数据集。",
+      "why": "只输入机器人状态不能描述攀台或推椅碰撞；高度图也不易同时表达手、脚、家具和动态物体之间的近接。",
+      "method": "从几何查询构造身体和表面之间的 token，包含局部成对接触信息；MLP 或 Transformer 结合动作及机器人、物体状态预测残差。收集真实仿真转移、拟合模型，再在想象轨迹中逐步重算接触并反传策略梯度。与 SuperMimic 的联系是方法延伸，不是版本修订或同规模复现。",
+      "result": "MuJoCo Warp、模拟 G1、单张 L40S，三数据集共 5,417 训练和 908 测试片段。OmniRetarget 0.7B 步，MLP token 训练/测试 80.3%/29.0%，不含几何为 71.2%/1.9%；攀台训练片段 token 56.0%，清距 38.6%，高度图 18.4%，无几何 3.5%。GRAIL 训练片段达 90% 用 0.06B 步，对 PPO 1.03B；同墙钟 3.4 h（OmniRetarget）、2.2 h（GRAIL）仍领先；可移动场景同 6.3 h 只有 Transformer 优于 PPO（73.7% 对 58.7%）。",
+      "caveat": "没有真机；DAgger 学生在仿真定位噪声下保留教师的多数成绩，不等于 sim-to-real 实证。OmniRetarget 训练与测试差距大，接触串联与摩擦尚有限制。应补真实接触观测和未见动作、几何的交叉试验。",
+      "metric": "GRAIL 训练达 90%：0.06B vs PPO 1.03B 仿真步",
+      "picture": "https://arxiv.org/html/2612.12429v1/overview_v21t.png",
+      "caption": "原文图 2：接触查询给机器人、物体与局部接触对生成输入，世界模型预测下一状态。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.12774",
+      "name": "Forget-Me-Not",
+      "en": "Forget-Me-Not: Long-horizon Visual Memory for Humanoid Control with Large-Scale Reinforcement Learning",
+      "titleZh": "用大规模强化学习训练人形全身控制的长时视觉记忆",
+      "authors": [
+        "Nico Bohlinger",
+        "Jan Peters",
+        "Carmelo Sferrazza"
+      ],
+      "org": "达姆施塔特工业大学、Amazon FAR",
+      "track": "rl",
+      "keywords": [
+        "Long-Horizon Visual Memory",
+        "Humanoid Control",
+        "PPO"
+      ],
+      "first": "2026-12-08",
+      "batch": "2026-12-09",
+      "summary": "机器人返程时看不到先前的落脚点。Forget-Me-Not 用注意力选择值得长期保留的深度记忆，而不是只保留最近几秒。G1 无箱等待 60 秒再返程 5/5，遮挡视野的高箱往返 6/6；真机未做成组基线对照。",
+      "cardSummary": "机器人返程时看不到先前的落脚点。Forget-Me-Not 用注意力选择值得长期保留的深度记忆，而不是只保留最近几秒。G1 无箱等待 60 秒再返程 5/5，遮挡视野的高箱往返 6/6；真机未做成组基线对照。",
+      "abstractZh": "论文问的是端到端 RL 策略能否保存有空间和时间意义的视觉信息，并在障碍离开视野后继续控制动作。它不是调用规划工具的 Agentic Robots 系统。",
+      "why": "近期帧滑窗会忘记等待前的踏石；固定维度的循环状态也可能压掉很久以后才有用的细节。",
+      "method": "改造 Transformer-XL，将 200 项分成最近 4 秒的 40 项和 160 项长期池；靠带遗忘因子的累积注意力筛选条目，并标注年龄和机器人相对位姿。深度更新慢于控制，快速本体残差支路维持 50 Hz 动作。PPO 滚动片段之间保留记忆，直到回合结束才清空。",
+      "result": "每任务 252 亿环境步、8 张 L40S，完整训练耗时 50–65 小时；模拟同预算匹配基线含 GRU、蒸馏和 20 秒 Transformer-XL。无箱踏石训练为 2–10 块、等待至多 30 秒；模拟 20 块仍超过 85%，60 秒约 80%；去位姿标签或注意力筛选时，持箱遮挡实验到 16 块即失败。实机无箱 10、30、60 秒各 5/5，大小箱各 6/6；未见 10 分钟动作串 3/3，最终漂移 22±2 cm。",
+      "caveat": "量化真机但样本小、无同条件真机基线；环境主要静态，不能把存住旧障碍等同动态跟踪。50–65 小时是墙钟，不是 GPU 小时；也不应与动作库跟踪工作跨任务比较效率。",
+      "metric": "G1 等待 60 s 返程 5/5；10 min 未见动作串 3/3",
+      "picture": "https://arxiv.org/html/2612.12774v1/fig_real.png",
+      "caption": "原文图 6：G1 回走踏石、搬箱、长时跟踪和障碍记忆的真机示例。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.12760",
+      "name": "ViTacDex",
+      "en": "ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation",
+      "titleZh": "面向灵巧手内物体重定向的视触觉策略学习",
+      "authors": [
+        "Max Yang",
+        "Wenhao He",
+        "Chenghua Lu",
+        "Yijiong Lin",
+        "David A. W. Barton",
+        "Nathan F. Lepora"
+      ],
+      "org": "布里斯托大学、Bristol Robotics Laboratory",
+      "track": "rl",
+      "keywords": [
+        "Visuo-Tactile Manipulation",
+        "Dexterous Hand",
+        "Sim-to-Real"
+      ],
+      "first": "2026-12-08",
+      "batch": "2026-12-09",
+      "summary": "手指会遮挡相机，但触觉能提供局部接触证据。ViTacDex 用特权 RL 教师蒸馏视触觉策略；完全遮挡的仿真中，视触觉平均连续完成 3.15 个旋转目标/回合，对视觉条件 1.15、触觉条件 3.18。",
+      "cardSummary": "手指会遮挡相机，但触觉能提供局部接触证据。ViTacDex 用特权 RL 教师蒸馏视触觉策略；完全遮挡的仿真中，视触觉平均连续完成 3.15 个旋转目标/回合，对视觉条件 1.15、触觉条件 3.18。",
+      "abstractZh": "学习在不依赖掌心或外部支撑的情况下，以指尖抓持旋转物体。研究将相对轴角目标、部分可见几何、局部接触和抓稳分开建模。",
+      "why": "视觉在复杂几何上有全局优势，但重遮挡或透明物体会让点云和位姿估计失效；触觉虽局部，能及时反映接触稳定性。",
+      "method": "仿真教师用特权物体形状、状态和接触训练 RL，学生经蒸馏读取部分点云、可能缺失的位姿、接触特征和本体历史。真机 Allegro 的指尖视觉触觉估计接触位置与力，腕部 RGB-D 提供局部点云；遮挡感知跟踪及视觉随机化帮助跨域。",
+      "result": "仿真回合 400 步约 20 秒。拿掉显式位姿但仍有图像时，视触觉/视觉/触觉平均连续旋转 4.42/3.73/3.18 项；完全遮挡是 3.15/1.15/3.18 项。Allegro 真机 10 个未见物体做定量对照：球视触觉 5.13 项/20.0 s，对视觉 4.69/19.3 s；容器反例 3.38 对纯视觉 3.69 项。动态遮挡、透明物体是额外演示，不与表 III 成绩混用。",
+      "caveat": "测试旋转，不是任意 6D 位姿或从桌面抓起；薄长物体依然困难。完全遮挡时融合不优于触觉，不能把视觉补全必然有益当作既定结论。建议固定 ACT 或同一策略结构，按遮挡程度对照原图、触觉、补全图，并记录掉落与完成数量。",
+      "metric": "完全遮挡仿真：视触觉 3.15 vs 视觉 1.15 个目标/回合",
+      "picture": "https://arxiv.org/html/2612.12760v1/deploy_method.png",
+      "caption": "原文图 3：RGB-D 局部几何、指尖接触信息和本体感知共同输入真机策略。",
+      "sourceDepth": "Reviewed paper"
+    }
+  ]
+});
