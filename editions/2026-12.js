@@ -1574,3 +1574,202 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-10",
+  "date": "2026-12-10",
+  "batch": "2026-12-10",
+  "curated": true,
+  "title": "Fast Feedback, Reusable Contacts, and Real-World Adaptation",
+  "scope": "arXiv Robotics：80 条主分类新提交、27 条交叉收录、42 条版本替换。五篇均为同批主分类首发，已核对 v1 全文。SuperMimic 原文仍是 11 月 19 日 v3。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：RoboLive 加快目标定位，DaP 复用并核验接触片段，APE 区分执行进度与实际失败。真机离线训练成绩不混同在线恢复。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：DEPO 复用源域示范支持目标域真机 RL；LoNG 把快平衡和慢导航分给不同评价时间尺度。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：比较闭环系统时，按成功率、反应时和目标域交互量分别计量；对触觉项目应测试触觉是否改善复位或接触确认，而不只看图像质量。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.15093",
+      "name": "RoboLive",
+      "en": "RoboLive: Real-Time Robot Manipulation with Vision Language Models through Latent Grounding",
+      "titleZh": "通过潜在空间定位实现实时机器人操作",
+      "authors": [
+        "Bingxuan Li",
+        "Yizhuo Wu",
+        "Siqi Song",
+        "Rui Yang",
+        "Tong Zhang",
+        "Huan Zhang"
+      ],
+      "org": "伊利诺伊大学厄巴纳—香槟分校",
+      "track": "agentic",
+      "keywords": [
+        "Latent Grounding",
+        "Reactive Manipulation",
+        "Multi-Rate Control"
+      ],
+      "first": "2026-12-09",
+      "batch": "2026-12-10",
+      "summary": "边执行边更新目标，才来得及应对物体移动。RoboLive 不逐次解码坐标，直接从冻结 VLM 注意力读取目标。xArm6 五项各 5 次成功 24/25，MotorMind 25/25；优势主要是耗时更短，不是更高成功率。",
+      "cardSummary": "边执行边更新目标，才来得及应对物体移动。RoboLive 不逐次解码坐标，直接从冻结 VLM 注意力读取目标。xArm6 五项各 5 次成功 24/25，MotorMind 25/25；优势主要是耗时更短，不是更高成功率。",
+      "abstractZh": "常见机器人智能体要先停下再生成坐标或代码，导致对移动目标反应滞后。RoboLive 让同一冻结模型既能按事件写短计划，也能快速给出当前动作的三维目标。",
+      "why": "语言推理适合选动作，但没有必要在每个控制步重新生成文本。视觉定位、动作伺服和计划修改可以以不同频率运行。",
+      "method": "Latent2Target 用仿真训练一个小探针，从 VLM 对当前画面的预填充注意力直接读二维目标，再用深度抬升到三维。每秒定位约 4–5 次；20 Hz 伺服使用最新目标。抓放结果通过夹爪间距和深度检查，事件再触发上层改计划。",
+      "result": "LIBERO-PRO 不暂停仿真，15 套共 300 回合、三次均值，100 s 预算成功率 82.3% 对 CaPtain 46.3%，500 s 为 84.1% 对 78.0%；成功中位耗时 11.7 vs 68.7 s。动态任务平均 32.3%，去跟踪器 15.3%。xArm6 五项各 5 次，24/25 对 MotorMind 25/25、ASPIRE 13/25；各任务成功试次墙钟均值 13.4–38.2 s，MotorMind 101–348 s。",
+      "caveat": "动态仿真即使领先也只有 32.3%，真机每任务只有 5 次，且各系统主干不同。应固定 VLM 和伺服器，只换定位接口，再测延迟、成功和困难接触条件。",
+      "metric": "真机 24/25（MotorMind 25/25）；成功试次更快",
+      "picture": "https://arxiv.org/html/2612.15093v1/method.png",
+      "caption": "原文图 2：规划、连续定位和伺服分开运行，低层核验结果，高层按事件接手。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.14378",
+      "name": "DaP",
+      "en": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+      "titleZh": "把数据集当作策略：用智能体组合泛化灵巧技能",
+      "authors": [
+        "Jingliang Li",
+        "Daoyuan Zhu",
+        "Jindou Jia",
+        "Jiahua Dong",
+        "Tuo An",
+        "Yuxuan Hu",
+        "Yuman Gao",
+        "Jianfei Yang"
+      ],
+      "org": "Sharpa Robotics、南洋理工大学",
+      "track": "agentic",
+      "keywords": [
+        "Contact Snippets",
+        "Dexterous Manipulation",
+        "Code-as-Policy"
+      ],
+      "first": "2026-12-09",
+      "batch": "2026-12-10",
+      "summary": "大模型会写新流程，却很难从零写出有效的指尖接触动作。DaP 检索并组合遥操作接触片段，执行时按视触觉适配。Sharpa North 五种真机条件共 50 次，成功 40 次，同模型无片段 RAX 为 9 次。",
+      "cardSummary": "大模型会写新流程，却很难从零写出有效的指尖接触动作。DaP 检索并组合遥操作接触片段，执行时按视触觉适配。Sharpa North 五种真机条件共 50 次，成功 40 次，同模型无片段 RAX 为 9 次。",
+      "abstractZh": "将示范数据保留为可执行素材，而不是只用于训练权重。以触觉事件切出可复用片段，用智能体把不同任务中的手指技能和新写的腕部动作接在一起。",
+      "why": "接触丰富的技巧依赖多指配合，直接代码探索花费大；训练好的端到端策略又可能把接触技巧与见过的物体和场景绑定。",
+      "method": "把 SharpaDex v1.0 的 28,993 条演示按接触变化切片，起止手态兼容的片段连成图。智能体为双手选路径，双目拟合物体并放置接触坐标，逐指根据触觉修正闭合；接触失败先换位置重试，仍失败则交回智能体改写并恢复。无片段覆盖的动作由程序补齐。",
+      "result": "双臂 Sharpa North 五条件、每条件 10 次：40/50，对同 Claude Opus 5.5 与机器人接口、无片段的 RAX 9/50，以及用同数据微调 π₀.₅ 的 0/50。三种未见瓶子 9/10、4/10、9/10；闪光拾放 10/10；数据集未覆盖的八阶段盐任务 8/10。额外实验用 50 条自行核验的执行训练 π₀.₅，另一个新任务 9/10。",
+      "caveat": "DaP 与 RAX 都在正式评测前用真机生成并修订程序，因此无新遥操作演示不等于无目标工位试错。狭口玻璃瓶只有 4/10。后续可固定同一套片段，对照无触觉确认、仅触觉阈值和更丰富接触状态。",
+      "metric": "Sharpa 真机：40/50 vs RAX 9/50",
+      "picture": "https://jingliangli.com/DaP/assets/fig/fig2-2800.webp",
+      "caption": "官方项目页图 2（论文图 1）：从接触切片、视触觉适配到代码组合与恢复。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.13848",
+      "name": "APE",
+      "en": "Agentic Progress Estimation for Robotic Tasks",
+      "titleZh": "面向机器人任务的智能体式进度估计",
+      "authors": [
+        "Minha Lee",
+        "Jonghoon Lee",
+        "Byungwoo Jeon",
+        "Seong Hyeon Park",
+        "Jinwoo Shin"
+      ],
+      "org": "KAIST、亚洲大学（Ajou University）、RLWRLD",
+      "track": "agentic",
+      "keywords": [
+        "Progress Monitoring",
+        "Failure Recovery",
+        "Offline Robot RL"
+      ],
+      "first": "2026-12-08",
+      "batch": "2026-12-10",
+      "summary": "夹爪合拢不代表抓到了物体。APE 结合多视角证据判断进度与失败，再把诊断交给恢复技能；它是监控恢复模块。RoboCasa365 仿真拾放 24.3%→41.4%；真机 40.0% 是另一个离线策略训练实验，而不是在线恢复成绩。",
+      "cardSummary": "夹爪合拢不代表抓到了物体。APE 结合多视角证据判断进度与失败，再把诊断交给恢复技能；它是监控恢复模块。RoboCasa365 仿真拾放 24.3%→41.4%；真机 40.0% 是另一个离线策略训练实验，而不是在线恢复成绩。",
+      "abstractZh": "把进度、故障原因及恢复入口从同一套物理后果证据推断出来。接入技能库时可触发恢复，离线也可用进度增量重新加权自己采到的轨迹。",
+      "why": "单个全局进度数字不足以判断为何卡住；手在移动、接触建立与物体状态变化可能不同步。",
+      "method": "三个 VLM 视角分别跟踪夹爪运动、物体状态和腕视角的实际接触，融合连续进度和状态约束；诊断报告何时、为何、从何处恢复。恢复技能库处理局部重抓放后归还冻结策略；另用进度增量做 AWR 离线训练。",
+      "result": "仿真首次报警只介入一次，GR00T N1.5 拾放 70 条为 24.3%→41.4%，CycleVLA 为 30.0%；摆茶任务 20 条×2 个种子为 0→15.0%。三任务 0–100 进度 MAE 从仅夹爪 15.1、夹爪＋物体 11.0 降到完整 9.71。离线 AWR 真机 Franka 两物体各 30 次，40.0%，基础 25.0%、BC 26.7%。",
+      "caveat": "真机未证明在线恢复，在线对照为仿真首次故障和预置技能。腕视角证据是视觉核验，不是物理触觉输入。你的遮挡实验可把进度误判与闭环恢复成功分开测量。",
+      "metric": "仿真拾放恢复 41.4% vs 24.3%；真机另测离线 AWR",
+      "picture": "https://arxiv.org/html/2612.13848v1/method_fig.png",
+      "caption": "原文图 2：夹爪、物体与腕视角证据共同验证进度和故障。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.15351",
+      "name": "DEPO",
+      "en": "Efficient Real-World RL Post-Training in OOD Environments",
+      "titleZh": "分布外环境中的高效真机强化学习后训练",
+      "authors": [
+        "Fan Yang",
+        "Ziqian Wang",
+        "Jialan Wu",
+        "Dmitry Berenson"
+      ],
+      "org": "密歇根大学安娜堡分校、Samsung Research America",
+      "track": "rl",
+      "keywords": [
+        "Model-Based Robot RL",
+        "Real-World Post-Training",
+        "Distribution Shift"
+      ],
+      "first": "2026-12-09",
+      "batch": "2026-12-10",
+      "summary": "源工位的动作不一定能复用，但动作后果和完成标准仍有用。DEPO 用源示范训练动力学和价值，再引导分布外真机探索。FR3 盘架 29/30、插头 22/30，目标域分别训练 180、95 回合。",
+      "cardSummary": "源工位的动作不一定能复用，但动作后果和完成标准仍有用。DEPO 用源示范训练动力学和价值，再引导分布外真机探索。FR3 盘架 29/30、插头 22/30，目标域分别训练 180、95 回合。",
+      "abstractZh": "在不会成功的起始策略上做真机后训练，直接拟合长动作块的 Q 值困难。DEPO 从示范重用动力学和进度，把源域知识用于变化后工位的探索与反传。",
+      "why": "旋转或平移后的精密接触工位需要新动作，却未必要重新采遥操作演示。已有示范仍告诉模型哪些动作会移动物体，哪些状态接近成功。",
+      "method": "从源工位示范同时预训练流匹配策略、动力学、状态价值。目标域从策略采样动作块，用模型预测后果并以价值选探索动作；优化时通过模型与价值传播梯度，在线更新两者。借助模型做 RL，与 SuperMimic 同属方法大类，不是其直接后续。",
+      "result": "仿真盘架与插座 320 回合达 69%、91%，基线均不超过 20%；用学习的 Q 动作梯度代替模型梯度后降到 6%、54%。真机 FR3 在旋转、位移且增加障碍的工位，源域每任务 50 演示；目标域无新增演示，盘架 180 回合达 29/30（Q-VGM 17/30），插头 95 回合达 22/30（Q-VGM 4/30）。训练墙钟 75、54 分钟，含执行、复位与更新。",
+      "caveat": "成功由人工标注，场景由人复位；无需目标域演示不等于无人或零样本。两工位偏移有限，动作机制变化更大时源动力学与价值可能失效。墙钟和真机回合不应换算成 GPU 小时。",
+      "metric": "FR3 分布外：盘架 29/30、插头 22/30",
+      "picture": "https://arxiv.org/html/2612.15351v1/pull_figure.png",
+      "caption": "原文图 1：源域示范预训练策略、动力学和价值，目标域用真机反馈更新。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.15247",
+      "name": "LoNG",
+      "en": "LoNG: Learning Unified Humanoid Locomotion, Navigation, and Gaze",
+      "titleZh": "统一学习人形机器人的运动、导航与注视",
+      "authors": [
+        "Fan Yang",
+        "David Hoeller",
+        "Mitja Alge",
+        "Dylan Vogel",
+        "Julian Nubert",
+        "Nikita Rudin",
+        "Cesar Cadena",
+        "Marco Hutter"
+      ],
+      "org": "ETH Zurich、Flexion Robotics AG",
+      "track": "rl",
+      "keywords": [
+        "Humanoid Locomotion",
+        "Active Gaze",
+        "Multi-Horizon PPO"
+      ],
+      "first": "2026-12-09",
+      "batch": "2026-12-10",
+      "summary": "平衡靠亚秒反馈，绕路要等数秒见效。LoNG 用不同时间尺度的两个 critic 训练同一全身 PPO 策略。仿真复杂地形目标成功 80.9%，同奖励、共享时间尺度的单 critic 只有 20.2%；真机三处共到达 77/85 个目标。",
+      "cardSummary": "平衡靠亚秒反馈，绕路要等数秒见效。LoNG 用不同时间尺度的两个 critic 训练同一全身 PPO 策略。仿真复杂地形目标成功 80.9%，同奖励、共享时间尺度的单 critic 只有 20.2%；真机三处共到达 77/85 个目标。",
+      "abstractZh": "策略同时决定路径、落脚、速度、头部注视和关节动作，从零单阶段训练，不靠人类动作参考或教师策略。主要创新是把时间尺度分在训练目标，而不是把运行时拆成层级。",
+      "why": "如果把导航和稳定都用同一折扣，长程成功难以追溯到绕路决定，或者快速平衡被长期波动淹没。",
+      "method": "密集稳定奖励与稀疏导航奖励分别用短、长 horizon critic，在同一 PPO 更新中优化。用未来实际走过处给头部注视做事后监督；把深度重投影到机体坐标高度栅格，循环网络输出 25 个关节目标。",
+      "result": "仿真五个留出种子，地形 1,252 个目标、迷宫 800 个：双时间尺度 80.9%/64.6%，同奖励共享尺度单 critic 20.2%/11.0%、共享尺度双 critic 12.1%/21.4%。去地形重建，地形成功下降 3.5 个百分点。参考训练 1 张 RTX 5090、26 亿仿真控制步、约 136 小时。真机 G1 三处 77/85，到达最弱场景 17/23；训练目标不超过 10 m，办公室一个 23.7 m 远目标实际走 27.1 m。",
+      "caveat": "真机无同条件基线且不设仿真同样的时间预算，另有 4 次停滞、4 次紧急停止；雷达参与状态估计，不是地形输入。LoNG 不是 SuperMimic 直接后续；下一步可固定感知硬件，真机测试共享与分离时间尺度。",
+      "metric": "仿真地形 80.9% vs 20.2%；真机 77/85",
+      "picture": "https://arxiv.org/html/2612.15247v1/figures/img/real_scene.jpg",
+      "caption": "原文图 6 的场景子图：真机楼梯导航的离线场景可视化；地形输入实际为深度。",
+      "sourceDepth": "Reviewed paper"
+    }
+  ]
+});
