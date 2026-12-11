@@ -1,0 +1,75 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/tact_method_20261204.png",
+      "caption": "Figure 1",
+      "anchor": "S3.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/fig_grasp_rss.png",
+      "caption": "Figure 6",
+      "anchor": "S5.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/figures/real_pour_20261130_1_empty.jpg",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/figures/real_pour_20261130_2_pouring.jpg",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/figures/real_pour_20261130_3_filled.jpg",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/figures/real_pick_20261201_empty_1_grasp.jpg",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/figures/real_pick_20261201_empty_2_carry.jpg",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/figures/real_pick_20261201_empty_3_release.jpg",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/figures/real_pick_20261201_one_1_grasp.jpg",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/figures/real_pick_20261201_one_2_carry.jpg",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/figures/real_pick_20261201_one_3_release.jpg",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/figures/real_pick_20261201_two_1_grasp.jpg",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/figures/real_pick_20261201_two_2_carry.jpg",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14276v1/figures/real_pick_20261201_two_3_release.jpg",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    }
+  ]
+}

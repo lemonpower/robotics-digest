@@ -1,0 +1,155 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/stance-sideways.png",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/photo-xwheel-front.jpg",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/photo-xwheel-stack.jpg",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/sim-pose-pro.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/stance-forward.png",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/sim-grid.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/plant.png",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/gate-reach-06.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/gate-reach-08.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/gate-reach-10.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/gate-reach-12.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/gate-sprint-06.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/gate-sprint-08.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/gate-sprint-10.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/gate-sprint-12.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/gate-turn-06.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/gate-turn-08.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/gate-turn-10.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/gate-turn-12.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/sim-maze.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/sim-park.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/sim-pose-basic.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/sk-stand.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/sk-shuttle.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/sk-reach.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/sk-sprint.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/sk-turn.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/sk-polygon.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/eaa/sk-maze.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14151v1/fig/posture_frames.png",
+      "caption": "Fig. 10",
+      "anchor": "S5.F10"
+    }
+  ]
+}
