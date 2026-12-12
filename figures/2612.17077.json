@@ -1,0 +1,40 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.17077v1/fig_pipeline_stages.png",
+      "caption": "Fig. 2",
+      "anchor": "S5.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.17077v1/figures/fig_sim_training.png",
+      "caption": "Fig. 3",
+      "anchor": "S6.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.17077v1/figures/fig_llm_refusal.png",
+      "caption": "Fig. 4",
+      "anchor": "S7.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.17077v1/figures/fig_straight.png",
+      "caption": "Fig. 5",
+      "anchor": "S7.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.17077v1/figures/fig_arc_compact.png",
+      "caption": "Fig. 6",
+      "anchor": "S7.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.17077v1/figures/fig_seq1_compact.png",
+      "caption": "Fig. 7",
+      "anchor": "S7.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.17077v1/figures/fig_seq2_compact.png",
+      "caption": "Fig. 7",
+      "anchor": "S7.F7"
+    }
+  ]
+}

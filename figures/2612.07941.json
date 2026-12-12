@@ -1,0 +1,80 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/teaser_v.png",
+      "caption": "Figure 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/overall.png",
+      "caption": "Figure 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/task_overview.png",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/action_probe.png",
+      "caption": "Figure 7",
+      "anchor": "S4.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/qual_rollout.png",
+      "caption": "Figure 9",
+      "anchor": "S4.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/enc_init_pca.png",
+      "caption": "Figure 12",
+      "anchor": "S1.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/suppl_bb_worlds.png",
+      "caption": "Figure 14",
+      "anchor": "S2.F14"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/suppl_planning_tasks.png",
+      "caption": "Figure 16",
+      "anchor": "S2.F16"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/suppl_real_setup.png",
+      "caption": "Figure 17",
+      "anchor": "S4.F17"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/suppl_waymo_latents.png",
+      "caption": "Figure 18",
+      "anchor": "S5.F18"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/suppl_nav_latents.png",
+      "caption": "Figure 19",
+      "anchor": "S5.F19"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/qual_rollout_suppl.png",
+      "caption": "Figure 20",
+      "anchor": "S5.F20"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/suppl_real_rollouts_a.png",
+      "caption": "Figure 21",
+      "anchor": "S5.F21"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/suppl_real_rollouts_b.png",
+      "caption": "Figure 22",
+      "anchor": "S5.F22"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.07941v1/suppl_real_rollouts_c.png",
+      "caption": "Figure 23",
+      "anchor": "S5.F23"
+    }
+  ]
+}
