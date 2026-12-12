@@ -1116,7 +1116,8 @@
         "Hongbo Zhang",
         "Yuan Meng",
         "Zhi Wang"
-      ]
+      ],
+      "upvotes": 20
     },
     {
       "id": "2612.17163",
@@ -1181,7 +1182,8 @@
         "Xiuyu Li",
         "Zhen Dong",
         "Daquan Zhou"
-      ]
+      ],
+      "upvotes": 52
     },
     {
       "id": "2612.17195",
@@ -1454,7 +1456,8 @@
         "Chenyang Wang",
         "Shengping Zhang",
         "Xiangyang Ji"
-      ]
+      ],
+      "upvotes": 36
     },
     {
       "id": "2612.16983",
@@ -1470,6 +1473,112 @@
     }
   ],
   "picks": [
+    {
+      "id": "2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "abstract": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the explicit chain-of-thought redundant. This motivates Residual Contextual Reasoning (RCR), which replaces standalone reasoning with line-level semantic annotations that preserve task-relevant context beyond what executable code expresses. By unifying direct EEF control and high-level function calls with residual contextual semantics, code becomes a shared representation for action, reasoning, and memory. Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. Across five simulation benchmarks, PyRUA-Coder outperforms an equally sized reasoning agent with 18-45x lower token consumption and achieves approximately 1 s per inference turn. RCR further improves zero-shot task success over code-only generation by 6.6 and 12.1 percentage points on two unseen benchmarks. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model. The same policy operates zero-shot and in real time on an unseen physical dual-arm robot. These results suggest that effective open-world robot use requires not more explicit reasoning, but a more expressive action representation complemented by task-relevant residual context.",
+      "batch": "2026-12-11",
+      "kind": "new",
+      "authors": [
+        "Ruiyang Si",
+        "Guodong Lv",
+        "Jiayu Huang",
+        "Haoqing Wang",
+        "Xiaoyi Zhang",
+        "Kewei Zhang",
+        "Feixiang Ruan",
+        "Yintianrun Zhang",
+        "Yufan Deng",
+        "Yichen Liu",
+        "Xu Huang",
+        "Ye Huang",
+        "Yihao Zhang",
+        "Hao Chen",
+        "Shukai Gong",
+        "Duomin Wang",
+        "Haiwen Feng",
+        "Xiuyu Li",
+        "Zhen Dong",
+        "Daquan Zhou"
+      ],
+      "upvotes": 52,
+      "brief": "Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning. On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model.",
+      "reading": {
+        "method": "Building on this principle, we introduce PyRUA-Coder 1.0, an open 27B robot-use agent trained exclusively in simulation through Residual Context Distillation and reinforcement learning.",
+        "results": "On RoboTwin 2.0, involving an unseen robot and physics engine, PyRUA-Coder achieves 57.1% success, 3.8x that of the strongest evaluated vision-language-action or world action model.",
+        "depth": "Abstract brief"
+      },
+      "topics": [
+        "Real Time"
+      ],
+      "picture": "https://arxiv.org/html/2612.17172v1/fig_teaser.png",
+      "caption": "Figure 1"
+    },
+    {
+      "id": "2612.16918",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "abstract": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
+      "batch": "2026-12-11",
+      "kind": "cross",
+      "authors": [
+        "Weiyu Zhao",
+        "Haozhe Xie",
+        "Shuo Yang",
+        "Sizhe Zhao",
+        "Huan Wang",
+        "Shuigen Wang",
+        "Qinglin Liu",
+        "Chenyang Wang",
+        "Shengping Zhang",
+        "Xiangyang Ji"
+      ],
+      "upvotes": 36,
+      "brief": "We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits.",
+      "reading": {
+        "method": "We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling.",
+        "results": "MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits.",
+        "depth": "Abstract brief"
+      },
+      "topics": [
+        "Vision-Language-Action",
+        "Vision Language"
+      ],
+      "picture": "https://arxiv.org/html/2612.16918v1/teaser.png",
+      "caption": "Fig. 1"
+    },
+    {
+      "id": "2612.17132",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "abstract": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+      "batch": "2026-12-11",
+      "kind": "new",
+      "authors": [
+        "Kangye Ji",
+        "Lei Bai",
+        "Huanan Liu",
+        "Ye Li",
+        "Hanyun Cui",
+        "Liuyang Song",
+        "Chenglei Wu",
+        "Hongbo Zhang",
+        "Yuan Meng",
+        "Zhi Wang"
+      ],
+      "upvotes": 20,
+      "brief": "We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+      "reading": {
+        "method": "We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation.",
+        "results": "Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+        "depth": "Abstract brief"
+      },
+      "topics": [
+        "Vision-Language-Action",
+        "World Models",
+        "Real Time"
+      ],
+      "picture": "https://arxiv.org/html/2612.17132v1/teaser.png",
+      "caption": "Figure 1"
+    },
     {
       "id": "2612.16841",
       "title": "Surrogate-Guided Reinforcement Learning for Policy Synthesis in Exoskeleton Assistance",
@@ -1519,108 +1628,55 @@
       ],
       "picture": "https://arxiv.org/html/2612.17077v1/fig_pipeline_stages.png",
       "caption": "Fig. 2"
-    },
-    {
-      "id": "2612.17195",
-      "title": "Model-Based Reinforcement Learning Through Hybrid Transitions",
-      "abstract": "First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator. Contact-rich dynamics, however, are hybrid, and even a soft-contact simulator such as MuJoCo switches on contact forces abruptly when a contact engages. For a given policy, a small change in the parameters leads to a small change in the actions that, however, triggers a corresponding shift in contact times. Standard automatic differentiation ignores this effect and holds every contact time fixed. This drops a first-order term at every transition. Hybrid systems theory accounts for shifted transition times with the saltation matrix, which in recent work was chained through open-loop trajectories. We extend this correction to closed-loop policies and show that it reduces to a local change in backpropagation at each transition, applying in principle to any method that differentiates through a simulator. Every quantity needed for the correction is extracted directly from MuJoCo MJX and inserted strictly in the backward pass, leaving the forward physics unchanged. We regularize the correction at grazing and resting contacts, and an ablation study was conducted to show that this regularization is necessary. We demonstrate the method on two commercial robots in simulation. On the Unitree Go1 quadruped and G1 humanoid, the short-horizon actor-critic algorithm (SHAC) reaches about 20% higher mean return with the corrected gradient than with the standard one, and none of its runs fail, against a quarter of the standard runs on the G1. It reaches similar returns with 21-64x fewer samples than PPO and 3-8x fewer than SAC. Project page: https://mbrl-through-hybrid-transitions.netlify.app",
-      "batch": "2026-12-11",
-      "kind": "new",
-      "authors": [
-        "Noam Smilovich",
-        "Daniel Polani",
-        "Stas Tiomkin"
-      ],
-      "brief": "First-order model-based reinforcement learning (MBRL) trains robot policies efficiently by propagating gradients through a differentiable simulator.",
-      "reading": {
-        "depth": "Abstract brief"
-      },
-      "topics": [
-        "Robot RL"
-      ],
-      "picture": "https://arxiv.org/html/2612.17195v1/figures/robots.png",
-      "caption": "Fig. 2"
-    },
-    {
-      "id": "2612.17132",
-      "title": "Real-Time VLAs with World Model Foresight",
-      "abstract": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
-      "batch": "2026-12-11",
-      "kind": "new",
-      "authors": [
-        "Kangye Ji",
-        "Lei Bai",
-        "Huanan Liu",
-        "Ye Li",
-        "Hanyun Cui",
-        "Liuyang Song",
-        "Chenglei Wu",
-        "Hongbo Zhang",
-        "Yuan Meng",
-        "Zhi Wang"
-      ],
-      "brief": "We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
-      "reading": {
-        "method": "We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation.",
-        "results": "Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
-        "depth": "Abstract brief"
-      },
-      "topics": [
-        "Vision-Language-Action",
-        "World Models",
-        "Real Time"
-      ],
-      "picture": "https://arxiv.org/html/2612.17132v1/teaser.png",
-      "caption": "Figure 1"
-    },
-    {
-      "id": "2612.16123",
-      "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
-      "abstract": "In vision-language-action (VLA) models, action chunking is a key technique for improving robotic manipulation capabilities. However, longer action chunks slow the model's response to new information, whereas shorter chunks are more prone to motion discontinuities due to mode switching. Therefore, selecting the optimal chunk length remains a major challenge. Existing methods based on empirically selected chunk lengths constrain the performance and scalability of VLA models across different manipulation tasks during inference. To address this issue, we propose Interaction-Guided Action Chunking (IGAC), an adaptive action chunking strategy. This strategy determines the initial execution horizon based on the degree of disagreement among candidate actions and uses gripper feedback and wrist-view visual observations to drive a hidden semi-Markov model that adaptively adjusts the execution horizon. Results across multiple simulation environments and real robots demonstrate that our method significantly outperforms existing state-of-the-art methods. The source code and pretrained models will be publicly released upon acceptance.",
-      "batch": "2026-12-11",
-      "kind": "new",
-      "authors": [
-        "Ruoyu Wang",
-        "Mingyu Ma",
-        "Xintong Liu",
-        "Shengyao Zhou",
-        "Ying Wang",
-        "Rui Qian",
-        "Dawen Tian",
-        "Wenqi Ren"
-      ],
-      "brief": "To address this issue, we propose Interaction-Guided Action Chunking (IGAC), an adaptive action chunking strategy. Results across multiple simulation environments and real robots demonstrate that our method significantly outperforms existing state-of-the-art methods.",
-      "reading": {
-        "method": "To address this issue, we propose Interaction-Guided Action Chunking (IGAC), an adaptive action chunking strategy.",
-        "results": "Results across multiple simulation environments and real robots demonstrate that our method significantly outperforms existing state-of-the-art methods.",
-        "depth": "Abstract brief"
-      },
-      "topics": [
-        "Vision-Language-Action",
-        "Vision Language"
-      ],
-      "picture": "https://arxiv.org/html/2612.16123v1/fig1_teaser.png",
-      "caption": "Figure 1"
     }
   ],
   "communityPicks": [
     {
-      "id": "2612.07941",
-      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-      "upvotes": 15,
-      "date": "2026-12-04",
-      "brief": "To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones.",
-      "abstract": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones. On real-world driving and navigation, DPC improves over a frozen representation and deterministic prediction. DPC-WAM, our World-Action Model trained from scratch on 4,500 hours of robot data, is comparable to recent vision-language-action and world-action models with far fewer parameters.",
+      "id": "2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "upvotes": 128,
+      "date": "2026-12-10",
+      "brief": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior.",
+      "abstract": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulation and taxonomy covering sketches, parametric CAD, procedural geometry, shaders, articulated physics, interactive scenes, animation scripts, and world-state transitions. For generation, reconstruction, editing, and library learning, we relate code pretraining, supervised fine-tuning, execution-guided reinforcement learning, and differentiable or symbolic search to multi-turn coding agents and Code World Models. We catalog 50 datasets and 71 benchmarks, identify four factors that make reported scores hard to compare (execution filtering, extra target cues, shared procedural templates, and geometric normalization), and propose a counterfactual protocol that tests whether generated programs keep their design intent after edits. Finally, we analyze applications in engineering, BIM, robotics and autonomous driving, Web 3D and games, and visual media, and discuss open problems in frontier models, fast and deliberative inference, data scaling, evaluation, and links to native 3D generation, video world models, and embodied AI.",
       "reading": {
-        "method": "To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones.",
         "depth": "Abstract brief"
       },
-      "batch": "2026-12-07",
-      "picture": "https://arxiv.org/html/2612.07941v1/teaser_v.png",
+      "batch": null,
+      "picture": "https://arxiv.org/html/2612.17181v1/landscape.png",
+      "caption": "Figure 1"
+    },
+    {
+      "id": "2612.17346",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "upvotes": 36,
+      "date": "2026-12-10",
+      "brief": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels.",
+      "abstract": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. At an intermediate step, we decode the one-step clean latent estimate for a coding agent to inspect and edit pixels, then re-encode and denoise only the modified region. In single-round text-to-image generation, Code as Pixels sets open-source state of the art on six of seven benchmarks, surpassing Qwen-Image and Nano-Banana-Pro overall. Within three refinement rounds, it enables frozen text-to-image models to perform single-turn and drift-free multi-turn editing without fine-tuning, surpassing Nano-Banana-2 and GPT-Image-2. Scaling test-time compute further lifts frozen MiniMax-H3-Image past proprietary Nano-Banana-3. Code as Pixels thus pairs deterministic code for precise control with diffusion for realistic generation and editing.",
+      "reading": {
+        "depth": "Abstract brief"
+      },
+      "batch": null,
+      "picture": "https://arxiv.org/html/2612.17346v1/pipeline.png",
+      "caption": "Figure 3"
+    },
+    {
+      "id": "2612.14377",
+      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+      "upvotes": 31,
+      "date": "2026-12-09",
+      "brief": "We present MobileRUA, a generalist robot-use agent (RUA) framework coupling spatial prompts, offline language priors, and two-tier primitives. Without per-task training or routing, MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).",
+      "abstract": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control, and local views lose room context. We present MobileRUA, a generalist robot-use agent (RUA) framework coupling spatial prompts, offline language priors, and two-tier primitives. MobileRUA projects single-arm reachability masks onto the head view for stance and arm choice, builds a truncated signed distance field (TSDF) map online via simultaneous localization and mapping (SLAM), and pairs goal-level and motion-level primitives to reduce queries while preserving low-level control. Without per-task training or routing, MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).",
+      "reading": {
+        "method": "We present MobileRUA, a generalist robot-use agent (RUA) framework coupling spatial prompts, offline language priors, and two-tier primitives.",
+        "results": "Without per-task training or routing, MobileRUA (GPT-6.2-sol) achieves a 0.5485 Q-score and 42.00% success rate on 100 BEHAVIOR-1K tasks, exceeding RoboHarness V2 (0.4572, 26.00%), and reaches a 70.5 five-dimension average on 37 RobotAgentBench tasks, surpassing Codex / Astra 6.2 (62.3).",
+        "depth": "Abstract brief"
+      },
+      "batch": "2026-12-10",
+      "picture": "https://arxiv.org/html/2612.14377v1/framework.png",
       "caption": "Figure 1"
     }
   ],
-  "roboticaUpdated": "2026-12-08T04:10:24.905000+00:00",
+  "roboticaUpdated": "2026-12-12T20:05:47.957000+00:00",
   "roboticaStatus": "live",
   "topics": [
     {
@@ -1631,9 +1687,49 @@
       "batches": 9,
       "teams": 155,
       "previous": 98,
-      "communityCount": 1,
-      "communityUpvotes": 21,
+      "communityCount": 2,
+      "communityUpvotes": 56,
       "papers": [
+        {
+          "id": "2612.16918",
+          "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+          "abstract": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
+          "batch": "2026-12-11",
+          "kind": "cross",
+          "authors": [
+            "Weiyu Zhao",
+            "Haozhe Xie",
+            "Shuo Yang",
+            "Sizhe Zhao",
+            "Huan Wang",
+            "Shuigen Wang",
+            "Qinglin Liu",
+            "Chenyang Wang",
+            "Shengping Zhang",
+            "Xiangyang Ji"
+          ],
+          "upvotes": 36
+        },
+        {
+          "id": "2612.17132",
+          "title": "Real-Time VLAs with World Model Foresight",
+          "abstract": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+          "batch": "2026-12-11",
+          "kind": "new",
+          "authors": [
+            "Kangye Ji",
+            "Lei Bai",
+            "Huanan Liu",
+            "Ye Li",
+            "Hanyun Cui",
+            "Liuyang Song",
+            "Chenglei Wu",
+            "Hongbo Zhang",
+            "Yuan Meng",
+            "Zhi Wang"
+          ],
+          "upvotes": 20
+        },
         {
           "id": "2612.15836",
           "title": "FoosBench: A Real-Robot Adversarial Benchmark",
@@ -1764,25 +1860,6 @@
           ]
         },
         {
-          "id": "2612.17132",
-          "title": "Real-Time VLAs with World Model Foresight",
-          "abstract": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
-          "batch": "2026-12-11",
-          "kind": "new",
-          "authors": [
-            "Kangye Ji",
-            "Lei Bai",
-            "Huanan Liu",
-            "Ye Li",
-            "Hanyun Cui",
-            "Liuyang Song",
-            "Chenglei Wu",
-            "Hongbo Zhang",
-            "Yuan Meng",
-            "Zhi Wang"
-          ]
-        },
-        {
           "id": "2612.17206",
           "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
           "abstract": "Language-guided UAV navigation requires connecting instructions to three-dimensional motion and its visual consequences. Vision-language-action models (VLAs) and world action models (WAMs) often leave spatial structure implicit, while geometric foundation models (GFMs) encode spatial knowledge but lack vision-instruction priors for task-conditioned control. We present WarpGeo-VLA, which combines VLA instruction understanding with geometric prediction and action refinement. To support future prediction under large UAV viewpoint changes, we use current depth and a VLA motion proposal to warp the observed RGB image into a candidate future view. A shared geometric backbone estimates current depth and processes the warped view together with instruction-conditioned action tokens transferred from the VLA. The future stream jointly predicts depth and updates these tokens to generate a refined action chunk. Joint action and depth supervision connects instruction-conditioned control with future geometric reasoning. On UAV-Flow-Sim, WarpGeo-VLA achieves 83.88% overall SR and 82.34% mean SR, outperforming the previous state-of-the-art method WorldVLN by 5.86 and 8.96 percentage points, respectively. On IndoorUAV-VLA, it achieves 61.13% SR and 21.28% NDTW, improving over WorldVLN by 19.37 and 7.80 points, respectively. Ablations and qualitative analyses support the benefits of geometric prediction and action refinement, while training curves show faster convergence.",
@@ -1828,25 +1905,6 @@
             "Yuan Du",
             "Yijiang Liu",
             "Li Du"
-          ]
-        },
-        {
-          "id": "2612.16918",
-          "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
-          "abstract": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
-          "batch": "2026-12-11",
-          "kind": "cross",
-          "authors": [
-            "Weiyu Zhao",
-            "Haozhe Xie",
-            "Shuo Yang",
-            "Sizhe Zhao",
-            "Huan Wang",
-            "Shuigen Wang",
-            "Qinglin Liu",
-            "Chenyang Wang",
-            "Shengping Zhang",
-            "Xiangyang Ji"
           ]
         },
         {
@@ -1969,8 +2027,28 @@
       "teams": 123,
       "previous": 96,
       "communityCount": 1,
-      "communityUpvotes": 15,
+      "communityUpvotes": 20,
       "papers": [
+        {
+          "id": "2612.17132",
+          "title": "Real-Time VLAs with World Model Foresight",
+          "abstract": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+          "batch": "2026-12-11",
+          "kind": "new",
+          "authors": [
+            "Kangye Ji",
+            "Lei Bai",
+            "Huanan Liu",
+            "Ye Li",
+            "Hanyun Cui",
+            "Liuyang Song",
+            "Chenglei Wu",
+            "Hongbo Zhang",
+            "Yuan Meng",
+            "Zhi Wang"
+          ],
+          "upvotes": 20
+        },
         {
           "id": "2612.16041",
           "title": "BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy",
@@ -2034,25 +2112,6 @@
           "kind": "new",
           "authors": [
             "Zihan Su"
-          ]
-        },
-        {
-          "id": "2612.17132",
-          "title": "Real-Time VLAs with World Model Foresight",
-          "abstract": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
-          "batch": "2026-12-11",
-          "kind": "new",
-          "authors": [
-            "Kangye Ji",
-            "Lei Bai",
-            "Huanan Liu",
-            "Ye Li",
-            "Hanyun Cui",
-            "Liuyang Song",
-            "Chenglei Wu",
-            "Hongbo Zhang",
-            "Yuan Meng",
-            "Zhi Wang"
           ]
         },
         {
@@ -3269,8 +3328,8 @@
       "batches": 6,
       "teams": 17,
       "previous": 10,
-      "communityCount": 1,
-      "communityUpvotes": 14,
+      "communityCount": 0,
+      "communityUpvotes": 0,
       "papers": [
         {
           "id": "2612.16579",
@@ -3492,49 +3551,6 @@
           ]
         },
         {
-          "id": "2611.40739",
-          "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
-          "abstract": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity. Compared with gripper-based manipulation, dexterous manipulation also demands more complex coordination and contact control, resulting in conservative demonstration speeds that imitation-learned policies inherit. We introduce GigaWorld-Policy-0.6, a WAM that addresses these limitations through unified human-robot action representations and temporally compressed policy learning. Our key insight is to express human arm motion and retargeted hand motion in a robot-compatible action space, enabling human videos and robot demonstrations to jointly supervise action generation and visual dynamics. We curate a large-scale egocentric dataset with arm end-effector and dexterous-hand joint trajectories and combine it with real-robot demonstrations for hybrid training, translating diverse human interaction experience into executable robot skills. To address the slow execution of imitation-learned policies, we introduce temporally compressed policy learning, using synchronized frame-strided action and video targets to teach faster, coordinated arm-hand motions while preserving action-visual alignment. Evaluations in simulation and the real world show that GigaWorld-Policy-0.6 ranks first on Bench2Dex and HandsOn, while achieving the strongest real-world performance, demonstrating the benefits of human-robot data integration and temporal compression.",
-          "batch": "2026-12-01",
-          "kind": "new",
-          "authors": [
-            "Angyuan Ma",
-            "Boyuan Wang",
-            "Bingyao Yu",
-            "Chaojun Ni",
-            "Fengnian Zhang",
-            "Guan Huang",
-            "Guo Li",
-            "Guosheng Zhao",
-            "Hao Huang",
-            "Haoyun Li",
-            "Jiwen Lu",
-            "Jiangnan Shao",
-            "Lingfeng Wang",
-            "Mingxuan Ma",
-            "Peng Li",
-            "Qiuping Deng",
-            "Songling Liu",
-            "Wentao Tan",
-            "Xinze Chen",
-            "Xiaojie Jin",
-            "Xiaoyu Tian",
-            "Xiaofeng Wang",
-            "Xinyu Zhou",
-            "Yifan Chang",
-            "Yanping Fu",
-            "Yiquan Gao",
-            "Yang Wang",
-            "Yun Ye",
-            "Zongyan Deng",
-            "Zihan Guan",
-            "Zhanqian Wu",
-            "Zhekai Wang",
-            "Zheng Zhu"
-          ],
-          "upvotes": 14
-        },
-        {
           "id": "2611.38170",
           "title": "RT$^2$C: Closing the Tactile Feedback Loop in Real-Time Chunking for Dexterous Manipulation",
           "abstract": "Dexterous manipulation demands rapid, continuous adaptation to changing contact forces, yet current vision-language-action (VLA) models with chunked execution struggle to respond to tactile feedback within an action chunk. When per-step tactile refinement is introduced into asynchronous real-time chunking (RTC), the executed actions can diverge from the fixed action prefix used to condition an incoming plan, risking discontinuities at chunk boundaries. We present RT$^2$C, which equips a frozen backbone with a lightweight Reflexive Tactile Module (RTM) to close the tactile feedback loop within and across action chunks. The backbone asynchronously produces clean action plans. Then the RTM lightly re-noises each plan and, at every control step, denoises a sliding window of upcoming actions conditioned on cached visual-language features and the latest tactile and proprioceptive feedback. When a new plan arrives, the Feedback Replay mechanism makes sure the incoming chunk inherits the tactile corrections it missed during backbone inference and takes over seamlessly. Evaluation on ten real-world bimanual dexterous tasks proves that RT$^2$C achieves notable gains on contact-sensitive manipulation. Ablations confirm the value of fresh tactile feedback and Feedback Replay, and the compatibility with other backbones.",
@@ -3584,6 +3600,48 @@
             "Yide Liu",
             "Guanqi He",
             "Xiaohan Liu"
+          ]
+        },
+        {
+          "id": "2611.40739",
+          "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
+          "abstract": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity. Compared with gripper-based manipulation, dexterous manipulation also demands more complex coordination and contact control, resulting in conservative demonstration speeds that imitation-learned policies inherit. We introduce GigaWorld-Policy-0.6, a WAM that addresses these limitations through unified human-robot action representations and temporally compressed policy learning. Our key insight is to express human arm motion and retargeted hand motion in a robot-compatible action space, enabling human videos and robot demonstrations to jointly supervise action generation and visual dynamics. We curate a large-scale egocentric dataset with arm end-effector and dexterous-hand joint trajectories and combine it with real-robot demonstrations for hybrid training, translating diverse human interaction experience into executable robot skills. To address the slow execution of imitation-learned policies, we introduce temporally compressed policy learning, using synchronized frame-strided action and video targets to teach faster, coordinated arm-hand motions while preserving action-visual alignment. Evaluations in simulation and the real world show that GigaWorld-Policy-0.6 ranks first on Bench2Dex and HandsOn, while achieving the strongest real-world performance, demonstrating the benefits of human-robot data integration and temporal compression.",
+          "batch": "2026-12-01",
+          "kind": "new",
+          "authors": [
+            "Angyuan Ma",
+            "Boyuan Wang",
+            "Bingyao Yu",
+            "Chaojun Ni",
+            "Fengnian Zhang",
+            "Guan Huang",
+            "Guo Li",
+            "Guosheng Zhao",
+            "Hao Huang",
+            "Haoyun Li",
+            "Jiwen Lu",
+            "Jiangnan Shao",
+            "Lingfeng Wang",
+            "Mingxuan Ma",
+            "Peng Li",
+            "Qiuping Deng",
+            "Songling Liu",
+            "Wentao Tan",
+            "Xinze Chen",
+            "Xiaojie Jin",
+            "Xiaoyu Tian",
+            "Xiaofeng Wang",
+            "Xinyu Zhou",
+            "Yifan Chang",
+            "Yanping Fu",
+            "Yiquan Gao",
+            "Yang Wang",
+            "Yun Ye",
+            "Zongyan Deng",
+            "Zihan Guan",
+            "Zhanqian Wu",
+            "Zhekai Wang",
+            "Zheng Zhu"
           ]
         },
         {
@@ -4533,9 +4591,29 @@
       "batches": 9,
       "teams": 84,
       "previous": 57,
-      "communityCount": 0,
-      "communityUpvotes": 0,
+      "communityCount": 1,
+      "communityUpvotes": 36,
       "papers": [
+        {
+          "id": "2612.16918",
+          "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+          "abstract": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
+          "batch": "2026-12-11",
+          "kind": "cross",
+          "authors": [
+            "Weiyu Zhao",
+            "Haozhe Xie",
+            "Shuo Yang",
+            "Sizhe Zhao",
+            "Huan Wang",
+            "Shuigen Wang",
+            "Qinglin Liu",
+            "Chenyang Wang",
+            "Shengping Zhang",
+            "Xiangyang Ji"
+          ],
+          "upvotes": 36
+        },
         {
           "id": "2612.15907",
           "title": "Prompt2Fly: An LLM and Vision-Language Behavior Tree Framework for Autonomous Aerial Transportation",
@@ -4626,25 +4704,6 @@
             "Yuan Du",
             "Yijiang Liu",
             "Li Du"
-          ]
-        },
-        {
-          "id": "2612.16918",
-          "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
-          "abstract": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose \\textbf{MiDiVLA}, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) scale-specific constraints can reshape this distribution, and the coarsest scale is the only placement with no upstream path for action leakage, which yields the clearest localization. MiDiVLA therefore applies a degeneration constraint to concentrate temporally critical dynamics at the coarsest scale, where compression suppresses appearance-specific information while preserving action-relevant transitions. A temporal composition branch further promotes reusable transition dynamics over frame-specific artifacts. The resulting latent actions provide pseudo-labels for VLA pretraining on Internet videos, followed by adaptation with limited robot data. We evaluate MiDiVLA on LARY, SimplerEnv, and four real-world Franka manipulation tasks. MiDiVLA achieves competitive average representation quality on LARY, with particular strength on robot-centric splits. With EgoDex pretraining, it improves average success from 52.1\\% to 64.6\\% in SimplerEnv and from 38.7\\% to 61.7\\% on the Franka tasks.",
-          "batch": "2026-12-11",
-          "kind": "cross",
-          "authors": [
-            "Weiyu Zhao",
-            "Haozhe Xie",
-            "Shuo Yang",
-            "Sizhe Zhao",
-            "Huan Wang",
-            "Shuigen Wang",
-            "Qinglin Liu",
-            "Chenyang Wang",
-            "Shengping Zhang",
-            "Xiangyang Ji"
           ]
         },
         {
@@ -5567,43 +5626,9 @@
       "batches": 9,
       "teams": 28,
       "previous": 10,
-      "communityCount": 0,
-      "communityUpvotes": 0,
+      "communityCount": 2,
+      "communityUpvotes": 72,
       "papers": [
-        {
-          "id": "2612.16950",
-          "title": "Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs",
-          "abstract": "Scene graphs provide an efficient and expressive representation for robot task planning and navigation in large-scale field deployments. By embedding both semantics and traversability information, effective scene graphs enable robots to perform a variety of downstream tasks. In practice, robots operating in large-scale unstructured environments often lack access to high-quality, up-to-date scene graphs, and constructing a new graph is time-consuming, whether done through online exploration or teleoperation. Overhead UAVs provide a fast and efficient way to create scene graphs, as they can rapidly explore large environments without facing obstacles and benefit from a high vantage point. However, existing scene graph construction methods are targeted towards ground robots, as they derive objects, places, and regions from a dense reconstruction, which is challenging for an overhead UAV to produce. We introduce Scenic, an online open-set scene graph constructor for an overhead UAV equipped with a single downward-facing camera, IMU and GPS. Scenic discretizes places directly from segmentation masks, scores their traversability and localizes objects and places by multi-view back-projection onto a locally planar ground model using only the sparse landmarks of its GPS-aided visual-inertial odometry (GVIO) system. The system runs in real time on SWaP constrained hardware. We evaluate Scenic on five sites spanning urban to rural environments and show a 5.8x decrease in object localization error and a 21x decrease in misclassifications of traversable nodes compared to existing methods.",
-          "batch": "2026-12-11",
-          "kind": "new",
-          "authors": [
-            "Jason Hughes",
-            "Fernando Cladera",
-            "Shenbagaraj Kannapiran",
-            "Zachary Ravichandran",
-            "Vijay Kumar",
-            "Camillo J. Taylor"
-          ]
-        },
-        {
-          "id": "2612.17132",
-          "title": "Real-Time VLAs with World Model Foresight",
-          "abstract": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
-          "batch": "2026-12-11",
-          "kind": "new",
-          "authors": [
-            "Kangye Ji",
-            "Lei Bai",
-            "Huanan Liu",
-            "Ye Li",
-            "Hanyun Cui",
-            "Liuyang Song",
-            "Chenglei Wu",
-            "Hongbo Zhang",
-            "Yuan Meng",
-            "Zhi Wang"
-          ]
-        },
         {
           "id": "2612.17172",
           "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
@@ -5631,6 +5656,42 @@
             "Xiuyu Li",
             "Zhen Dong",
             "Daquan Zhou"
+          ],
+          "upvotes": 52
+        },
+        {
+          "id": "2612.17132",
+          "title": "Real-Time VLAs with World Model Foresight",
+          "abstract": "The high inference latency of vision-language-action (VLA) policies remains a major obstacle to real-time robot control. Asynchronous action chunking overlaps VLA inference with robot execution, but each new chunk is still planned from a stale visual observation, causing observation-execution misalignment. We propose WM4VLA, a real-time VLA inference framework that mitigates this misalignment by forecasting the execution-time observation. WM4VLA follows an execution-aligned schedule that coordinates ongoing robot execution with sequential world-model forecasting and VLA inference. As the robot executes committed actions, the world model first forecasts the execution-time observation, and the VLA then plans the next chunk from that forecast. Because forecasting precedes VLA inference, every millisecond of world-model latency extends the required forecast horizon, tightly coupling forecasting accuracy and speed. WM4VLA addresses this coupling through two key designs, namely a horizon-conditioned world model that learns action-conditioned dynamics and directly forecasts the observation at the scheduled horizon without generating intermediate frames, and an end-to-end acceleration scheme that reduces latency from 4.18 s to 31.3 ms on a single consumer-grade NVIDIA RTX 4090 GPU. To evaluate WM4VLA, we conduct challenging experiments in simulation on Kinetix and Meta-World, and on a real-world dynamic conveyor-picking task. Our method outperforms real-time asynchronous VLA baselines both without and with policy retraining, demonstrating the feasibility of world-model foresight for high-fidelity real-time control.",
+          "batch": "2026-12-11",
+          "kind": "new",
+          "authors": [
+            "Kangye Ji",
+            "Lei Bai",
+            "Huanan Liu",
+            "Ye Li",
+            "Hanyun Cui",
+            "Liuyang Song",
+            "Chenglei Wu",
+            "Hongbo Zhang",
+            "Yuan Meng",
+            "Zhi Wang"
+          ],
+          "upvotes": 20
+        },
+        {
+          "id": "2612.16950",
+          "title": "Scenic: Real-Time Open-Set 3D Scene Graphs from Overhead UAVs",
+          "abstract": "Scene graphs provide an efficient and expressive representation for robot task planning and navigation in large-scale field deployments. By embedding both semantics and traversability information, effective scene graphs enable robots to perform a variety of downstream tasks. In practice, robots operating in large-scale unstructured environments often lack access to high-quality, up-to-date scene graphs, and constructing a new graph is time-consuming, whether done through online exploration or teleoperation. Overhead UAVs provide a fast and efficient way to create scene graphs, as they can rapidly explore large environments without facing obstacles and benefit from a high vantage point. However, existing scene graph construction methods are targeted towards ground robots, as they derive objects, places, and regions from a dense reconstruction, which is challenging for an overhead UAV to produce. We introduce Scenic, an online open-set scene graph constructor for an overhead UAV equipped with a single downward-facing camera, IMU and GPS. Scenic discretizes places directly from segmentation masks, scores their traversability and localizes objects and places by multi-view back-projection onto a locally planar ground model using only the sparse landmarks of its GPS-aided visual-inertial odometry (GVIO) system. The system runs in real time on SWaP constrained hardware. We evaluate Scenic on five sites spanning urban to rural environments and show a 5.8x decrease in object localization error and a 21x decrease in misclassifications of traversable nodes compared to existing methods.",
+          "batch": "2026-12-11",
+          "kind": "new",
+          "authors": [
+            "Jason Hughes",
+            "Fernando Cladera",
+            "Shenbagaraj Kannapiran",
+            "Zachary Ravichandran",
+            "Vijay Kumar",
+            "Camillo J. Taylor"
           ]
         },
         {

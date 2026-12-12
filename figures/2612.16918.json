@@ -1,0 +1,50 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.16918v1/teaser.png",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.16918v1/Noise.png",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.16918v1/scalenoise.png",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.16918v1/framework.png",
+      "caption": "Fig. 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.16918v1/finetune.png",
+      "caption": "Fig. 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.16918v1/thirdbanch.png",
+      "caption": "Fig. 6",
+      "anchor": "S6.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.16918v1/lambda_ablation.png",
+      "caption": "Fig. 7",
+      "anchor": "S6.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.16918v1/latent_swap.png",
+      "caption": "Fig. 8",
+      "anchor": "S6.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.16918v1/realword.png",
+      "caption": "Fig. 9",
+      "anchor": "S6.F9"
+    }
+  ]
+}

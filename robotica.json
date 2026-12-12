@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-12-08T04:10:24.905000+00:00",
+  "fetchedAt": "2026-12-12T20:05:47.957000+00:00",
   "papers": {
-    "2612.05701": {
-      "id": "2612.05701",
-      "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
-      "upvotes": 30,
-      "date": "2026-12-03"
+    "2612.17181": {
+      "id": "2612.17181",
+      "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+      "upvotes": 128,
+      "date": "2026-12-10"
     },
-    "2612.05699": {
-      "id": "2612.05699",
-      "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
-      "upvotes": 21,
-      "date": "2026-12-03"
+    "2612.17172": {
+      "id": "2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "upvotes": 52,
+      "date": "2026-12-10"
     },
-    "2612.05284": {
-      "id": "2612.05284",
-      "title": "Robots Should Not Start Over",
-      "upvotes": 17,
-      "date": "2026-12-03"
+    "2612.16918": {
+      "id": "2612.16918",
+      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+      "upvotes": 36,
+      "date": "2026-12-10"
     },
-    "2612.07941": {
-      "id": "2612.07941",
-      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-      "upvotes": 15,
-      "date": "2026-12-04"
+    "2612.17346": {
+      "id": "2612.17346",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "upvotes": 36,
+      "date": "2026-12-10"
     },
-    "2611.40739": {
-      "id": "2611.40739",
-      "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
-      "upvotes": 14,
-      "date": "2026-11-30"
+    "2612.14377": {
+      "id": "2612.14377",
+      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
+      "upvotes": 31,
+      "date": "2026-12-09"
     },
-    "2612.06455": {
-      "id": "2612.06455",
-      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
-      "upvotes": 14,
-      "date": "2026-12-03"
+    "2612.17132": {
+      "id": "2612.17132",
+      "title": "Real-Time VLAs with World Model Foresight",
+      "upvotes": 20,
+      "date": "2026-12-10"
     }
   }
 }

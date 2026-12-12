@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.14377v1/framework.png",
+      "caption": "Figure 1",
+      "anchor": "S3.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.14377v1/trajectories.png",
+      "caption": "Figure 2",
+      "anchor": "S4.F2"
+    }
+  ]
+}
