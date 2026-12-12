@@ -1773,3 +1773,216 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-11",
+  "date": "2026-12-11",
+  "batch": "2026-12-11",
+  "title": "Active Perception, Training Scaffolds & Contact Gradients",
+  "curated": true,
+  "scope": "arXiv Robotics (cs.RO) 12 月 11 日（ET）：83 条主分类新提交、11 条交叉收录、56 条版本替换。以下 5 篇来自该批次主分类首发，均已核对 v1 全文。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：REVEAL 让智能体在执行中主动换视角、获取新证据；BodyHarness 则把部分任务纠偏放到执行前，由 VLM 预演和编辑动作。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：Emelia 和 CodeScaff 不直接复读成功轨迹，而把轨迹用于练习偏离后的纠错；另一篇通过修正触地时刻的梯度降低训练失败。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：视觉补全应和真实新视角、触觉接触证据分别对照。比较一阶 RL 时，环境步数和墙钟需并列，成功均值和失败种子也要分开。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.16866",
+      "name": "REVEAL",
+      "en": "REVEAL: Agentic In-Hand Manipulation for Visual Exploration",
+      "titleZh": "用于主动视觉探索的智能体式手内操作",
+      "authors": [
+        "Jiaju Yin",
+        "Ke Zhang",
+        "Zhenhui Zhang",
+        "Lixin Xu",
+        "Heng Zhang",
+        "Jie Tan",
+        "Xiyue Dong",
+        "Menghao Yin",
+        "Renjing Xu"
+      ],
+      "org": "HKUST (Guangzhou)、BrainCo、Carnegie Mellon University",
+      "track": "agentic",
+      "keywords": [
+        "Active Perception",
+        "In-Hand Manipulation",
+        "Vision-Language Agents",
+        "Occlusion"
+      ],
+      "first": "2026-12-10",
+      "batch": "2026-12-11",
+      "summary": "指令要求展示的表面起初往往被遮挡。REVEAL 看新画面决定翻转方向和时长，低层用 RGB-D 保持控制；Revo3 真机四个物体各 20 次、15° 内且不掉落，70/80 成功，对最强对照 53/80。",
+      "cardSummary": "指令要求展示的表面起初往往被遮挡。REVEAL 看新画面决定翻转方向和时长，低层用 RGB-D 保持控制；Revo3 真机四个物体各 20 次、15° 内且不掉落，70/80 成功，对最强对照 53/80。",
+      "abstractZh": "在既有抓持内，智能体不只是预测该转向哪个最终姿态，而会先转动物体以创造一个能辨认文字或点数的视角，再把识别结果绑定到具体动作目标。等待智能体回复时低层仍闭环执行。",
+      "why": "初始画面看不到标记时，反复在同一帧推理不能产生新观测；手指遮挡也会干扰低层估姿。",
+      "method": "高层 VLM 接 RGB 和执行历史，选择查看动作、方向与时长，看到标记后绑定技能。低层用分割 RGB 加实测深度估姿、循环学生和等待/执行控制器连续输出关节目标。对照共享估姿、技能字典和停止规则，未看见目标时按固定扫描。",
+      "result": "仿真六物体（每物体、映射、方法计划 40 次）原映射平均 70.4% vs 最强基线 44.2%；改映射 65.8% vs 25.4%。同最多六次调用，方块新帧 32/40 vs 重复首帧 9/40；固定扫描与主动扫描在另一匹配组为 31/40 vs 38/40。真机 Revo3＋D405：方块、骰子、球、鸭子共 70/80 vs 最强 Fine-tuned 53/80，最差为鸭子 15/20。",
+      "caveat": "未用触觉；遮住约一半后估姿和控制都开始变差，且需要可读标记，透明、反光、可变形物体未测。完整系统使用不同规模高层模型，应优先相信同一模型内的换帧对照。可用固定动作专家来检验触觉补全是否能减少重新转动物体的次数。",
+      "metric": "真机：70/80 vs 53/80；新帧消融：32/40 vs 9/40",
+      "picture": "https://arxiv.org/html/2612.16866v1/reveal_pipeline_restored_v24.png",
+      "caption": "原文图 2：高层选择查看动作和绑定目标，低层视觉估姿、等待控制与执行控制持续运转。",
+      "sourceDepth": "Reviewed paper",
+      "project": "https://reveal-inhand.github.io/"
+    },
+    {
+      "id": "2612.16041",
+      "name": "BodyHarness",
+      "en": "BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy",
+      "titleZh": "面向通用人形机器人自主控制的高效框架",
+      "authors": [
+        "Zhen Yang",
+        "Peizhong Ge",
+        "Muzi Wang",
+        "Yihan Fang",
+        "Ruixiang Wang",
+        "Hengyan Liu",
+        "Yuxin Tian",
+        "Hai Zhang",
+        "Haochen Song",
+        "Yabin Zhang",
+        "Kui Jia"
+      ],
+      "org": "香港中文大学（深圳）、DexForce、香港大学、哈尔滨工业大学（深圳）",
+      "track": "agentic",
+      "keywords": [
+        "Humanoid Control",
+        "World Models",
+        "Skill Routing",
+        "Action Refinement"
+      ],
+      "first": "2026-12-10",
+      "batch": "2026-12-11",
+      "summary": "BodyHarness 用 VLM 将指令分成子任务并调用 iGPC 全身技能，精细抓取可先用世界模型预演。SIMPLE 五项 149/150，对 GPC 公布成绩均值 21.4%；真机四项各 10 次，原文总计有冲突（正文 34/40，分项 35/40）。",
+      "cardSummary": "BodyHarness 用 VLM 将指令分成子任务并调用 iGPC 全身技能，精细抓取可先用世界模型预演。SIMPLE 五项 149/150，对 GPC 公布成绩均值 21.4%；真机四项各 10 次，原文总计有冲突（正文 34/40，分项 35/40）。",
+      "abstractZh": "同一个可微世界模型用于两个阶段：在仿真中训练共享全身运动骨干和技能适配器，在推理时辅助 VLM 检查精细动作。iGPC 明确借鉴 SuperMimic 的模型内滚动思路，将它接入 GPC 的离散动作 token 和高层技能接口。",
+      "why": "通用 VLM 擅长识别目标与分解任务，但不能直接产生保持平衡且可执行的全身轨迹；为每个技能另训控制器又昂贵。",
+      "method": "把参考动作窗口量化为离散 token，通过共享骨干和任务适配器输出关节控制；VLM 在子任务调用时使用最新观测参数。精细任务从模型预演的候选中选择并修改少量 token，不把执行前预演误作真机失败恢复。",
+      "result": "SIMPLE 五任务、三档随机化各 10 次：149/150（99.3%），其中无该任务训练的弯腰拾取 29/30；GPC 使用基准公布数据，均值 21.4%。MuJoCo 200 ms 抓取回放末端目标距 15.2 vs 53.1 mm（直接执行）。真机四项各 10 次，分项 9/8/10/8；正文 34/40，表内分项和总计列 35/40，但表的百分比仍写 85%。",
+      "caveat": "真机总计原文矛盾，不宜引用一个确定的总体成功率；没有同条件真机预演开关对照。约 100 A800 GPU 小时只计共享骨干及适配器，不等于整套系统墙钟或 VLM 预训练成本；不能和 SuperMimic 跨动作库直接比速度。",
+      "metric": "SIMPLE 149/150；真机原文总计待澄清",
+      "picture": "https://arxiv.org/html/2612.16041v1/framework.png",
+      "caption": "原文图 2：VLM 调用全身专家，可选预演；同一世界模型也用于专家训练。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.16207",
+      "name": "Emelia",
+      "en": "Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation",
+      "titleZh": "用于人形移动操作泛化的探索—熟练化—蒸馏闭环",
+      "authors": [
+        "Tongye Xu",
+        "Yumeng Liu",
+        "Yijun Fan",
+        "Jian Deng",
+        "Haojian Lu",
+        "Yiyi Liao",
+        "Rong Xiong",
+        "Yue Wang"
+      ],
+      "org": "浙江大学",
+      "track": "rl",
+      "keywords": [
+        "Humanoid Locomanipulation",
+        "Motion Libraries",
+        "PPO",
+        "Sim-to-Real"
+      ],
+      "first": "2026-12-10",
+      "batch": "2026-12-11",
+      "summary": "仅靠人工参考动作很难覆盖偏门搬运目标。Emelia 把探索中偶然成功的轨迹交给 PPO 学闭环跟踪，再蒸馏回探索器；五项仿真 OOD 52.85%→77.93%，G1 真机使用动捕，六项 122/128、零跌倒。",
+      "cardSummary": "仅靠人工参考动作很难覆盖偏门搬运目标。Emelia 把探索中偶然成功的轨迹交给 PPO 学闭环跟踪，再蒸馏回探索器；五项仿真 OOD 52.85%→77.93%，G1 真机使用动捕，六项 122/128、零跌倒。",
+      "abstractZh": "从 ULTRA 的 651 条动作启动，让控制器探索以前缺少的目标。成功轨迹不是直接复制的标签，而是需要练成能抵抗误差的参考动作。三轮后动作库达 8,211 条；覆盖只指预定的 128 格目标网格。",
+      "why": "直接行为克隆只见到成功路线，机器人一旦偏离，就没有对应的纠正信号；只奖励到达还可能放大拖步。",
+      "method": "目标条件探索器尝试稀疏目标；到达和过程质量同时过关才入库。PPO 控制器练习跟踪，DAgger 再用有纠偏的动作更新探索器。扩散 World–Action Model 的未来状态预测只用于训练。部署用扩展库训练的策略与冻结 SONIC 解码器。",
+      "result": "五任务每项 4,096 随机 OOD 目标：52.85%→77.93%；最稀疏板条箱推行 28.88%→71.46%；第一轮相对直接 BC +13.8 个百分点。Isaac Gym 中只查到达也有 76.7%，但零样本换至 MuJoCo 仅 40.7%，完整方案 74.1%。G1 动捕、50 Hz、四方向真机六项 122/128，最弱大箱拉动 8/10；连续多目标 10/12。",
+      "caveat": "真机没有种子库策略同条件对照，关键物体状态来自外部动捕。100% 是离散网格覆盖，不是任意目标成功；不能与 SuperMimic 的动作跟踪或 GPU 小时直接比较。",
+      "metric": "五项 OOD 52.85%→77.93%；真机 122/128",
+      "picture": "https://arxiv.org/html/2612.16207v1/figures/fig2_loop_BD.png",
+      "caption": "原文图 2：稀疏目标探索、质量筛选、PPO 跟踪与 DAgger 蒸馏如何循环扩充动作库。",
+      "sourceDepth": "Reviewed paper",
+      "project": "https://nangongyeee.github.io/Emelia/"
+    },
+    {
+      "id": "2612.16912",
+      "name": "CodeScaff",
+      "en": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies",
+      "titleZh": "从智能体编写的程序到零样本真机移动双臂策略",
+      "authors": [
+        "Jinhe Tang",
+        "Yuhao Wei",
+        "Ruixiao Dai",
+        "Yanan Zhou",
+        "Weiming Zhi"
+      ],
+      "org": "悉尼大学",
+      "track": "rl",
+      "keywords": [
+        "Reinforcement Learning",
+        "Program Scaffolding",
+        "DAgger",
+        "Mobile Bimanual Manipulation"
+      ],
+      "first": "2026-12-10",
+      "batch": "2026-12-11",
+      "summary": "智能体写出的脚本会完成理想流程，却不一定能应付打滑。CodeScaff 用成功脚本的中间状态引导 RL 教师，再把修正动作给视觉学生；随机化仿真十项教师 95.9% vs 原脚本 21.9%，真机六项中纠错学生均优于纯 BC。",
+      "cardSummary": "智能体写出的脚本会完成理想流程，却不一定能应付打滑。CodeScaff 用成功脚本的中间状态引导 RL 教师，再把修正动作给视觉学生；随机化仿真十项教师 95.9% vs 原脚本 21.9%，真机六项中纠错学生均优于纯 BC。",
+      "abstractZh": "用易获得但脆弱的脚本降低长任务探索难度，以训练出来的控制器替代脚本。编码智能体只在训练阶段，部署时没有智能体规划，因此归入 Robot RL。",
+      "why": "从头做稀疏奖励 RL 要先通过所有前序步骤才能触达后续状态；直接模仿脚本则会继承它在物体滑动时的弱点。",
+      "method": "成功程序rollout 提供中途重置和短动作段，FlashSAC 教师从后向前学习，只在 critic 判定脚本动作更好时模仿，并用可见性奖励让学生能看到关键物体。RGB＋本体学生先 BC，再用 DAgger 学自己犯错后应如何修正。",
+      "result": "十项仿真随机化教师 95.9% vs GaP 原脚本 21.9%。学生的随机化均值由 BC 60.7% 增至 DAgger 84.2%；名义条件 63.9%→86.9%。挂环同等标签量的 Matched BC 57.0% vs DAgger 85.2%（随机化）。真机六任务每方法、每任务 30 次，匹配初始位姿，六项均提升（图 9）。",
+      "caveat": "目标场景用真实 RGB-D 重建并标定，因此零样本是指无真机策略微调，不是从未接触该工位或任意任务。真机对照验证了纠错蒸馏效果，不直接证明所有教师组件均有真实收益。",
+      "metric": "随机化仿真学生：84.2% vs BC 60.7%",
+      "picture": "https://arxiv.org/html/2612.16912v1/framework_unified_proportional.png",
+      "caption": "原文图 2：程序只给训练搭脚手架，教师从学生犯错的状态给纠正动作。",
+      "sourceDepth": "Reviewed paper",
+      "project": "https://123qwedsa123.github.io/CodeScaff/"
+    },
+    {
+      "id": "2612.17195",
+      "name": "Hybrid Transitions",
+      "en": "Model-Based Reinforcement Learning Through Hybrid Transitions",
+      "titleZh": "跨混杂状态切换的模型式强化学习",
+      "authors": [
+        "Noam Smilovich",
+        "Daniel Polani",
+        "Stas Tiomkin"
+      ],
+      "org": "Texas Tech University、University of Hertfordshire",
+      "track": "rl",
+      "keywords": [
+        "Model-Based RL",
+        "Differentiable Simulation",
+        "Saltation Matrix",
+        "Contact Dynamics"
+      ],
+      "first": "2026-12-10",
+      "batch": "2026-12-11",
+      "summary": "动作变化会改变脚何时触地，固定触地时刻的反向传播漏掉这部分影响。论文只修正 MuJoCo MJX 的反向传播；等仿真步数下 G1 的 SHAC 失败从 5/20 降到 0/20，但并不总比 PPO 墙钟更短。",
+      "cardSummary": "动作变化会改变脚何时触地，固定触地时刻的反向传播漏掉这部分影响。论文只修正 MuJoCo MJX 的反向传播；等仿真步数下 G1 的 SHAC 失败从 5/20 降到 0/20，但并不总比 PPO 墙钟更短。",
+      "abstractZh": "把连续运动与触地时刻切换视为混杂系统。利用 saltation 矩阵补回接触时间移动对梯度的一阶贡献，不更改同一策略下的前向仿真。",
+      "why": "足尖轻擦地面时，时间修正可能被极小的闭合速度放大；静止支撑时反复进出接触又会重复施加修正。",
+      "method": "从 MJX 读取接触间隙和力等量，在发生接触的物理步内分段传播梯度；用有界闭合速率缓解擦碰，用滞回防止静止接触抖动触发。把已有开环事件修正推广到反馈策略。",
+      "result": "Go1/G1 前跑仿真，等步数各 20 种子：平均训练末回报 7,694/5,656，标准 SHAC 6,407/4,756；G1 失败 0/20 vs 5/20。去滞回 G1 5/5 失败，有界速率单独去掉则 0/5。单 H100 前五种子，含编译：Go1 205 万步/0.34 小时，PPO 1.31 亿步/0.97 小时；G1 614 万步/2.56 小时，PPO 1.31 亿步/2.39 小时。",
+      "caveat": "仅两个仿真机器人、同一个向前跑任务和一个一阶算法，无真机、无参考动作库。G1 优势主要是少数失败种子不再崩溃，而非所有种子都更高。它修补物理仿真梯度，并非 SuperMimic 学习式世界模型的直接改进。",
+      "metric": "等步数 G1：5,656 vs 4,756；失败 0/20 vs 5/20",
+      "picture": "https://mbrl-through-hybrid-transitions.netlify.app/assets/figures/curves.svg",
+      "caption": "官方项目页图 3：等仿真步数下 20 个种子的回报学习曲线，阴影为一倍标准差。",
+      "sourceDepth": "Reviewed paper",
+      "project": "https://mbrl-through-hybrid-transitions.netlify.app/"
+    }
+  ]
+});
