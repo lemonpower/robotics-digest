@@ -1984,5 +1984,57 @@ issues.push({
       "sourceDepth": "Reviewed paper",
       "project": "https://mbrl-through-hybrid-transitions.netlify.app/"
     }
+  ],
+  "supplemental": [
+    {
+      "id": "2612.17172",
+      "name": "PyRUA-Coder 1.0",
+      "en": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+      "titleZh": "迈向实时开放世界的机器人操作智能体",
+      "authors": [
+        "Ruiyang Si",
+        "Guodong Lv",
+        "Jiayu Huang",
+        "Haoqing Wang",
+        "Xiaoyi Zhang",
+        "Kewei Zhang",
+        "Feixiang Ruan",
+        "Yintianrun Zhang",
+        "Yufan Deng",
+        "Yichen Liu",
+        "Xu Huang",
+        "Ye Huang",
+        "Yihao Zhang",
+        "Hao Chen",
+        "Shukai Gong",
+        "Duomin Wang",
+        "Haiwen Feng",
+        "Xiuyu Li",
+        "Zhen Dong",
+        "Daquan Zhou"
+      ],
+      "org": "DAGroup（北京大学）、NVIDIA、Magenta Labs（Impossible Inc.）",
+      "track": "agentic",
+      "first": "2026-12-10",
+      "batch": "2026-12-11",
+      "keywords": [
+        "Code-as-Action",
+        "Residual Contextual Reasoning",
+        "Failure Recovery",
+        "Sim-to-Real"
+      ],
+      "summary": "逐个末端航点生成长推理会拖慢执行。PyRUA-Coder 用 Python 串联观测、动作与核验，保留简短语义注释；未见 RoboTwin 2.0 随机化仿真 57.1%，最强受测世界动作模型 15.0%；双臂 Franka 真机叠放 7/10、杂物搜寻 8/10。",
+      "abstractZh": "27B 智能体不为每个末端位姿单独生成长推理，而是在持续的 Python 会话中用代码直接发出运动、调用感知并检查反馈。代码没有表达的任务意图保留为简短行级语义注释（RCR）。与同批 REVEAL 主动创造新视角不同，这篇验证的是动作接口与记忆表示能否减少遇到失败后的无效重复。",
+      "why": "固定单步动作接口会把多步执行拆成昂贵的推理回合；但只去掉文字又可能丢失待核验的目标或失败原因，导致换机器人时反复执行同一段无效动作。",
+      "method": "同一 Robot API 可读状态与图像、做定位分割，也可下发末端位姿与夹爪命令；机器人本体差异放在专用配置卡，代码变量跨回合保留。智能体读取到位或夹持反馈，可只核验不运动、发单步动作或合并动作。Qwen3.8-27B 冻结视觉编码器，由 GPT-6 Astra 蒸馏语义与代码，随后在 LIBERO 和 RoboDojo 仿真中做在线 RL；后训练约 1.2 万 H100 等效 GPU 小时，不是墙钟。",
+      "result": "未见机器人和物理引擎的 RoboTwin 2.0 随机化仿真 245 个有效回合：基础模型 23.3%，SFT 48.6%，加 RL 后 57.1%；最强受测 WAM Dream-1 为 15.0%。同一 2,048 条教师轨迹的 SFT 消融：RCR 令 RoboTwin / RoboLab-120 成功率增加 6.6 / 12.1 个百分点，重复代码率从 12.7% / 35.8% 降到 0.4% / 3.3%。未见双臂 Franka FR3 上，叠放 7/10、杂物搜寻 8/10；成功回合平均 99.6 / 108.8 秒。另五类仅为真机演示。",
+      "caveat": "论文报告单张 48 GB RTX 4090 上 LIBERO 单模型回合 0.91 秒，不是全任务时间，也不是与 PEAR 同硬件的纯软件速度对照。真机重复实验无同协议基线，出现过错认目标和保护停机。建议固定检测器与低层 API，测新视觉或触觉证据能否降低错误终止和无效重试。",
+      "metric": "RoboTwin 2.0 仿真 57.1%；真机 7/10、8/10",
+      "picture": "https://arxiv.org/html/2612.17172v1/fig_method.png",
+      "caption": "原文图 2：对比单航点、代码动作块，以及把任务语义放进代码的表示；同一 API 连接仿真和真机。",
+      "sourceDepth": "Reviewed paper",
+      "project": "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
+      "cardSummary": "逐个末端航点生成长推理会拖慢执行。PyRUA-Coder 用 Python 串联观测、动作与核验，保留简短语义注释；未见 RoboTwin 2.0 随机化仿真 57.1%，最强受测世界动作模型 15.0%；双臂 Franka 真机叠放 7/10、杂物搜寻 8/10。"
+    }
   ]
 });
