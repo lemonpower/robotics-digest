@@ -2035,6 +2035,36 @@ issues.push({
       "sourceDepth": "Reviewed paper",
       "project": "https://dagroup-pku.github.io/PyRUA-Lean/coder/",
       "cardSummary": "逐个末端航点生成长推理会拖慢执行。PyRUA-Coder 用 Python 串联观测、动作与核验，保留简短语义注释；未见 RoboTwin 2.0 随机化仿真 57.1%，同协议 PEAR 12.2%；双臂 Franka 真机叠放 7/10、杂物搜寻 8/10。"
+    },
+    {
+      "id": "2612.16265",
+      "name": "Equations, Not Networks",
+      "en": "Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video",
+      "titleZh": "用方程而非网络：由大语言模型建模、从一段视频出发实现数据高效机器人控制",
+      "authors": [
+        "Maxim Mednikov",
+        "Oren Gal"
+      ],
+      "track": "rl",
+      "first": "2026-12-10",
+      "batch": "2026-12-11",
+      "keywords": [
+        "Model-Based RL",
+        "System Identification",
+        "Physics Priors",
+        "Differentiable Dynamics"
+      ],
+      "summary": "只靠少量目标交互时，预测误差最低的动力学模型未必最适合控制。论文让 LLM 写可微物理方程并用目标轨迹校准；MuJoCo 中两种机器人六任务的中位分 0.80–1.00（满分 1），同数据神经网络集成最高 0.02。无真机实验。",
+      "abstractZh": "LLM 从单段视频、机器人规格与状态定义起草动力学方程，然后根据目标仿真器采集的短轨迹辨识参数、暴露模型和目标的偏差并修订方程。PPO 或 MPPI 在拟合模型中训练或规划，LLM 不直接指挥机器人。这不是只靠一段视频、不采集交互，也不是 SuperMimic 的复现。",
+      "why": "离线神经网络能贴合已记录轨迹，优化器却可能找到模型错误导致的虚假高回报。作者测试：限制模型遵守刚体和接触结构，能否用更少目标交互得到更可靠的闭环控制。",
+      "method": "Claude Opus 5.5 根据视频、规格与传感器定义编写 JAX 连续动力学，参数涵盖刚体、有限力矩执行器与弹簧阻尼接触。每次运行六轮：短轨迹辨识参数，在代理模型里训练 PPO 或运行 MPPI，回到目标 MuJoCo 采集新短轨迹，用预测偏差修改方程。固定任务参考、奖励或规划器和评测口径。六任务有四项 PPO、两项 MPPI；半转跳跃以文本指定并复用先前任务数据。",
+      "result": "MuJoCo 的 Go2 与 Panda，每任务独立三次，每个得分按 10 回合平均再取跨运行中位数：0.80–1.00，同控制器直接用目标动力学为 0.86–1.00；倒立最差一次 0，固定最终模型再训练一小时为 1.00。同数据神经集成最大 0.02；0.5 s 预测外推误差相对拟合数据的中位增幅是 1.2× vs 7.3×。四个 PPO 任务：目标采集 3.0k–36.9k 步（50 Hz，不含代理内训练和评估），直接 PPO 88M–610M 步至同等分数的检查点上界；走路墙钟 3.8 h vs 1.3 h。",
+      "caveat": "所有目标运行均为 MuJoCo，不是真机。作者本地用单张 8 GB RTX 3070；墙钟含 LLM 生成，云端计算未折算进 GPU 小时。神经基线每任务一次，未测同预算 DreamerV3 或 TD-MPC2；任务奖励、参考和两项 MPPI 仍有人为设计，不宣称普遍胜过学习式世界模型。建议在相同目标采样预算下对照手写方程、LLM 方程和物理先验神经模型，并同时记录预测误差、控制分数和总耗时。",
+      "metric": "仿真六任务中位 0.80–1.00；同数据神经模型最高 0.02",
+      "picture": "https://arxiv.org/html/2612.16265v1/figures/fig_ood_gap.png",
+      "caption": "原文图 4：0.5 秒预测误差比，比较同一模型在拟合轨迹与两类未见闭环轨迹上的表现；高于 1 代表方程误差更低。",
+      "sourceDepth": "Reviewed paper",
+      "cardSummary": "只靠少量目标交互时，预测误差最低的动力学模型未必最适合控制。论文让 LLM 写可微物理方程并用目标轨迹校准；MuJoCo 中两种机器人六任务的中位分 0.80–1.00（满分 1），同数据神经网络集成最高 0.02。无真机实验。"
     }
   ]
 });
