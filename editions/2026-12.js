@@ -2068,3 +2068,233 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-14",
+  "date": "2026-12-14",
+  "batch": "2026-12-14",
+  "title": "When to Intervene: Closed-Loop Control and Policy Adaptation",
+  "curated": true,
+  "scope": "arXiv Robotics (cs.RO) 12 月 14 日（ET）：76 条主分类新提交、14 条交叉收录、57 条版本替换。五篇均来自该批次主分类首发，已核对 v1 全文。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：PLAMI 在低层技能失败后重试或接管；ReCaP 只在告警时调用恢复智能体；Lento 更早打断已经过时的动作，真机节省时间但未提升成功率。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：SHADOW 重训官方 SuperMimic 作为地形对照；PACE-GRPO 让 RL 在短窗口探索连贯的末端偏移，而非对去噪过程一直加随机噪声。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：固定低层控制，分别测告警、重试、接管与恢复，并同时报告成功率、完整墙钟与人工监督，才看得出反馈到底改善了什么。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.19034",
+      "name": "PLAMI",
+      "en": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "titleZh": "面向长程操作的高效机器人智能体",
+      "authors": [
+        "Sara Pieri",
+        "Paul Pacaud",
+        "Josef Sivic",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "org": "Inria、ENS、CNRS、PSL、捷克布拉格理工大学 CIIRC",
+      "track": "agentic",
+      "first": "2026-12-11",
+      "batch": "2026-12-14",
+      "keywords": [
+        "Skill Routing",
+        "VLA",
+        "Execution Feedback",
+        "Failure Recovery"
+      ],
+      "summary": "长程任务里低层 VLA 容易把局部失误传给后续步骤。PLAMI 用执行报告和图像复核，再决定重试或接管。UR5 五项各 10 次，完整成功从冻结 π0.5 的 6/50 到 47/50；直接控制动作需人工批准。",
+      "cardSummary": "长程任务里低层 VLA 容易把局部失误传给后续步骤。PLAMI 用执行报告和图像复核，再决定重试或接管。UR5 五项各 10 次，完整成功从冻结 π0.5 的 6/50 到 47/50；直接控制动作需人工批准。",
+      "abstractZh": "PLAMI 用通用视觉语言智能体规划子任务，把动作委托给冻结 VLA，并根据机器人可取得的执行反馈决定继续、重试或直接控制。",
+      "why": "通用智能体逐步控制费时，VLA 单独运行则缺少长程核验。关键不是替换 VLA，而是让智能体知道何时可以信任它。",
+      "method": "通过统一工具接口调度冻结策略，并把子任务执行转成结构化报告及紧凑视觉摘要。智能体检查抓取、放置与任务进度，可重复调用策略，或用感知和直接控制修复；不读仿真特权成功信号。",
+      "result": "RoboCasa365 50 项各 10 次，PLAMI 71.4%，冻结 Xiaomi-Robotics-1 为 53.8%；未见组合 54.4% vs 23.1%。15 项消融：完整 80.0%、仅智能体 68.0%、仅策略重试三次 53.3%。UR5 五项各十次：47/50 vs π0.5 6/50；未见袜子任务 8/10 vs 0/10；47 次成功中 32 次包含直接干预。",
+      "caveat": "π0.5 以四项各 50 条遥操作示范微调后冻结。真机直接控制动作需人工批准，因此不是无人监督；20 分钟上限，报告平均 6.5 分钟不含批准。值得加入同一低层策略的批准时延和自动化安全约束对照。",
+      "metric": "UR5 47/50 vs 6/50；直接动作需人工批准",
+      "picture": "https://arxiv.org/html/2612.19034v1/teaser_arxiv.png",
+      "caption": "原文图 1：子任务由冻结 VLA 执行，反馈交给高层决定继续、重试或直接接管。",
+      "sourceDepth": "Reviewed paper",
+      "project": "https://www.di.ens.fr/willow/research/plami/"
+    },
+    {
+      "id": "2612.17848",
+      "name": "ReCaP",
+      "en": "ReCaP: Resumable Code as Policy with On-Demand LLM Recovery",
+      "titleZh": "可恢复的代码策略与按需大模型故障修复",
+      "authors": [
+        "Sreevatsank Kadaveru",
+        "Ushasi Ghosh",
+        "Dinesh Bharadia"
+      ],
+      "org": "University of California San Diego",
+      "track": "agentic",
+      "first": "2026-12-11",
+      "batch": "2026-12-14",
+      "keywords": [
+        "Code-as-Policy",
+        "Fault Recovery",
+        "Event-Triggered Control",
+        "Inference Cost"
+      ],
+      "summary": "预编译脚本省推理，但出错后往往接不上原任务。ReCaP 把状态和可恢复阶段显式化，异常时才调用 LLM。仿真单扰动成功 62%，带预警脚本 47%、全程智能体 83%；xArm7 真机展示掉落后重抓。",
+      "cardSummary": "预编译脚本省推理，但出错后往往接不上原任务。ReCaP 把状态和可恢复阶段显式化，异常时才调用 LLM。仿真单扰动成功 62%，带预警脚本 47%、全程智能体 83%；xArm7 真机展示掉落后重抓。",
+      "abstractZh": "用确定性脚本完成常规控制，通过规则监控器发现异常，短暂交给恢复智能体，再恢复到一个已通过前置条件验证的阶段。",
+      "why": "全程智能体遇到陌生故障更灵活，却为重复流程反复消耗推理；普通脚本快，但没有可重入的状态边界。",
+      "method": "RCS 把状态、阶段前后置条件与恢复入口外显；ASPIRE 扩展为动作、监控、干预三类技能。告警后 LLM 重新定位或修复状态，再把控制权显式交还脚本，不要求在线重写程序。",
+      "result": "roboSEUBench 38 种单事件扰动，跨五种仿真器；混合方法 62%，任务专调脚本 30%、带故障预警的脚本 47%、全程 Direct Agent 83%。代码契约加交还指令后，80% 的召唤回到指定中途阶段；两者缺一容易全程接管或从头重启。无故障时运行输出 token 相对 Direct Agent 少 11.5 倍（不含开发）。xArm7 重抓示范及另外 12 种扰动测试未给同协议成功率。",
+      "caveat": "不是所有异常都能局部修复；持续损伤或陌生故障仍可能需要长期接管。token 指标不能当作机械动作延迟，且单扰动并非实机大样本。",
+      "metric": "仿真单扰动：62% vs 带预警脚本 47%、Direct Agent 83%",
+      "picture": "https://arxiv.org/html/2612.17848v1/fig2_hybridagent_v23.png",
+      "caption": "原文图 2：上半部分离线发现技能，下半部运行时监测、修复并返回脚本。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.18627",
+      "name": "Lento 1.0",
+      "en": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "titleZh": "用精简而完备的接口实现实时通用机器人智能体",
+      "authors": [
+        "Yixian Zhang",
+        "Yi Nie",
+        "Zuojun Li",
+        "Huanming Zhang",
+        "Jing Wei",
+        "Zhipeng Hu",
+        "Wenbo Li",
+        "Jiakai Zhou",
+        "Ke Cheng",
+        "Xu Fu",
+        "Zhijun Chen",
+        "Chunyang Zhu",
+        "Xin Xu",
+        "Jiaji Rao",
+        "Xi Luo",
+        "Lei Ke",
+        "Wenhao Tang",
+        "Qiuyi Gu",
+        "Xu Chen",
+        "Rui Ao",
+        "Kangyu Li",
+        "Minhang Huang",
+        "Chao Chen",
+        "Yuzhuo Miao",
+        "Jialin Zhang",
+        "Baodong Wu",
+        "Quanlu Zhang",
+        "Boxun Li",
+        "Wenbo Ding",
+        "Yu Wang",
+        "Feng Gao",
+        "Chao Yu"
+      ],
+      "org": "清华大学、Striding AI、Infinigence、中关村学院",
+      "track": "agentic",
+      "first": "2026-12-11",
+      "batch": "2026-12-14",
+      "keywords": [
+        "Agent–Robot Interface",
+        "In-Motion Monitoring",
+        "Latency",
+        "Closed-Loop SFT"
+      ],
+      "summary": "通用智能体可以重规划，但若等旧动作跑完再判断，响应仍慢。Lento 用少量结构化动作原语与并行观察器；Franka 扰动测试打开观察器前后均 8/10，不过含网络的单动作延迟中位从 2.03 s 降到 1.74 s。",
+      "cardSummary": "通用智能体可以重规划，但若等旧动作跑完再判断，响应仍慢。Lento 用少量结构化动作原语与并行观察器；Franka 扰动测试打开观察器前后均 8/10，不过含网络的单动作延迟中位从 2.03 s 降到 1.74 s。",
+      "abstractZh": "把语义定位、相对运动、执行回执和即时纠错限制在一组最小动作接口；相同模型的观察器在动作执行时并行检查是否应停止。",
+      "why": "约束接口过窄会限制复杂操作，过宽又让小模型难以学习。实验同时检验接口表达能力、失败恢复训练和动作中途监控。",
+      "method": "Qwen3.8-27B 以 6,584 条经核验的仿真闭环轨迹监督微调，不用真机数据或 RL；保留失败到恢复的代码段。RUAInfer 共享观测和模型权重；观察器可在目标或物体移位时中止轨迹，让控制策略重规划。",
+      "result": "LIBERO-Dynamic 40 任务、目标持续以 0.03 m/s 漂移，加入观察器成功 44.2%→49.2%，回合 207.6→194.9 s。Franka 五类人工扰动各两次，每组均 8/10；含网络的单动作中位 2.03→1.74 s，平均回合 88.3→78.9 s。名义示范编译基线在四套件平均 14.08%，含失败恢复的 SFT 为 51.00%，此对照不等价于只移除某一种信号。",
+      "caveat": "0.89 s 是论文另一项不含网络的真机延迟，不能与含网络试验混用。其他平台也有演示，但最干净的真机消融仅一任务小样本；运动原语不覆盖力控装配或快速接抛。",
+      "metric": "Franka 观察器：8/10 不变，含网络 2.03→1.74 s",
+      "picture": "https://arxiv.org/html/2612.18627v1/fig_ruainfer.png",
+      "caption": "原文图 11：策略发动作，观察器并行读取实时画面，可在动作未完成前发出中止。",
+      "sourceDepth": "Reviewed paper",
+      "project": "https://lento-1.github.io/"
+    },
+    {
+      "id": "2612.18505",
+      "name": "SHADOW",
+      "en": "SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients",
+      "titleZh": "用地形和接触梯度训练通用人形全身控制",
+      "authors": [
+        "Haitong He",
+        "Hairuo Wei",
+        "Xinrong Yang",
+        "Zikang Zhu",
+        "Yangsheng Ye",
+        "Qun Wang",
+        "Kecheng Qin",
+        "Zike Yan",
+        "Zhongyu Li"
+      ],
+      "org": "Hong Kong Embodied AI Lab、武汉大学、香港中文大学、SEER Robotics",
+      "track": "rl",
+      "first": "2026-12-11",
+      "batch": "2026-12-14",
+      "keywords": [
+        "Differentiable World Models",
+        "Terrain Adaptation",
+        "Humanoid Tracking",
+        "SuperMimic Baseline"
+      ],
+      "summary": "只学平地参考，人形机器人在台阶边缘容易落脚失稳。SHADOW 给可微世界模型加入地形和接触梯度；MuJoCo 中已见 LaFAN 95.6%、未见 BONES-SEED 98.1%，使用不同观测的重训 SuperMimic 为 62.8%、87.7%。",
+      "cardSummary": "只学平地参考，人形机器人在台阶边缘容易落脚失稳。SHADOW 给可微世界模型加入地形和接触梯度；MuJoCo 中已见 LaFAN 95.6%、未见 BONES-SEED 98.1%，使用不同观测的重训 SuperMimic 为 62.8%、87.7%。",
+      "abstractZh": "用不与地形配对的平地动作训练地形感知全身策略。在模型滚动里让预测姿态、地形相对几何、触地奖励到较早动作的梯度保持连通，并通过深度学生部署。",
+      "why": "平地动作不会告诉机器人在楼梯边缘该微调脚的哪一部分；若接触梯度截断，短视预测不能指导较早的落脚动作。",
+      "method": "44 条平地参考（40 条 LaFAN 加四条其他运动）；地形独立采样。平面落脚梯度让脚避开边缘，接触头输出承重概率，跌倒后继续以密集代价训练起身。高度图教师经 DAgger 蒸馏为深度学生，并在世界模型内微调。",
+      "result": "七地形配对仿真：已见 LaFAN 12,628 次 95.6% vs P-BFM 87.7%、重训 SuperMimic 62.8%；留出 BONES-SEED 9,016 动作、77,098 次 98.1% vs 97.3%、87.7%。已见根相对关节点平均误差 44.2/62.3/103.9 mm，90 分位 65.1/94.0/294.0 mm。固定模型切断连杆梯度，16 步回报梯度余弦相似度 0.48→0.12；删该梯度的教师跟踪 84.3%。",
+      "caveat": "作者重训了官方 SuperMimic 实现（先平地后地形），不是原论文榜单；基线无深度，故端到端差异不能完全归因于梯度。G1 用机载 D435i 与 50 Hz 展示楼梯和翻滚，未给同协议真机成功率。",
+      "metric": "七地形仿真：LaFAN 95.6%；留出 BONES-SEED 98.1%",
+      "picture": "https://arxiv.org/html/2612.18505v1/fig1_real_world.png",
+      "caption": "原文图 1：真实 G1 机载深度部署序列，仅为能力展示，定量对照见论文仿真表。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.17766",
+      "name": "PACE-GRPO",
+      "en": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+      "titleZh": "重新思考扩散机器人策略的在线强化学习探索",
+      "authors": [
+        "Zeeshan Khan",
+        "Javier Alejandro Lopetegui Gonzalez",
+        "Paul Pacaud",
+        "Shizhe Chen",
+        "Cordelia Schmid"
+      ],
+      "org": "Inria、ENS、CNRS、PSL",
+      "track": "rl",
+      "first": "2026-12-10",
+      "batch": "2026-12-14",
+      "keywords": [
+        "Structured Exploration",
+        "Diffusion Policies",
+        "GRPO",
+        "Sim-to-Real"
+      ],
+      "summary": "去噪内部的随机扰动未必真的推动末端换一个动作。PACE-GRPO 在输出端的短窗口加连贯偏移；三项 UR5 真机各 10 次，Cosmos Policy 完整成功 26.7%→60.0%，π0.5 为 16.7%→36.7%。",
+      "cardSummary": "去噪内部的随机扰动未必真的推动末端换一个动作。PACE-GRPO 在输出端的短窗口加连贯偏移；三项 UR5 真机各 10 次，Cosmos Policy 完整成功 26.7%→60.0%，π0.5 为 16.7%→36.7%。",
+      "abstractZh": "将动作探索的注入位置、时间一致性和窗口独立设计，并用 GRPO 强化关键阶段成功的候选轨迹。",
+      "why": "扩散采样可能洗掉噪声；逐帧独立探索也可能只产生抖动。要比较的是真正执行的动作变化，而不是采样器中注入了多少噪声。",
+      "method": "在生成动作块后给末端施加持续若干决策的同一偏移，只在短且经挑选的窗口探索；按同一初始场景的一组回合相对回报训练 LoRA。真机策略先用真实示范监督微调，再用数字孪生做 RL。",
+      "result": "RoboCasa 24 项、三种子，Cosmos 66.3%→75.5%、π0.5 66.1%→78.6%。八项难任务同更新数消融，将偏移改为每次去噪注入，成绩分别跌 34.2/8.8 个百分点。UR5 三项各十次完整任务 26.7%→60.0%、16.7%→36.7%；π0.5 叠立方体完整成功仍为 1/10。",
+      "caveat": "数字孪生 40 更新、32,640 条 rollout，四张 MI250X，累计 RL 迭代 22.3/7.3 h，不含全链路成本；Cosmos 真机测第 24 更新选出的检查点。三项真机样本有限，且用过真机示范，不能称为无真机数据。不是 SuperMimic 后续。",
+      "metric": "UR5 完整成功：Cosmos 26.7%→60.0%；π0.5 16.7%→36.7%",
+      "picture": "https://arxiv.org/html/2612.17766v1/teaser_axes_v3.png",
+      "caption": "原文图 1 上半：比较在何处、何时、以多连贯的偏移做探索。",
+      "sourceDepth": "Reviewed paper",
+      "project": "https://zeeshank95.github.io/pacegrpo/"
+    }
+  ]
+});
