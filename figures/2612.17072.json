@@ -1,0 +1,25 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.17072v1/skill_transfer.png",
+      "caption": "Figure 2",
+      "anchor": "S4.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.17072v1/browse-skills.png",
+      "caption": "Figure 3",
+      "anchor": "A7.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.17072v1/contributor-workflow.png",
+      "caption": "Figure 4",
+      "anchor": "A7.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.17072v1/reproducer-workflow.png",
+      "caption": "Figure 5",
+      "anchor": "A7.F5"
+    }
+  ]
+}

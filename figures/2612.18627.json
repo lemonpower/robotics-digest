@@ -1,0 +1,165 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/lento_overview.png",
+      "caption": "Figure 1",
+      "anchor": "S0.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/fig_intro_inverted_u.png",
+      "caption": "Figure 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/fig_ari_ablation.png",
+      "caption": "Figure 3",
+      "anchor": "S2.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/grounding_2x5_trajectory_comparison_clean.png",
+      "caption": "Figure 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Relative-Motion/RoboC/01.png",
+      "caption": "Figure 6",
+      "anchor": "S3.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Relative-Motion/RoboC/02.png",
+      "caption": "Figure 6",
+      "anchor": "S3.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Relative-Motion/RoboC/03.png",
+      "caption": "Figure 6",
+      "anchor": "S3.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Relative-Motion/RoboC/04.png",
+      "caption": "Figure 6",
+      "anchor": "S3.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Relative-Motion/RoboC/05.png",
+      "caption": "Figure 6",
+      "anchor": "S3.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Relative-Motion/Robocasa/01.png",
+      "caption": "Figure 6",
+      "anchor": "S3.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Relative-Motion/Robocasa/02.png",
+      "caption": "Figure 6",
+      "anchor": "S3.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Relative-Motion/Robocasa/03.png",
+      "caption": "Figure 6",
+      "anchor": "S3.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Relative-Motion/Robocasa/04.png",
+      "caption": "Figure 6",
+      "anchor": "S3.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Relative-Motion/Robocasa/05.png",
+      "caption": "Figure 6",
+      "anchor": "S3.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Recovery/01.png",
+      "caption": "Figure 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Recovery/02.png",
+      "caption": "Figure 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Recovery/03.png",
+      "caption": "Figure 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Recovery/04.png",
+      "caption": "Figure 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Recovery/05.png",
+      "caption": "Figure 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Recovery-Real/01.png",
+      "caption": "Figure 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Recovery-Real/02.png",
+      "caption": "Figure 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Recovery-Real/03.png",
+      "caption": "Figure 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Recovery-Real/04.png",
+      "caption": "Figure 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Cap-Recovery-Real/05.png",
+      "caption": "Figure 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/fig_real_zero_shot.jpg",
+      "caption": "Figure 9",
+      "anchor": "S3.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/fig_real_world_knowledge.jpg",
+      "caption": "Figure 10",
+      "anchor": "S3.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/fig_ruainfer.png",
+      "caption": "Figure 11",
+      "anchor": "S5.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figure10_theme_blue.png",
+      "caption": "Figure 12",
+      "anchor": "S5.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/fig_app_benchmarks.png",
+      "caption": "Figure 14",
+      "anchor": "S12.F14"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Franka.png",
+      "caption": "论文插图",
+      "anchor": "S14.F15"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/Arx.png",
+      "caption": "论文插图",
+      "anchor": "S14.F15"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.18627v1/figs/YAM.png",
+      "caption": "论文插图",
+      "anchor": "S14.F15"
+    }
+  ]
+}

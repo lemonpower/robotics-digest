@@ -1,40 +1,40 @@
 {
-  "fetchedAt": "2026-12-12T20:05:47.957000+00:00",
+  "fetchedAt": "2026-12-14T20:14:03.968000+00:00",
   "papers": {
     "2612.17181": {
       "id": "2612.17181",
       "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-      "upvotes": 128,
+      "upvotes": 106,
       "date": "2026-12-10"
     },
     "2612.17172": {
       "id": "2612.17172",
       "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-      "upvotes": 52,
+      "upvotes": 98,
       "date": "2026-12-10"
     },
-    "2612.16918": {
-      "id": "2612.16918",
-      "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
-      "upvotes": 36,
-      "date": "2026-12-10"
+    "2612.17072": {
+      "id": "2612.17072",
+      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+      "upvotes": 65,
+      "date": "2026-12-11"
+    },
+    "2612.18627": {
+      "id": "2612.18627",
+      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+      "upvotes": 51,
+      "date": "2026-12-11"
     },
     "2612.17346": {
       "id": "2612.17346",
       "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-      "upvotes": 36,
+      "upvotes": 43,
       "date": "2026-12-10"
     },
-    "2612.14377": {
-      "id": "2612.14377",
-      "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
-      "upvotes": 31,
-      "date": "2026-12-09"
-    },
-    "2612.17132": {
-      "id": "2612.17132",
-      "title": "Real-Time VLAs with World Model Foresight",
-      "upvotes": 20,
+    "2612.17541": {
+      "id": "2612.17541",
+      "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+      "upvotes": 40,
       "date": "2026-12-10"
     }
   }
