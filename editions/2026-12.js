@@ -2298,3 +2298,196 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-15",
+  "date": "2026-12-15",
+  "batch": "2026-12-15",
+  "title": "When to Hand Over Control",
+  "curated": true,
+  "scope": "arXiv Robotics (cs.RO) 官方 2026-12-15（ET）批次：共 273 条，161 条主分类新提交；精读 5 篇均为该批次主分类 v1；未用交叉收录、修订或早期批次补稿。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：AtomHarness 在动作边界核验效果，失败才调用恢复智能体；RTGR 在难以找到可行动作时请求人类示教，而不是让人接管整项任务。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：SuperSafe 让策略在潜在碰撞前容许偏离参考动作；EARN 按任务结果移交控制；Floating-Base Distillation 发现代理应保留会触发失衡的动态响应。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：不必把高成本推理、完整仿真或人工干预放在每一步。哪些步骤可以省、何时应该接管，最好通过固定低层控制与配对的真机消融验证。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.22959",
+      "name": "AtomHarness",
+      "en": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "titleZh": "面向高效智能体机器人的原子动作执行框架",
+      "authors": [
+        "Wenrui Bao",
+        "Anh Dao",
+        "Chetan Choudhary",
+        "Huanrui Yang",
+        "Di Wu",
+        "Yuzhang Shang"
+      ],
+      "track": "agentic",
+      "first": "2026-12-14",
+      "keywords": [
+        "Atomic Actions",
+        "VLA",
+        "Failure Recovery",
+        "Manipulation"
+      ],
+      "summary": "让 LLM 逐步选择机器人动作虽然灵活，但调用代价高。AtomHarness 把操作拆成可核验的原子动作，用解析控制或冻结 VLA 执行，只在规划与异常恢复时调用 LLM。在 LIBERO-PRO 八组各 100 回合的仿真中，成功率 92.0%，同一冻结 π0.5 单独执行为 50.0%，Harness VLA 为 92.6%。",
+      "abstractZh": "通用语言推理适合决定目标与修复路径，未必适合每次低层动作。作者把操作划分成有单一可观测结果的短动作，把执行器选取与动作后检查写入控制框架，既保留故障时的智能体介入，也减少常规动作反复询问大模型。",
+      "why": "逐步调用 LLM 会让普通抓取、移动和放置同样承担推理开销。论文的关键问题是在不大幅损失扰动下成功率的前提下，将大部分低层动作交出。",
+      "method": "先扫描场景并定位实例，由 LLM 把指令转成目标谓词，框架再生成原子动作链。自由空间动作优先交给解析原语，接触动作可交给冻结 π0.5；每个动作边界检查结果，缺少预期效果时重试、切换控制器，或调起恢复智能体。RoboTwin 上所用 VLA 不适合执行原子提示，因此把它作为整任务执行器使用。",
+      "result": "LIBERO-PRO 仿真八组各 100 回合：92.0%，同表冻结 π0.5 为 50.0%，Harness VLA 为 92.6%。禁用恢复智能体后为 86.1%；另一组交接消融中，关闭原子边界检查由 94.4% 降至 88.8%，环境步数多 17%。RoboTwin 2.0 扰动设置中达 62.6%。在 LIBERO-PRO 同为 GPT-6 Astra 的单任务族重跑中，均次调用 9.2 对 29.8，输入 76k 对 2.7M tokens。",
+      "caveat": "两项均为仿真，场景信号和预定义动作边界能否搬到有遮挡与标定误差的真机，尚待验证。表中约 81 倍输入 token 差来自不同 LLM 的对照，不等于严格同模型的加速比；同模型重跑约 36 倍，且限于较窄任务族。",
+      "metric": "LIBERO-PRO：92.0% vs 冻结 VLA 50.0%；RoboTwin 2.0：62.6%",
+      "picture": "https://arxiv.org/html/2612.22959v1/fig1_teaser.png",
+      "caption": "原文图 1：解析原语和冻结 VLA 分工，边界检查确认动作效果，右侧对照成功率与推理开销。",
+      "batch": "2026-12-15",
+      "sourceDepth": "Reviewed paper",
+      "cardSummary": "让 LLM 逐步选择机器人动作虽然灵活，但调用代价高。AtomHarness 把操作拆成可核验的原子动作，用解析控制或冻结 VLA 执行，只在规划与异常恢复时调用 LLM。在 LIBERO-PRO 八组各 100 回合的仿真中，成功率 92.0%，同一冻结 π0.5 单独执行为 50.0%，Harness VLA 为 92.6%。"
+    },
+    {
+      "id": "2612.20904",
+      "name": "RTGR",
+      "en": "RTGR: Request, Teach, Ground, and Reuse for Agentic Robot Skill Learning through Kinesthetic Teaching",
+      "titleZh": "请求、示教、落地与复用：通过动觉示教学习智能体机器人技能",
+      "authors": [
+        "Wonjun Jo",
+        "Yohan Park",
+        "Nam Hyeon-Woo",
+        "In So Kweon",
+        "Tae-Hyun Oh"
+      ],
+      "org": "POSTECH、KIST、KAIST、Qualcomm",
+      "track": "agentic",
+      "first": "2026-12-13",
+      "keywords": [
+        "Kinesthetic Teaching",
+        "Skill Reuse",
+        "Collision Checking",
+        "Manipulation"
+      ],
+      "summary": "遇到碰撞或姿态约束，编码智能体反复试错也未必找得到动作。RTGR 只对失败片段请求人工拖动示教，以相对抓取位姿表示该段动作，再从新观测重建落点。Franka FR3 真机三任务、四种布局/物体组合，每格五次，成功率 80%–100%。",
+      "abstractZh": "RTGR 将人类干预限定在机器人无法自行找到的动作段，并将该段转成可在新场景调用的技能。学习阶段允许人拖动手臂，评估阶段冻结技能库，机器人根据新观测自行填写参数和执行。",
+      "why": "训练时让智能体自由生成技能代码，不代表它能找到满足关节与空间约束的轨迹。抽屉只能从侧面靠近或末端必须改变姿态时，语言建议和单纯反复试错都可能无法提供所需的几何细节。",
+      "method": "在 RGB-D 重建环境和机器人 CAD 模型中，预先用逆运动学和碰撞检查验证候选轨迹。重复拒绝后只请求失败动作的动觉示教。系统记录末端位姿，将关键中间位姿和终点转成相对抓取参考的变换；测试时重新定位抓取，再把相对变换应用到当前场景。",
+      "result": "Franka Research 3、Robotiq 2F-85，三项任务为打开上/下抽屉、翻转积木。布局和物体是否更换组成四格，每格五次，冻结技能、重置对话且不再示教。上抽屉 RTGR 四格均 100%，ASPIRE 为 20/80/20/80%；下抽屉 80% 对全 0%；积木四格依次 80/100/80/100%。新布局翻积木，保留中间点 4/5，只保留抓取及终点 1/5。",
+      "caveat": "有定量真机对照，但仅一个单臂平台、三任务、每格五次；单次即 20 个百分点。人工需现场拖动，不是完全自主学习。后续应报告人工介入分钟数和新任务中的失败类型。",
+      "metric": "真机 80%–100%；新布局翻转任务 4/5 vs 仅端点 1/5",
+      "picture": "https://arxiv.org/html/2612.20904v1/teaser_fig_v17.png",
+      "caption": "原文图 1：自主尝试失败后请求局部示教，把手导动作转成相对位姿技能并在新场景复用。",
+      "batch": "2026-12-15",
+      "sourceDepth": "Reviewed paper",
+      "cardSummary": "遇到碰撞或姿态约束，编码智能体反复试错也未必找得到动作。RTGR 只对失败片段请求人工拖动示教，以相对抓取位姿表示该段动作，再从新观测重建落点。Franka FR3 真机三任务、四种布局/物体组合，每格五次，成功率 80%–100%。"
+    },
+    {
+      "id": "2612.22962",
+      "name": "SuperSafe",
+      "en": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+      "titleZh": "通过约束强化学习实现安全的人形机器人全身控制",
+      "authors": [
+        "Sangli Teng",
+        "Huixuan Cheng",
+        "Andy Yat Ho Liu",
+        "Qiayuan Liao",
+        "Koushil Sreenath"
+      ],
+      "org": "University of California, Berkeley",
+      "track": "rl",
+      "first": "2026-12-14",
+      "keywords": [
+        "Differentiable World Models",
+        "Constrained RL",
+        "Whole-Body Control",
+        "Motion Tracking"
+      ],
+      "summary": "人形机器人需要在跟动作和躲障碍之间临时作出取舍。SuperSafe 沿用 SuperMimic 的可微世界模型优化路线，学习由跟踪代价预算调节的策略。在 G1 的 40 段 LAFAN1 仿真比较中，避球/避扫杆率 88.8%/90.6%，ResSafe 为 37.0%/4.2%；另有零样本真机部署展示。",
+      "abstractZh": "同一人形策略在正常时应贴近参考动作，遇到障碍时则该容许有控制的偏离。SuperSafe 在训练时学出预算条件策略和候选安全集，部署时根据观测动态分配可接受的跟踪代价。",
+      "why": "独立残差安全层可能维持跟踪却躲不开障碍，反过来过于保守的策略会牺牲动作质量。问题在于如何在可规模化的全身跟踪训练中直接表达碰撞约束。",
+      "method": "将跟踪成本与最坏安全违例写成约束优化的上图形式。内层在学习到的可微动力学上展开轨迹并反向传播，训练以预算为条件的策略；外层搜索满足预测约束的最小预算，并把用特权状态计算的预算蒸馏给只看部分观测的部署网络。相较 SuperMimic，新增障碍约束、预算选择和候选前向不变集，并非原文修订。",
+      "result": "Unitree G1，mjlab 训练 4,096 个并行环境、40 段 LAFAN1；表 II 在 2,048 个环境比较。单策略 40 动作避球/扫杆：88.8%/90.6%，ResSafe 37.0%/4.2%；全局骨盆误差则较 ResSafe 大（球 2.59 对 2.09 m，杆 1.73 对 1.03 m）。五片段比较中，EFPPO 避球/扫杆 47.7%/4.9%，SuperSafe 90.8%/93.5%。从候选安全集内/外开始，仿真避球碰撞率 8.53%/59.44%，扫杆 12.04%/60.16%。",
+      "caveat": "真机 G1 零样本展示使用外部障碍标记观测；表中综合避障率是仿真，不是定量真机对照。动作库是训练所用 40 段，不能解读为未见动作泛化。候选安全集内仍会碰撞，不是硬安全保证；与 EFPPO 的比较也不能单独归因于可微梯度。",
+      "metric": "40 段仿真避球/扫杆 88.8%/90.6%；真机零样本展示",
+      "picture": "https://arxiv.org/html/2612.22962v1/method_supersafe.png",
+      "caption": "原文图 2：仿真交互拟合世界模型，内层训练条件策略，外层优化并蒸馏部署预算。",
+      "project": "https://supersafe-humanoid.github.io/",
+      "batch": "2026-12-15",
+      "sourceDepth": "Reviewed paper",
+      "cardSummary": "人形机器人需要在跟动作和躲障碍之间临时作出取舍。SuperSafe 沿用 SuperMimic 的可微世界模型优化路线，学习由跟踪代价预算调节的策略。在 G1 的 40 段 LAFAN1 仿真比较中，避球/避扫杆率 88.8%/90.6%，ResSafe 为 37.0%/4.2%；另有零样本真机部署展示。"
+    },
+    {
+      "id": "2612.19296",
+      "name": "EARN",
+      "en": "Online RL Must Earn Control of the Robot",
+      "titleZh": "在线强化学习需要赢得机器人控制权",
+      "authors": [
+        "Shay Manor",
+        "Aniket Bera"
+      ],
+      "org": "Purdue University",
+      "track": "rl",
+      "first": "2026-12-11",
+      "keywords": [
+        "Online RL",
+        "Control Handover",
+        "Quadruped Locomotion",
+        "Real-World Learning"
+      ],
+      "summary": "真机试错容易损坏设备，固定交接节奏也可能过早把控制权交给新策略。EARN 让策略按完成/失败结果逐圈增减控制权。Spot 真机 15.68 m 椭圆轨道训练 75 圈后，评估 1.25 m/s，纯追踪控制器 0.61 m/s；路径误差反而为其 1.9 倍。",
+      "abstractZh": "EARN 不先建高精仿真，也不强制学习策略永久只做小残差。名义控制器与策略混合工作：任务做得好便逐步放权，失败则回收；控制权低时训练约束策略接近控制器。",
+      "why": "残差控制可让在线试错起步较稳，但可能把可达性能锁在一个保守控制器附近。固定权重日程不响应失败；基于价值分歧的不确定性又未必能反映当前机器人到底能不能完成任务。",
+      "method": "在每圈执行中保持混合权重不变，把控制权作为 TD3 派生策略的输入，并用于调节训练时跟随名义控制器的程度。成功加一步、失败减两步；控制权足够大时可完全接管。与以模型置信度触发交接的办法不同，此处以已观察到的任务结果作为调度信号。",
+      "result": "Spot 真机：15.68 m 椭圆、20 Hz、75 圈训练、冻结后评三圈，每法一次训练；1.25 对 0.61 m/s（论文按圈时比报告 2.03 倍），DFLF 为 1.67 倍、CHEQ 1.17 倍；EARN 路径误差为纯追踪的 1.9 倍。三种仿真机器人平均速度分别为名义控制器 1.71、1.67、2.61 倍。删除失败降权后，无人机和机械臂在消融的 15 次评估中均未完成。",
+      "caveat": "圈数是交互预算，不是墙钟或环境步数；真机只有单平台、单轨道、每法一次训练，没有独立硬件种子。论文第 5 页图 3 展示各圈速度与失败标记，HTML 未提供可独立嵌入的原图。",
+      "metric": "Spot 1.25 vs 0.61 m/s；跟踪误差为 1.9 倍",
+      "project": "https://github.com/ShayManor/EARN",
+      "batch": "2026-12-15",
+      "sourceDepth": "Reviewed paper",
+      "cardSummary": "真机试错容易损坏设备，固定交接节奏也可能过早把控制权交给新策略。EARN 让策略按完成/失败结果逐圈增减控制权。Spot 真机 15.68 m 椭圆轨道训练 75 圈后，评估 1.25 m/s，纯追踪控制器 0.61 m/s；路径误差反而为其 1.9 倍。"
+    },
+    {
+      "id": "2612.19425",
+      "name": "Floating-Base Distillation",
+      "en": "Floating-Base Distillation: Accelerating RL Skill Training over Humanoid Whole-Body Controllers",
+      "titleZh": "浮动基座蒸馏：加速基于全身控制器的人形机器人强化学习",
+      "authors": [
+        "Devin Crowley",
+        "Aayam Shrestha",
+        "Alan Fern"
+      ],
+      "org": "Oregon State University",
+      "track": "rl",
+      "first": "2026-12-11",
+      "keywords": [
+        "Floating-Base Control",
+        "Locomanipulation",
+        "Domain Randomization",
+        "Simulation Efficiency"
+      ],
+      "summary": "上层只控制手臂和躯干，训练却要一直模拟双腿。作者先在无腿模型上学习全身控制器的上身响应，再用它训练技能。在 Digit V3 完整模型的四项仿真评估中，两项站定操作失败率为 9.8%/9.2%，直接简化基座为 48.8%/61.0%；GPU 单步仿真约 4.2 倍提速。",
+      "abstractZh": "用完整机器人训练每个技能，双腿接触和闭链仿真成本高。论文在训练时用无腿模型近似上身动力学，既提供直接执行躯干指令的轻量版本，也训练能够重现原控制器失衡响应的版本，然后把技能无微调切回完整模型。",
+      "why": "全身控制器已经把腿部自由度封装在接口之后，但仿真消耗不随接口简化而消失。只有当简化模型保留会改变任务结果的偏差，仿真提速才有意义。",
+      "method": "Direct FBC 把命令映为无腿躯干上的仿真力与力矩，Mimic FBC 则用 4,096 段全身控制器轨迹做对齐，结合末端外力与域随机化条件，用 PPO 学上身响应。再分别训练四项上层技能，在带同一全身控制器和域随机化的完整 Digit V3 仿真中评估。",
+      "result": "两项可迈步任务所有方案失败率不超过 4.0%。站定拿箱/放箱：Mimic 失败 9.8%/9.2%，Direct 48.8%/61.0%，完整 WBC 7.8%/5.6%；取消域随机化的 Mimic 为 37.8%/64.2%。RTX 3060 上 WBC/Mimic 每环境每策略步为 73.4/17.8 μs；A40 为 37.9/9.0 μs，计入四技能摊销后 GPU 仿真约快 3.4 倍。",
+      "caveat": "仅 sim-to-sim；完整模型以既有真机迁移经验作代理，不是本作的新真机实验。GPU 数字是型号分别测试的并行采样单步耗时，不是端到端墙钟、GPU 小时或交互样本减少。方法不是 SuperMimic 的直接后续。",
+      "metric": "两项站姿仿真失败率 9.8%/9.2%；GPU 采样约 4.2 倍",
+      "picture": "https://arxiv.org/html/2612.19425v1/figures/overview.png",
+      "caption": "原文图 2：用完整模型轨迹训练无腿代理，在代理上训练技能，最后切回完整全身控制器。",
+      "batch": "2026-12-15",
+      "sourceDepth": "Reviewed paper",
+      "cardSummary": "上层只控制手臂和躯干，训练却要一直模拟双腿。作者先在无腿模型上学习全身控制器的上身响应，再用它训练技能。在 Digit V3 完整模型的四项仿真评估中，两项站定操作失败率为 9.8%/9.2%，直接简化基座为 48.8%/61.0%；GPU 单步仿真约 4.2 倍提速。"
+    }
+  ]
+});
