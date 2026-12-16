@@ -1,0 +1,60 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.24602v1/figures/fig01_reward_pressure_overview.png",
+      "caption": "Figure 1",
+      "anchor": "Sx1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24602v1/figures/fig02_hpf_episode_anatomy.png",
+      "caption": "Figure 2",
+      "anchor": "Sx3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24602v1/figures/fig03_pd_construction.png",
+      "caption": "Figure 3",
+      "anchor": "Sx4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24602v1/figures/fig04_online_pressure_response.png",
+      "caption": "Figure 4",
+      "anchor": "Sx4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24602v1/figures/fig05_static_offline_diagnostics.png",
+      "caption": "Figure 5",
+      "anchor": "Sx4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24602v1/figures/fig06_matched_lp_pd_contrast.png",
+      "caption": "Figure 6",
+      "anchor": "Sx5.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24602v1/figures/hardware.png",
+      "caption": "Figure S1",
+      "anchor": "A1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24602v1/figures/task_1_press_key.png",
+      "caption": "Figure S2",
+      "anchor": "A1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24602v1/figures/task_2_drawer_open.png",
+      "caption": "Figure S2",
+      "anchor": "A1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24602v1/figures/task_3_insert_peg.png",
+      "caption": "Figure S2",
+      "anchor": "A1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24602v1/figures/appendix_failure_near_miss.png",
+      "caption": "Figure S3",
+      "anchor": "A2.F3"
+    }
+  ]
+}

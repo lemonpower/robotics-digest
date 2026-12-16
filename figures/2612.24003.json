@@ -1,0 +1,40 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.24003v1/Fig1.jpg",
+      "caption": "Fig. 1",
+      "anchor": "S0.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24003v1/Fig2.png",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24003v1/Fig3.png",
+      "caption": "Fig. 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24003v1/Fig4.png",
+      "caption": "Fig. 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24003v1/Fig5.png",
+      "caption": "Fig. 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24003v1/Fig6.png",
+      "caption": "Fig. 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.24003v1/Fig7.png",
+      "caption": "Fig. 7",
+      "anchor": "S4.F7"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.23763v1/fig01_teaser_11.png",
+      "caption": "Figure 1",
+      "anchor": "S0.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.23763v1/fig02_system_configuration_17.png",
+      "caption": "Figure 2",
+      "anchor": "Sx2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.23763v1/figure4_image_pairs_r2.png",
+      "caption": "Figure 5",
+      "anchor": "Sx3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.23763v1/technical_validation_classifier_r2.png",
+      "caption": "Figure 8",
+      "anchor": "Sx4.F8"
+    }
+  ]
+}
