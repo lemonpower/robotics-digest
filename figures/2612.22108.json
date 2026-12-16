@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.22108v1/qualitative.png",
+      "caption": "Figure 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.22108v1/real_trial.png",
+      "caption": "Figure 6",
+      "anchor": "S4.F6"
+    }
+  ]
+}

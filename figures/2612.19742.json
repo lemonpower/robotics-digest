@@ -1,0 +1,115 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/KS3.png",
+      "caption": "Figure 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Designanpassungen.png",
+      "caption": "Figure 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/Sensor_Greifer_Rahmen.jpg",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/Sensor_in_Rahmen.jpg",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/Sensor_mit_Silikon.jpg",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/Noppen_Entwurf.png",
+      "caption": "论文插图",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/Rillen_Entwurf.png",
+      "caption": "论文插图",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/Route_Entwurf.png",
+      "caption": "论文插图",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/Mean15-711.png",
+      "caption": "Figure 5",
+      "anchor": "S5.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/Dist_COP_x_new.png",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/Dist_COPx_rot_new.png",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/Regrasp_metrics_evaluation.png",
+      "caption": "Figure 8",
+      "anchor": "S5.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/Magazin_gelabelt.jpg",
+      "caption": "Figure 9",
+      "anchor": "S6.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/A.1.b.png",
+      "caption": "Figure 10",
+      "anchor": "S6.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/A.2.c.png",
+      "caption": "Figure 10",
+      "anchor": "S6.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/zmontage2.jpg",
+      "caption": "Figure 11",
+      "anchor": "S6.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/ethernet_einstecken.jpg",
+      "caption": "Figure 11",
+      "anchor": "S6.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/1assembly.jpg",
+      "caption": "Figure 12",
+      "anchor": "S6.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/3assembly.jpg",
+      "caption": "Figure 12",
+      "anchor": "S6.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/4assembly.jpg",
+      "caption": "Figure 12",
+      "anchor": "S6.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/gear_accuracy_ampel.png",
+      "caption": "Figure 13",
+      "anchor": "S6.F13"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.19742v1/Bilder/ethernet_accuracy_ampel.png",
+      "caption": "Figure 13",
+      "anchor": "S6.F13"
+    }
+  ]
+}

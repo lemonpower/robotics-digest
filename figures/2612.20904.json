@@ -1,0 +1,80 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/RTGR-Request-v6.png",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/RTGR-Teach-v7.png",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/real_world_setup_and_tasks_v3.png",
+      "caption": "Figure 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/evaluation_conditions_v2.png",
+      "caption": "Figure 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/rollout-transfer-3x4_v4.png",
+      "caption": "Figure 7",
+      "anchor": "S4.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/ground_skill.png",
+      "caption": "Figure 8",
+      "anchor": "S4.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/fig9_v2.png",
+      "caption": "Figure 9",
+      "anchor": "S4.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/reached-grasp-fig.png",
+      "caption": "Figure S1",
+      "anchor": "as1_S6.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/x1.png",
+      "caption": "Figure S2",
+      "anchor": "as1_S6.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/x2.png",
+      "caption": "Figure S2",
+      "anchor": "as1_S6.fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/basic-task-outcomes.png",
+      "caption": "Figure S3",
+      "anchor": "as1_S6.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/x3.png",
+      "caption": "Figure S4",
+      "anchor": "as1_S6.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/x4.png",
+      "caption": "Figure S4",
+      "anchor": "as1_S6.fig2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/rotated-upper-drawer.png",
+      "caption": "Figure S5",
+      "anchor": "as1_S6.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.20904v1/contact-failure-stills.png",
+      "caption": "Figure S6",
+      "anchor": "as1_S6.F6"
+    }
+  ]
+}
