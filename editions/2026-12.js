@@ -2491,3 +2491,219 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-16",
+  "date": "2026-12-16",
+  "batch": "2026-12-16",
+  "title": "Verifying Actions, Testing Rewards",
+  "curated": true,
+  "scope": "arXiv Robotics (cs.RO) 2026-12-16（ET）：149 条记录，其中 93 条主分类首次公布、17 条交叉收录、39 条版本替换。5 篇精读均为主分类 v1，核对全文与原图。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：TSV 在执行中按验证结果丢掉过时动作；RehearseBot 在放行前排练，执行后再根据观测同步。两篇分别提供定量真机和闭环仿真证据。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：Super Visual Mimic 将 SuperMimic 扩展到视觉跑酷；Under Pressure 表明高奖励并不总是完成；EnvDex 的点云闭环改善了真机表现，但仿真与真机差距仍大。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：把动作有效性、物理完成与奖励代理分开验收，有助于定位失败来自高层决策、感知还是低层控制。单一基准的改善还不足以证明广泛迁移。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.24688",
+      "name": "TSV",
+      "en": "Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time",
+      "titleZh": "思考、引导执行与验证：实时协调意图驱动的机器人系统",
+      "authors": [
+        "Qianpu Sun",
+        "Jiajun Li",
+        "Ying Li",
+        "Ning Chen",
+        "He Zhang",
+        "Shanghang Zhang",
+        "Sirui Han"
+      ],
+      "org": "香港科技大学、香港大学、北京大学、腾讯 Robotics X、福田实验室",
+      "track": "agentic",
+      "keywords": [
+        "Closed-Loop Execution",
+        "Action Chunking",
+        "Failure Recovery",
+        "Temporal Memory"
+      ],
+      "summary": "高层规划更换目标后，队列里过时的动作不能继续执行。TSV 将按需规划、实时动作块和异步验证分开；同用 450 条训练示范的 DOBOT 真机八项泛化测试中，每种方法评估 480 次，TSV 成功率 71.7%，π₀.₅ 为 44.6%。",
+      "abstractZh": "TSV 让大模型决定操作阶段与目标，小模型在控制频率上执行并监控。它不是把语言模型接到一个只会开环执行的动作头，而是让验证器按视觉证据切换阶段、中断旧动作，并在整项任务未完成时重新规划。",
+      "why": "慢速推理能理解新目标，快速策略能输出高频动作，但如果二者没有明确的阶段边界，失败后重规划也可能被缓冲区的旧动作抵消。",
+      "method": "Think 输出阶段指令与关注对象。SteerACT 为冻结视觉特征加软空间偏置，并用对齐当前意图的锚点缓存融合历史，预测动作块。Verify 异步输出继续、完成或恢复；切换阶段时丢弃旧动作。最后停稳并采集新视角，由 Think 决定确认、停止或重试未完成阶段。",
+      "result": "DOBOT 真机 450 条共享示范，八种泛化探针各三轮、每轮 20 次；平均成功 TSV 71.7±5.6%，π₀.₅ 44.6±2.0%，HINT 26.7%，LAW 25.6%。未演示的蓝后红顺序 83.3% 对 0%。仿真 LIBERO-CF 48.07% 对 π₀.₅ 23.28%；Dynamic 则 52.28% 对 56.89%。移除空间偏置，CF 降至 31.37%；移除策略历史，Dynamic 降至 42.50%。",
+      "caveat": "真机八种条件都围绕一项积木任务；移动物体成功率 35.0%，换背景 33.3%。16.6 ms 是 SteerACT 单次调用，不含全系统规划开销。跨模型结果受预训练和适配数据影响；可进一步固定低层策略，专门消融验证与重规划。",
+      "metric": "真机八种探针 71.7% vs π₀.₅ 44.6%；每法 480 次",
+      "caption": "原文图 1：Think 设定阶段，SteerACT 生成动作，Verify 给出继续、完成或恢复并刷新队列。",
+      "first": "2026-12-15",
+      "batch": "2026-12-16",
+      "sourceDepth": "Reviewed paper",
+      "cardSummary": "高层规划更换目标后，队列里过时的动作不能继续执行。TSV 将按需规划、实时动作块和异步验证分开；同用 450 条训练示范的 DOBOT 真机八项泛化测试中，每种方法评估 480 次，TSV 成功率 71.7%，π₀.₅ 为 44.6%。",
+      "picture": "https://arxiv.org/html/2612.24688v1/tsv_method_figma.png"
+    },
+    {
+      "id": "2612.24939",
+      "name": "RehearseBot",
+      "en": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+      "titleZh": "用形式化任务规范和物理沙箱为智能体机械操作排练",
+      "authors": [
+        "Jixin Yan",
+        "Simon Sinong Zhan",
+        "Yiyan Peng",
+        "Feishi Wang",
+        "Changhe Chen",
+        "Xiangyu Shi",
+        "Philip Wang",
+        "Ruohan Zhang",
+        "Manling Li",
+        "Qi Zhu"
+      ],
+      "org": "Northwestern University",
+      "track": "agentic",
+      "keywords": [
+        "Physics Sandbox",
+        "Formal Task Specifications",
+        "Program Repair",
+        "Manipulation"
+      ],
+      "summary": "动作代码能运行，不代表抓得住，也不代表不会破坏已完成步骤。RehearseBot 在实时更新的物理沙箱里先试后放行；RoboDojo 与 RoboLab 的八项长程仿真平均成功率 75%，最强整体基线 GPT-as-Policy 为 40%。",
+      "abstractZh": "多智能体系统先将目标写成机器可检查的条件，从当前观测重建物理沙箱，让写代码的智能体排练和修改准备执行的程序，再用执行反馈更新沙箱和任务进度。它关注的是在线执行侧，而非离线造仿真数据。",
+      "why": "长程操作的一次掉落、碰倒或误判完成，可能使后续步骤无法挽回。关键是把试错放入能重置的模型，同时确保模型持续跟上执行现场。",
+      "method": "形式化规范同时为场景重建、子任务规划和验收提供谓词。排练器在沙箱副本中运行控制程序，检查目标进展、已完成条件是否退化并读取日志与关键帧；放行后用观测快速更新物体位姿、较慢校准物理参数，规划器再核对进度。修复程序可整理为带适用条件的技能，但本文未验证跨任务复用收益。",
+      "result": "RoboDojo、RoboLab 各四项仿真，多数方法每任务五次：合计成功率 75% 对 GPT-as-Policy 40%；去沙箱 70%，以自然语言代替形式化规范 55%。沙箱把每完成一个子任务的执行次数从 3.07 降至 2.23。ManiGuard 60 回合无违规且成功 68.3%，微调 GR00T N1.6 为 11.7%，无沙箱 58.3%；Stack 子任务反而是完整 40% 对无沙箱 70%。",
+      "caveat": "三套基准均为仿真；论文中的机器人执行是相对于内部沙箱而言，不是真机。排练期间机器人等待，单回合以 90 分钟为上限；遮挡、深度缺失及谓词词表仍限制可验证性，不能把沙箱结果视为安全保证。",
+      "metric": "八任务仿真 75% vs 40%；ManiGuard 安全成功 68.3%",
+      "caption": "原文图 1：规划、重建、排练与放行形成一轮；实际执行的反馈持续更新内部物理沙箱。",
+      "first": "2026-12-15",
+      "batch": "2026-12-16",
+      "sourceDepth": "Reviewed paper",
+      "cardSummary": "动作代码能运行，不代表抓得住，也不代表不会破坏已完成步骤。RehearseBot 在实时更新的物理沙箱里先试后放行；RoboDojo 与 RoboLab 的八项长程仿真平均成功率 75%，最强整体基线 GPT-as-Policy 为 40%。",
+      "picture": "https://arxiv.org/html/2612.24939v1/fig1.png"
+    },
+    {
+      "id": "2612.23596",
+      "name": "Super Visual Mimic",
+      "en": "Super Visual Mimic: Learning Perceptive Humanoid Control in Hours",
+      "titleZh": "Super Visual Mimic：数小时内学会具备视觉感知的人形全身控制",
+      "authors": [
+        "Yilang Liu",
+        "Haoxiang You",
+        "Xihang Yu",
+        "Eric Yang Yu",
+        "Yandong Ji",
+        "Songyuan Zhang",
+        "Chuchu Fan",
+        "Ian Abraham"
+      ],
+      "org": "Yale University、MIT、UC San Diego",
+      "track": "rl",
+      "keywords": [
+        "SuperMimic",
+        "Differentiable World Models",
+        "Humanoid Parkour",
+        "Visual Control"
+      ],
+      "summary": "依赖参考动作的运动跟踪无法独立应对未知障碍。Super Visual Mimic 在可微模型中联合训练特权跟踪器和深度视觉策略；主仿真基准用单张 RTX PRO 6000 Blackwell 训练 7.6 小时，三种子平均通过 166.7/185 项测试。",
+      "abstractZh": "论文直接基于 SuperMimic 的模型式策略优化，扩展为仅凭深度、本体感知和方向指令的全身控制。两种策略共享动作解码器，训练时用参考动作监督，部署不需要参考动作生成器。",
+      "why": "以往通常先训练有特权状态的教师再蒸馏视觉控制器。接触密集的跑酷还要求世界模型理解附近地形，且在想象中反复生成图像会增加成本。",
+      "method": "用身体碰撞几何上的探针表示周围地形的距离与法向，拟合可微动力学。特权跟踪器与视觉策略共同采集数据，在模型想象轨迹中端到端更新并对齐潜变量；渲染深度作为视觉输入，但不穿过渲染器反传。与 SuperMimic 的关系是方法扩展，而非原文修订或同基准复跑。",
+      "result": "主库 1,322 段训练、296 段留出，其中 185 段越障用于主评分。单张 RTX PRO 6000 Blackwell，训练墙钟不含评估：7.6 小时即 7.6 GPU 小时，三种子均值 166.7/185；同设置两阶段 DAgger 系对照训练逾 10 GPU 小时仍低于 130。PHP 测试 1.3–1.6 GPU 小时达 40/40，匹配发布策略；同卡、较小规模公开复训 40.8 GPU 小时约 27/40。移除世界模型地形输入只得 67.0/185。",
+      "caveat": "跨模拟器是对最优种子策略的额外测试，不是真机迁移；185 项在 MuJoCo Warp 为 173，在 Genesis/Isaac Sim 分别平均 157.3/138.3。GPU 小时不是交互步数；PHP 公开复训并非其原始训练规模。未测真机感知噪声、延迟和安全。",
+      "metric": "单 GPU 7.6 小时，主基准平均 166.7/185；模拟器之间零样本迁移",
+      "caption": "原文图 2：两条策略共用动作解码器，在地形感知世界模型的想象轨迹中联合优化。",
+      "first": "2026-12-15",
+      "batch": "2026-12-16",
+      "sourceDepth": "Reviewed paper",
+      "cardSummary": "依赖参考动作的运动跟踪无法独立应对未知障碍。Super Visual Mimic 在可微模型中联合训练特权跟踪器和深度视觉策略；主仿真基准用单张 RTX PRO 6000 Blackwell 训练 7.6 小时，三种子平均通过 166.7/185 项测试。",
+      "picture": "https://arxiv.org/html/2612.23596v1/parkour_pipeline.png"
+    },
+    {
+      "id": "2612.24602",
+      "name": "Under Pressure",
+      "en": "Under Pressure: Characterizing the Reliability of Learned Rewards in Real-World Robot Reinforcement Learning",
+      "titleZh": "学习奖励在压力之下：真机机器人强化学习的可靠性",
+      "authors": [
+        "Zhaolong Shen",
+        "Chenyu Su",
+        "Shijie Lian",
+        "Bin Yu",
+        "Xiaopeng Lin",
+        "Haipeng Cao",
+        "Weiwei Shang",
+        "Zhirui Zhang",
+        "Cong Huang",
+        "Kai Chen",
+        "Quan Quan"
+      ],
+      "org": "DeepCybo（论文致谢确认研究在该机构完成）",
+      "track": "rl",
+      "keywords": [
+        "Learned Rewards",
+        "Reward Shaping",
+        "Real-World RL",
+        "Proxy Reliability"
+      ],
+      "summary": "机器人看起来接近终点，不代表按钮已触发或插销已插到底。作者在 81 次真机在线训练中用独立完成判据检验进度奖励，按键、开抽屉、插销三项的最高可接受测试权重分别为 3、0.5、0.3。",
+      "abstractZh": "用学习得到的进度分数缓解稀疏反馈，也会让策略反复寻找高分但未完成的状态。论文把奖励权重当实验变量，比较时间、成功、高分失败与人工干预，而不是把奖励分数当成功。",
+      "why": "静态数据上的高 AUROC 只证明奖励能排序一批既有轨迹；策略上线后会改变访问到的状态，可能暴露训练时没见过的近失误。",
+      "method": "以仅终点奖励作基线，在固定初始化、任务和预算下扫描八档进度权重；冻结从成功轨迹微调出的 8B 奖励模型。用固定数据的离线训练预筛权重，再用真机在线运行验收；匹配置换为 AprilTag 特权几何进度，以诊断是奖励估计问题还是阶段/接触条件缺失。",
+      "result": "三任务、八权重、每格三种子共 72 次，再加九次配对几何奖励，共 81 次真机训练；每个扫参最终策略做 40 次无干预评估。相对终点基线，最大合格压力下到参考成功的中位时间分别少约 31%、32%、17%。按键 λ=5 时成功 87.5%、高分失败率 59.3%；替换几何奖励后成功增加 11.7 个百分点。回顾性离线预筛可排除 8/21 个正权重条件，保留全部 10 个已观察到合格条件，但仍保留 3 个不合格候选。",
+      "caveat": "单机械臂、三项任务、离散权重网格；最高合格权重不是连续阈值。时间指标是达到参考表现，而不是同时满足所有可靠性标准。不能仅用离线筛查取代真机测试。",
+      "metric": "81 次真机训练；三项最高合格测试权重 3／0.5／0.3",
+      "caption": "原文图 1：扫描进度奖励权重，可以发现高进度却未完成的失败；离线筛查和特权几何负责诊断。",
+      "first": "2026-12-15",
+      "batch": "2026-12-16",
+      "sourceDepth": "Reviewed paper",
+      "cardSummary": "机器人看起来接近终点，不代表按钮已触发或插销已插到底。作者在 81 次真机在线训练中用独立完成判据检验进度奖励，按键、开抽屉、插销三项的最高可接受测试权重分别为 3、0.5、0.3。",
+      "picture": "https://arxiv.org/html/2612.24602v1/figures/fig01_reward_pressure_overview.png"
+    },
+    {
+      "id": "2612.23722",
+      "name": "EnvDex",
+      "en": "EnvDex: Learning Dexterous Manipulation with Environmental Contacts from One Object Trajectory and Scene Geometry",
+      "titleZh": "EnvDex：从单条物体轨迹与场景几何学习借助环境接触的灵巧操作",
+      "authors": [
+        "Yicheng Ma",
+        "Xidan Zhang",
+        "Hongze Ke",
+        "Muyang Shi",
+        "Yiyang Liu",
+        "Huixu Dong"
+      ],
+      "org": "浙江大学、Torch Kernel、剑桥大学",
+      "track": "rl",
+      "keywords": [
+        "Dexterous Manipulation",
+        "Sim-to-Real",
+        "Contact-Rich Control",
+        "Policy Distillation"
+      ],
+      "summary": "手指不能直接伸入物体周围时，需要沿桌面滑动、借环境转动后再抓。EnvDex 从每个任务一条物体轨迹生成可行接触初态，经两阶段 RL 与点云蒸馏，在 UR5e–LEAP 真机五项各 20 次测试中成功率 35%–70%。",
+      "abstractZh": "物体轨迹不告诉机器人手放哪、何时换接触。EnvDex 把部分接触约束交给力学筛选，把连续手腕和手指协调交给 RL，再将仿真教师蒸馏到闭环点云策略。",
+      "why": "指定动作稀少且难以跨手型迁移。只做预抓取或纯轨迹插值，通常难以把前一阶段的接触姿态接到后一阶段。",
+      "method": "每项手工编排一条物体位姿轨迹并重建场景，按滑动、绕支点转动和抓取生成可行接触，从稳定抓取反向构造上游初态。先训练局部位移，在难转换处增加采样，再训练从头到尾的策略。用成功仿真轨迹训练点云扩散策略输入手、物体和场景信息。",
+      "result": "MuJoCo 的 Shadow Hand 与 UR5e–LEAP，两平台各任务 RL 约 99.6%–100%；Shadow Hand 的无学习 Pregrasp 为 21%–84%。UR5e–LEAP 真机每法每任务 20 次，五项分别 60/70/35/50/65%，开放环重放 50/60/20/40/60%，即闭环提高 5–15 个百分点。桌面拿书放置消融中，取消由抓取反推，最差帧转换成功率从 97.1% 降至 0%，任务未学成。",
+      "caveat": "没有任务级真机机器人示范，但每项仍需人工制作物体轨迹。闭环点云策略的仿真成功 87.4%–97.6% 到硬件 35%–70% 仍有明显差距；受几何重建、感知与动力学误差影响，不能外推到所有接触类型。",
+      "metric": "五项定量真机 35%–70%，较开环高 5–15 个百分点",
+      "caption": "原文图 2：从物体轨迹生成接触初态，先学阶段内转换再学完整动作，最后蒸馏到点云策略。",
+      "project": "https://envdex.github.io/",
+      "first": "2026-12-15",
+      "batch": "2026-12-16",
+      "sourceDepth": "Reviewed paper",
+      "cardSummary": "手指不能直接伸入物体周围时，需要沿桌面滑动、借环境转动后再抓。EnvDex 从每个任务一条物体轨迹生成可行接触初态，经两阶段 RL 与点云蒸馏，在 UR5e–LEAP 真机五项各 20 次测试中成功率 35%–70%。",
+      "picture": "https://arxiv.org/html/2612.23722v1/figures/figure_overview_1.png"
+    }
+  ]
+});
