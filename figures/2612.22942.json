@@ -1,0 +1,65 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.22942v1/architecture.png",
+      "caption": "Figure 1",
+      "anchor": "S3.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.22942v1/synthetic_dataset.png",
+      "caption": "Figure 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.22942v1/zero-shot_graph.png",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.22942v1/demo.png",
+      "caption": "Figure 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.22942v1/3D_track.png",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.22942v1/ablation.png",
+      "caption": "Figure 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.22942v1/sup_synthetic_dataset.png",
+      "caption": "Figure 7",
+      "anchor": "Sx1.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.22942v1/sup_robot_setup.png",
+      "caption": "Figure 8",
+      "anchor": "S3.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.22942v1/sup_wrist.png",
+      "caption": "Figure 9",
+      "anchor": "S3.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.22942v1/sup_nova_clean.png",
+      "caption": "Figure 10",
+      "anchor": "S4.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.22942v1/sup_mask_viz.png",
+      "caption": "Figure 11",
+      "anchor": "S7.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.22942v1/sup_viz.png",
+      "caption": "Figure 12",
+      "anchor": "S10.F12"
+    }
+  ]
+}

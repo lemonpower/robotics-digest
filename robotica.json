@@ -1,40 +1,40 @@
 {
-  "fetchedAt": "2026-12-16T00:08:52.252000+00:00",
+  "fetchedAt": "2026-12-17T07:29:35.444000+00:00",
   "papers": {
-    "2612.17072": {
-      "id": "2612.17072",
-      "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-      "upvotes": 74,
-      "date": "2026-12-11"
-    },
-    "2612.19038": {
-      "id": "2612.19038",
-      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-      "upvotes": 70,
-      "date": "2026-12-11"
-    },
-    "2612.18627": {
-      "id": "2612.18627",
-      "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-      "upvotes": 57,
-      "date": "2026-12-11"
-    },
-    "2612.17541": {
-      "id": "2612.17541",
-      "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
-      "upvotes": 45,
-      "date": "2026-12-10"
-    },
     "2612.21728": {
       "id": "2612.21728",
       "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-      "upvotes": 43,
+      "upvotes": 49,
       "date": "2026-12-14"
     },
-    "2612.18985": {
-      "id": "2612.18985",
-      "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
-      "upvotes": 39,
+    "2612.22942": {
+      "id": "2612.22942",
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "upvotes": 36,
+      "date": "2026-12-14"
+    },
+    "2612.21936": {
+      "id": "2612.21936",
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "upvotes": 29,
+      "date": "2026-12-14"
+    },
+    "2612.13532": {
+      "id": "2612.13532",
+      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+      "upvotes": 28,
+      "date": "2026-12-08"
+    },
+    "2612.23913": {
+      "id": "2612.23913",
+      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+      "upvotes": 22,
+      "date": "2026-12-15"
+    },
+    "2612.18693": {
+      "id": "2612.18693",
+      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+      "upvotes": 20,
       "date": "2026-12-11"
     }
   }

@@ -1,0 +1,130 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/align_shelf_photo.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/align_shelf_twin.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/align_seal_real.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/align_seal_twin.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/align_seal_part.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/align_seal_lens.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/align_press_real.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/align_press_twin.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/align_press_part.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/align_press_lens.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/goals_rack_photo.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/goals_run41_pick.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/goals_run41_place.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/goals_run88_pick.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/goals_run88_place.jpg",
+      "caption": "Fig. 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/sentence_door_stalled.jpg",
+      "caption": "Fig. 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/sentence_door_open.jpg",
+      "caption": "Fig. 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/photos_hand_place.jpg",
+      "caption": "Fig. 8",
+      "anchor": "S5.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/photos_hand_reach.jpg",
+      "caption": "Fig. 8",
+      "anchor": "S5.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/photos_take_none.jpg",
+      "caption": "Fig. 8",
+      "anchor": "S5.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/photos_take_text.jpg",
+      "caption": "Fig. 8",
+      "anchor": "S5.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/photos_take_photos.jpg",
+      "caption": "Fig. 8",
+      "anchor": "S5.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/exp_transfer_hall.jpg",
+      "caption": "Fig. 9",
+      "anchor": "S5.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/exp_transfer_cup.jpg",
+      "caption": "Fig. 9",
+      "anchor": "S5.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.26639v1/figures/img/exp_transfer_jaw.jpg",
+      "caption": "Fig. 9",
+      "anchor": "S5.F9"
+    }
+  ]
+}

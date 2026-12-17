@@ -1,0 +1,20 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.21936v1/introduction_safety.png",
+      "caption": "Figure 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.21936v1/benchmark_composition.png",
+      "caption": "Figure 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.21936v1/figs/fig_framework.png",
+      "caption": "Figure 3",
+      "anchor": "S2.F3"
+    }
+  ]
+}
