@@ -2707,3 +2707,216 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-17",
+  "date": "2026-12-17",
+  "batch": "2026-12-17",
+  "title": "Learning from Contact and Correcting Online",
+  "curated": true,
+  "scope": "arXiv Robotics (cs.RO) 官方 2026-12-17（ET）批次：140 条记录，其中 82 条主分类首次公布、18 条交叉收录、40 条版本替换。精读 5 篇全部为同批次主分类 v1，全文与原图已核对。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：SkillGEM 用意图与实际效果的差异发现技能；Act2See 用执行反馈修正关节记忆并生成下一步轨迹。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：WMsysID 复用 SuperMimic 式世界模型辨识负载与动力学；TrustIntervene 先预测再筛局部纠正；FreeStrike 报告了定量真机出球，但不等于合格落点。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：能在执行中更新记忆、物理参数或纠正决策的系统，更适合按延迟、人工接管与独立物理指标一起验收，不能只看成功率。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.25417",
+      "name": "SkillGEM",
+      "en": "SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation",
+      "titleZh": "SkillGEM：从动作效果中发现智能体技能，以真机衣物操作为例",
+      "authors": [
+        "Jieao Shi",
+        "Yudi Lin",
+        "Chongkai Gao",
+        "Yoonchang Sung",
+        "Lin Shao"
+      ],
+      "org": "新加坡国立大学、南洋理工大学、RoboScience",
+      "track": "agentic",
+      "first": "2026-12-15",
+      "keywords": [
+        "Skill Discovery",
+        "Deformable Manipulation",
+        "Action-Effect Mining",
+        "Closed-Loop Control"
+      ],
+      "summary": "面对被遮挡、反复卡住的衣物，SkillGEM 把能解除卡点的意外动作效果抽成技能。双 xArm7 真机在一件衣物上习得并冻结技能，七件未见 T 恤共 105 次测试成功 98 次（93.3%），同底层的零样本智能体为 55/105（52.4%）。",
+      "abstractZh": "从交互前后图像比较意图和物理结果，筛选能解决重复失败的额外效果，写入可重用的观测条件式技能。运行时 VLM 根据新图像选择下一个真机动作，不重新训练底层模型。",
+      "why": "衣物形态与自遮挡使同一个直观动作可能产生完全不同的效果。只记录成功或失败会忽略对恢复有帮助的意外变化。",
+      "method": "探索时根据排序采样不同抓点和拉动目标；每步记录意图、动作和前后图像。离线编码智能体先整理反复卡住的状态，再保留可能解决它们的动作效果，写成含使用条件、操作和停止准则的技能。执行阶段冻结技能，每步根据新俯视图选技能和动作，由相同规划器完成。",
+      "result": "两台 UFACTORY xArm7，单件 G0 用于发现，七件未见衣物每件 10 次自动、5 次人工重置。成功 98/105 对零样本 55/105；人工设置褶皱 30/35 对 10/35。G0 小样本消融：完整 4/5，移除动作效果挖掘 1/5，移除失败引导 2/5。",
+      "caveat": "验证对象仅为 T 恤展开，且技能发现依赖源衣物的真机经验和固定抓—拉—放接口。消融每组只有 5 次。后续可测试跨服装类别、换控制器以及同硬件采集预算的对照。",
+      "metric": "未见 T 恤真机 98/105 vs 55/105",
+      "caption": "原文图 3：从探索记录里找出能够解除既有失败的意外效果，再写成含适用条件的技能。",
+      "project": "https://whiteeurya.github.io/SkillGEM/",
+      "batch": "2026-12-17",
+      "cardSummary": "面对被遮挡、反复卡住的衣物，SkillGEM 把能解除卡点的意外动作效果抽成技能。双 xArm7 真机在一件衣物上习得并冻结技能，七件未见 T 恤共 105 次测试成功 98 次（93.3%），同底层的零样本智能体为 55/105（52.4%）。",
+      "sourceDepth": "Reviewed paper",
+      "picture": "https://arxiv.org/html/2612.25417v1/overview_cutout.png"
+    },
+    {
+      "id": "2612.27082",
+      "name": "Act2See",
+      "en": "Act to See: Evolving Articulated Memory for Vision-Language Manipulation",
+      "titleZh": "先行动再看清：用于视觉语言操作的可更新关节记忆",
+      "authors": [
+        "Yifeng Liu",
+        "Yuzhen Chen",
+        "Bingyang Wang",
+        "Chengqi Li",
+        "Jingyi Lu",
+        "Han Li",
+        "Yuelei Li",
+        "Mazeyu Ji",
+        "KC Zhou",
+        "Mengyu Wang",
+        "Fangneng Zhan"
+      ],
+      "org": "MIT、哈佛大学、香港科技大学、埃因霍温理工大学、剑桥大学、加州理工学院",
+      "track": "agentic",
+      "first": "2026-12-16",
+      "keywords": [
+        "Articulated Objects",
+        "Structured Memory",
+        "Active Probing",
+        "Replanning"
+      ],
+      "summary": "柜门外观未必透露转轴方向。Act2See 让智能体先试探并更新 URDF，再按新证据规划直拉或绕轴。SAPIEN 完整系统开抽屉 9/11、开门 8/11；UF850 在两个固定真机布局目视判定为 5/5 与 4/5。",
+      "abstractZh": "智能体显式保存关节几何、任务进展和交互结果，并用每次探索的实际观测更新记忆。与一次性生成机器人动作不同，主动获取运动证据本身也是可选动作。",
+      "why": "在未知门柜上，靠静态图像猜测关节会生成错误轨迹；而且单次试探学到的轴向和操作边界需要传到下一步。",
+      "method": "使命规划器在探测、操作和停止之间选择；RGB-D 观测与运动一致性筛选更新关节类型及轴，配准深度补全活动部件几何。随后按滑动方向或旋转圆弧执行，并维护成功、失败与经验边界。真机无柔顺力控，关节估计仅用视觉三维运动。",
+      "result": "SAPIEN 每关节类型每配置 11 例，完整版按抽屉≥40 cm、门≥45°完成 9/11 和 8/11；无顺序规划分别 81.8% 和 0%，无在线重建为 72.7% 和 45.5%。这些变体用存储标志而非相同物理阈值，不能作严格因果增益。UF850 固定抽屉柜与双门柜各 5 次，目视通过 5/5、4/5；每对象两种记忆对照各仅 1 次。",
+      "caveat": "目前只处理固定基座与单刚性活动部件；抓手打滑和短探测降低估计质量。建议用统一阈值、计入探测与重抓成本，并跨柜型复验。记忆中的经验限位不等于安全认证。",
+      "metric": "固定真机场景 5/5、4/5；仿真 9/11、8/11",
+      "caption": "原文图 1：机器人主动试探关节，把观察结果写回 URDF 并据此生成下一条轨迹。",
+      "project": "https://lauyihong.github.io/act2see/",
+      "batch": "2026-12-17",
+      "cardSummary": "柜门外观未必透露转轴方向。Act2See 让智能体先试探并更新 URDF，再按新证据规划直拉或绕轴。SAPIEN 完整系统开抽屉 9/11、开门 8/11；UF850 在两个固定真机布局目视判定为 5/5 与 4/5。",
+      "sourceDepth": "Reviewed paper",
+      "picture": "https://arxiv.org/html/2612.27082v1/figures/act2see_diagram.png"
+    },
+    {
+      "id": "2612.25700",
+      "name": "WMsysID",
+      "en": "World-Model-Based System Identification and Adaptive Humanoid Control",
+      "titleZh": "基于世界模型的系统辨识与自适应人形控制",
+      "authors": [
+        "Wenxi Chen",
+        "Vittorio Pastore",
+        "Alessandro Roncone",
+        "Mac Schwager"
+      ],
+      "org": "Foundation Future Industries（Foundation Robotics）；文首另注明普渡大学、科罗拉多大学博尔德分校和斯坦福大学的作者关联",
+      "track": "rl",
+      "first": "2026-12-16",
+      "keywords": [
+        "SuperMimic",
+        "System Identification",
+        "Differentiable World Models",
+        "Sim-to-Real"
+      ],
+      "summary": "负载改变后，机器人原策略可能在停下时继续迈步。WMsysID 借可微世界模型反推动态参数；MK1 搬箱试验中在线估计把零速指令下的迈步时间占比从固定参数的 32.2% 降至 19.0%。",
+      "abstractZh": "复用域随机化条件下训练的可微世界模型，将硬件预测误差反传给动力学参数。估计值既可校正模拟器参数分布，也可作为线上控制输入。",
+      "why": "传统黑盒辨识要逐组运行模拟器，优化代价高，且预测误差小并不表示所有参数均可辨识。",
+      "method": "把最近轨迹中的多步预测误差对域随机化参数求导，而非改模型权重；利用校准后的损失曲率和全协方差 Laplace 近似识别不可靠估计。MK1 策略沿用 SuperMimic 路线，另在官方 G1 配置训练的单段 LAFAN1 模型上测试辨识，不是全动作库复现。",
+      "result": "MK1 27 关节，每条件 5 分钟。故意偏移重心参数后，使用 6 分钟辨识数据与全 Laplace 调整域随机化，迈步时间 24.9%→5.9%、前行 RMS 指令腿部力矩 31.3→22.4 N·m；点估计迈步 5.6% 但力矩 30.4 N·m。搬箱在线 19.0%，固定中点 32.2%，不输入参数 34.6%。每次在线更新在 Jetson AGX Thor 三个 CPU 核上平均 2.46 秒，用 10 秒数据；负载估计 1–3 分钟收敛。",
+      "caveat": "硬件验证限于单平台与步行/停立，初始域随机化偏移是刻意构造；编码器偏置等仍难辨识。2.46 秒不是策略训练耗时。建议测试突变负载、独立场地与不同运动激励。",
+      "metric": "MK1 搬箱：无意迈步 19.0% vs 固定参数 32.2%",
+      "caption": "原文图 2：可微模型反推物理参数，分别用于校正训练分布与实时条件控制。",
+      "project": "https://wenxichen2746.github.io/WMsysID/",
+      "batch": "2026-12-17",
+      "cardSummary": "负载改变后，机器人原策略可能在停下时继续迈步。WMsysID 借可微世界模型反推动态参数；MK1 搬箱试验中在线估计把零速指令下的迈步时间占比从固定参数的 32.2% 降至 19.0%。",
+      "sourceDepth": "Reviewed paper",
+      "picture": "https://arxiv.org/html/2612.25700v1/fig_overview_diagram.png"
+    },
+    {
+      "id": "2612.26920",
+      "name": "TrustIntervene",
+      "en": "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning",
+      "titleZh": "TrustIntervene：用世界模型筛选真机强化学习的干预动作",
+      "authors": [
+        "Zeyi Liu",
+        "Kexian Li",
+        "Yicong Ye",
+        "Yudong Lin",
+        "Haoyuan Deng",
+        "Hongye Cao",
+        "Chunhua Yang",
+        "Weihua Gui",
+        "Keke Huang",
+        "Ziwei Wang"
+      ],
+      "org": "中南大学、南洋理工大学、南京大学",
+      "track": "rl",
+      "first": "2026-12-16",
+      "keywords": [
+        "Human-in-the-Loop RL",
+        "Intervention",
+        "World Models",
+        "Real-Robot Learning"
+      ],
+      "summary": "人工接管成本高，开环纠正动作有时反而得再叫人。TrustIntervene 用角色掩码—深度世界模型先验收局部纠正；Franka 六项真机平均成功 93.8%，人工执行训练步数占 13.6%，UniIntervene 分别为 89.6% 与 22.6%。",
+      "abstractZh": "这是训练时的分层接管模块，而非独立执行整项任务的通用智能体。预测仅筛选 L1 的局部纠正，失败时退回示范路径或由人接管。",
+      "why": "能触发接管不意味着纠正有效；错误的恢复会消耗交互预算，还可能把机器人带到更难解决的状态。",
+      "method": "RoleWorld 在角色掩码和深度中预测候选纠正的短期后果，用仿真预热并用任务真机示范适配。若预测进展或目标关系距离任一改善，放行局部 L1；否则走 L2 示范回退，人工保留最高优先级。L2 不经同样的模型筛选。",
+      "result": "Franka Research 3 六项操作各 30 条示范。成功率/人工交互步比例：93.8%/13.6%，UniIntervene 89.6%/22.6%，HIL-SERL 82.3%/39.5%。插入去掉筛选，成功率仍 100%，但人工比例 11.9%→20.8%、峰值回退 2.6→4.2 像素；去掉局部 L1，成功降至 18.8%。",
+      "caveat": "人工步占比不是墙钟、人时或 GPU 用量。所谓认证是预测门控，不是形式化安全保证；结果限于示范充分的单臂任务。后续应报告等真机交互与算力预算下的成功曲线。",
+      "metric": "真机成功 93.8%；人工训练步占比比 UniIntervene 低 9.0 个百分点",
+      "caption": "原文图 1：预测纠正后的进展和对象关系，再决定是否放行局部接管。",
+      "batch": "2026-12-17",
+      "cardSummary": "人工接管成本高，开环纠正动作有时反而得再叫人。TrustIntervene 用角色掩码—深度世界模型先验收局部纠正；Franka 六项真机平均成功 93.8%，人工执行训练步数占 13.6%，UniIntervene 分别为 89.6% 与 22.6%。",
+      "sourceDepth": "Reviewed paper",
+      "picture": "https://arxiv.org/html/2612.26920v1/teaser1117.png"
+    },
+    {
+      "id": "2612.26546",
+      "name": "FreeStrike",
+      "en": "FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives",
+      "titleZh": "FreeStrike：用相容任务目标学习人形机器人羽毛球控制",
+      "authors": [
+        "Bozhou Chen",
+        "Xingyun Wang",
+        "Rui Yang",
+        "Xingyang Gong",
+        "Yixin Zhu",
+        "Wenxin Li"
+      ],
+      "org": "北京大学、Booster Robotics、智能并行技术全国重点实验室、软硬件协同智能北京市重点实验室",
+      "track": "rl",
+      "first": "2026-12-16",
+      "keywords": [
+        "Humanoid Control",
+        "Reinforcement Learning",
+        "Dynamic Contact",
+        "Sim-to-Real"
+      ],
+      "summary": "固定击球点会约束机器人在高速来球时的全身姿态。FreeStrike 用兼容平衡、击球接触和出球的奖励训练 PPO；Booster T1 的 27 场真机记录中，84 次可识别来球有 54 次符合速度和方向门槛。",
+      "abstractZh": "把挥拍时机交给观察驱动策略，下降窗口只约束何时计奖，拍面与机体状态决定出球奖励是否生效。仿真分别训练高远、吊球、挑球，真机只部署一套策略。",
+      "why": "在高速接触中，追球、挥拍、维持平衡和把球打向目标可能互相冲突；不应把单个指定击球点硬塞给全身策略。",
+      "method": "从动捕拟合来球阻力和场地条件，用 Isaac Lab 训练 PPO；接近奖励取下降窗口中最接近的拍球状态，出球奖励依赖指定拍面和有效机体状态。AMP 人类动作先验是可选项；真机以动捕轨迹和本体状态作为输入。",
+      "result": "仿真任务奖励版高远/吊球/挑球命中指定区域分别 79.88%/82.23%/64.65%。27 场真机、84 次可辨来球中，54 次符合 3–35 m/s 且偏角≤45°，48 次符合 5–35 m/s 且≤30°；前者合格击球出速中位 12.48 m/s。AMP 高远球在 192 个配对来球中命中 185 次，任务奖励版 191 次，但训练设置并不完全相同。",
+      "caveat": "真机成绩只证明出球速度和方向合格，不等同过网或界内落点；依赖外部动捕、单策略和可识别来球筛选。奖励两项的严格消融尚未完成。不是 SuperMimic 的后续。",
+      "metric": "真机 54/84 次合格出球（64.3%），并非回球落点成功率",
+      "caption": "原文图 1：仿真目标训练与动捕坐标系对齐后，将策略和归一化器移到 T1。",
+      "project": "https://github.com/ailab-pku/BadmintonLab-Motion/tree/main",
+      "batch": "2026-12-17",
+      "cardSummary": "固定击球点会约束机器人在高速来球时的全身姿态。FreeStrike 用兼容平衡、击球接触和出球的奖励训练 PPO；Booster T1 的 27 场真机记录中，84 次可识别来球有 54 次符合速度和方向门槛。",
+      "sourceDepth": "Reviewed paper",
+      "picture": "https://arxiv.org/html/2612.26546v1/overview.png"
+    }
+  ]
+});
