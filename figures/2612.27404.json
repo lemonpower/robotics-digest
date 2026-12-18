@@ -1,0 +1,80 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/tasks_y.png",
+      "caption": "Figure 1",
+      "anchor": "S2.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/q14_human_decision_B_v10.png",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/q1_failstrip_A_head_v13.png",
+      "caption": "Figure 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/q5_real_safety_v4.png",
+      "caption": "论文插图",
+      "anchor": "S4.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/x1.png",
+      "caption": "论文插图",
+      "anchor": "S4.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/x2.png",
+      "caption": "论文插图",
+      "anchor": "S4.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/x3.png",
+      "caption": "论文插图",
+      "anchor": "S4.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/x4.png",
+      "caption": "论文插图",
+      "anchor": "S4.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/supp_tasks_B_v11.png",
+      "caption": "Figure 10",
+      "anchor": "A1.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/human_sim_full_v2.png",
+      "caption": "Figure 11",
+      "anchor": "A2.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/q5_robotview_B_v8.png",
+      "caption": "Figure 12",
+      "anchor": "A3.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/q12_final_C_v23.png",
+      "caption": "Figure 14",
+      "anchor": "A4.F14"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/q8_final_B_v13.png",
+      "caption": "Figure 15",
+      "anchor": "A4.F15"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/waiting_v54_A.png",
+      "caption": "Figure 17",
+      "anchor": "A4.F17"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.27404v1/q6_vla_C_head_v5.png",
+      "caption": "Figure 19",
+      "anchor": "A4.F19"
+    }
+  ]
+}

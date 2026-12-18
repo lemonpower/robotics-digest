@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-12-17T07:29:35.444000+00:00",
+  "fetchedAt": "2026-12-18T12:24:25.926000+00:00",
   "papers": {
-    "2612.21728": {
-      "id": "2612.21728",
-      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-      "upvotes": 49,
-      "date": "2026-12-14"
-    },
-    "2612.22942": {
-      "id": "2612.22942",
-      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-      "upvotes": 36,
-      "date": "2026-12-14"
+    "2612.27404": {
+      "id": "2612.27404",
+      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+      "upvotes": 44,
+      "date": "2026-12-16"
     },
     "2612.21936": {
       "id": "2612.21936",
       "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-      "upvotes": 29,
+      "upvotes": 41,
       "date": "2026-12-14"
     },
-    "2612.13532": {
-      "id": "2612.13532",
-      "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
-      "upvotes": 28,
-      "date": "2026-12-08"
+    "2612.29072": {
+      "id": "2612.29072",
+      "title": "PEAR-Go: Learning to Use Robots Efficiently",
+      "upvotes": 37,
+      "date": "2026-12-17"
     },
     "2612.23913": {
       "id": "2612.23913",
       "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-      "upvotes": 22,
+      "upvotes": 36,
       "date": "2026-12-15"
     },
-    "2612.18693": {
-      "id": "2612.18693",
-      "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+    "2612.23105": {
+      "id": "2612.23105",
+      "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
       "upvotes": 20,
-      "date": "2026-12-11"
+      "date": "2026-12-14"
+    },
+    "2612.26190": {
+      "id": "2612.26190",
+      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
+      "upvotes": 19,
+      "date": "2026-12-16"
     }
   }
 }

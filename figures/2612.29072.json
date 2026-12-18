@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.29072v1/tar_method.png",
+      "caption": "Figure 4",
+      "anchor": "S1.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.29072v1/acd_method.png",
+      "caption": "Figure 6",
+      "anchor": "S3.F6"
+    }
+  ]
+}
