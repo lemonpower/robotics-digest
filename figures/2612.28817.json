@@ -1,0 +1,90 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/pic_2.png",
+      "caption": "Figure 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/description_abstraction_combined.png",
+      "caption": "Figure 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/post_camera_trajectories_3d.png",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/appendix_quantitative_heatmap.png",
+      "caption": "Figure 6",
+      "anchor": "A1.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/flagship_scheme_A_top.png",
+      "caption": "Figure 7",
+      "anchor": "A2.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/flagship_scheme_A_energy.png",
+      "caption": "Figure 7",
+      "anchor": "A2.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/flagship_scheme_B_top.png",
+      "caption": "Figure 8",
+      "anchor": "A2.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/flagship_scheme_B_energy.png",
+      "caption": "Figure 8",
+      "anchor": "A2.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/appendix_3d_trajectory_atlas.png",
+      "caption": "Figure 9",
+      "anchor": "A2.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/appendix_12scene_3d_cutaways.png",
+      "caption": "Figure 10",
+      "anchor": "A4.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/pic/native-grasp-1.png",
+      "caption": "Figure 11",
+      "anchor": "A7.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/pic/native-grasp-2.png",
+      "caption": "Figure 11",
+      "anchor": "A7.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/pic/native-grasp-3.png",
+      "caption": "Figure 11",
+      "anchor": "A7.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/pic/native-grasp-4.png",
+      "caption": "Figure 11",
+      "anchor": "A7.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/pic/native-towel-4958.png",
+      "caption": "Figure 12",
+      "anchor": "A7.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/pic/native-towel-5046.png",
+      "caption": "Figure 12",
+      "anchor": "A7.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28817v1/pic/native-towel-5085.png",
+      "caption": "Figure 12",
+      "anchor": "A7.F12"
+    }
+  ]
+}

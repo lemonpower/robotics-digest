@@ -1,0 +1,45 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.28590v1/model_overview.png",
+      "caption": "Figure 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28590v1/training_data.png",
+      "caption": "Figure 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28590v1/figures/videogen/cosmos_row0.jpg",
+      "caption": "Figure 7",
+      "anchor": "S4.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28590v1/figures/videogen/cosmos_row1.jpg",
+      "caption": "Figure 7",
+      "anchor": "S4.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28590v1/figures/videogen/cosmos_row3.jpg",
+      "caption": "Figure 7",
+      "anchor": "S4.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28590v1/figures/videogen/qual_H30_22_t50.png",
+      "caption": "Figure 9",
+      "anchor": "S4.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28590v1/figures/videogen/qual_R30_20_t50.png",
+      "caption": "Figure 9",
+      "anchor": "S4.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.28590v1/figures/videogen/qual_SF33_3_t50.png",
+      "caption": "Figure 9",
+      "anchor": "S4.F9"
+    }
+  ]
+}
