@@ -2920,3 +2920,231 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-18",
+  "date": "2026-12-18",
+  "batch": "2026-12-18",
+  "title": "Learning From Execution, Adapting on Hardware",
+  "curated": true,
+  "scope": "arXiv Robotics (cs.RO) 2026-12-18（ET）：150 条记录，其中 85 条主分类首发、22 条交叉收录、43 条版本替换。五篇均为本批主分类 v1，全文与原图均已核验。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：COHERE 把复位和经验整理接入真机长程循环；Native-RUA 和 Lessons, Not Gradients 分别用执行回执与条件化经验支撑下一步控制。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：URA 用少量真机数据校准可微世界模型；SRS 保留冻结动作并在线学习何时替换。两篇分别以人体运动跟踪与桌面操作给出真机对照。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：区分学习改了模型权重、经验库还是动作候选，再按独立真机指标与完整预算验收。少量适配数据不代表预训练便宜，真机演示也不是成功率。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.27471",
+      "name": "COHERE",
+      "en": "Scaling Unattended Evolution of Robot-Use Agents in the Real World",
+      "titleZh": "让机器人使用智能体在真机上持续进化，无需人工重置",
+      "authors": [
+        "Ting Mao",
+        "Bin Qiu",
+        "Kai Cheng",
+        "Hao Shi",
+        "Yiming Meng",
+        "Yanming Shao",
+        "Yao Mu",
+        "Ping Luo"
+      ],
+      "org": "浙江大学、Kinetix AI、东南大学、香港大学、上海交通大学",
+      "track": "agentic",
+      "first": "2026-12-16",
+      "keywords": [
+        "Robot-Use Agents",
+        "Autonomous Reset",
+        "Skill Evolution",
+        "Cross-Embodiment"
+      ],
+      "summary": "机器人练习完常要人工还原场景。COHERE 把执行、复位和后台经验审阅分开，五个双臂工位累计 200.6 机器人小时、311 回合无人工介入；同一组十项任务，使用初始库的新智能体完成 2 项，冻结演化库后完成 10 项。",
+      "abstractZh": "执行和复位由不同规划器负责，却共用同一低层控制智能体。后台写作者与审阅者读完整轨迹，把反复出现的故障或低效动作变成可跨机器人复用的技能与工具，无需更新基础模型权重。",
+      "why": "人手重置、长程规划与动作执行耦合，以及反思阻塞真机，都会使智能体难以持续从物理交互中学习。",
+      "method": "高层执行器和复位器将子目标交给同一个低层编码智能体。运动提交后继续推理，通过完成报告或异常反馈修改后续动作；后台异步分析、筛选和审阅技能。末端接口和逆运动学适配让相同高层工具复用于不同双臂。",
+      "result": "三次部署，五个双臂工位累计 200.6 机器人小时、311 回合，无人工接管或硬件损坏；推理覆盖 93.9% 的机械臂运动时间。库从四个运动原语和两项技能扩至 37 工具、53 技能。冻结快照对照：同十项日常任务，初始库 2 项完成、演化库 10 项。51 个新增技能中 44 个曾被其他本体读取，33 个新增工具中 29 个被调用。",
+      "caveat": "机器人小时是工位累计而非实验连续墙钟；十项是完成任务数，不是大量重复试次的成功率。跨本体使用不等于因果增益，受限于平行夹爪和准静态任务。可复验独立新任务上的多轮成功率及触觉接入。",
+      "metric": "五工位 200.6 机器人小时；同十任务早期库 2 项 vs 演化库 10 项",
+      "picture": "https://arxiv.org/html/2612.27471v1/figures/print/teaser_v1.png",
+      "caption": "原文图 1：多个真机工位持续采集执行与复位经验，共享同一演化技能库。",
+      "project": "https://hydrofoooil.github.io/COHERE/",
+      "batch": "2026-12-18",
+      "cardSummary": "机器人练习完常要人工还原场景。COHERE 把执行、复位和后台经验审阅分开，五个双臂工位累计 200.6 机器人小时、311 回合无人工介入；同一组十项任务，使用初始库的新智能体完成 2 项，冻结演化库后完成 10 项。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.28879",
+      "name": "Native-RUA",
+      "en": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "titleZh": "Native-RUA：超越短时动作策略，学习如何使用机器人",
+      "authors": [
+        "Zidong Wang",
+        "Bolun Wang",
+        "Zile Wang",
+        "Runjia Qian",
+        "Guanjie Chen",
+        "Fan Xie",
+        "Xiaoyang Tang",
+        "Yaokun Li",
+        "Yuhan Zhou",
+        "Xingyu Lai",
+        "Zeyu Lu",
+        "Xiangyuan Xue",
+        "Fan Wu",
+        "Yunyi Li",
+        "Zexiang Liu",
+        "Fei Kang",
+        "Mengyin An",
+        "Yaohui Wang",
+        "Wanli Ouyang",
+        "Yang Liu",
+        "Yangguang Li"
+      ],
+      "track": "agentic",
+      "first": "2026-12-17",
+      "keywords": [
+        "Robot-Use Agents",
+        "3D Grounding",
+        "Execution Receipts",
+        "Online RL"
+      ],
+      "summary": "3D 目标变动时，旧动作程序需要重定位。Native-RUA 从标定 RGB 输出三维锚定子目标，用执行回执决策。9B 版在 RoboDojo 官方 6,300 回合协议达 51.3%；RoboTwin 干净场景训练后随机场景 55.6%。真机只有演示。",
+      "abstractZh": "模型将视觉定位、三维几何和多轮代码控制接成闭环，执行按接触事件划分。每次操作后用新图与回执更新已知锚点，而非把全部图像一直塞入上下文。",
+      "why": "短时动作模型缺少显式重规划；通用工具型智能体往往依赖外部分割与特定技能。作者考察能否用一个后训练 VLM 做定位、决策与在线修正。",
+      "method": "模型从多视角 RGB 定位像素，使用标定相机几何构造三维锚点，从沙箱发机器人物体相对子目标。动作完成或异常即返还观测和结构化回执；按状态版本保留可复用锚点并刷新过时观测。训练由持续预训练、监督微调、仿真多轮在线 RL 和成功轨迹再微调构成。",
+      "result": "RoboDojo 42 双臂任务×3 种子×每任务 50 回合，9B 平均成功 51.3%，Era0 38.6%、Logic-S0.5 42.4%。RoboTwin 2.0 从干净场景训练，在随机场景成功 55.6%。LIBERO-Long 中，夹爪闭合后不再重观察由 93.0% 降到 66.0%，清空沙箱变量为 32.0%。",
+      "caveat": "仿真在线 RL 依赖自动复位和评分器；真机 Marvin M6 只有定性演示，不能外推真机成功率。三维刚性锚点和自回归推理也不适合高速或强形变任务。",
+      "metric": "RoboDojo 51.3% vs Era0 38.6%；冻结重观察削弱长程执行",
+      "picture": "https://arxiv.org/html/2612.28879v1/fig_framework.png",
+      "caption": "原文图 2：标定 RGB 形成三维锚点，受限执行返回新观察与回执，驱动下一轮动作。",
+      "batch": "2026-12-18",
+      "cardSummary": "3D 目标变动时，旧动作程序需要重定位。Native-RUA 从标定 RGB 输出三维锚定子目标，用执行回执决策。9B 版在 RoboDojo 官方 6,300 回合协议达 51.3%；RoboTwin 干净场景训练后随机场景 55.6%。真机只有演示。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.27860",
+      "name": "Lessons, Not Gradients",
+      "en": "Lessons, Not Gradients: Experience-Driven Learning for Robotic Agents",
+      "titleZh": "积累经验而非更新梯度：面向机器人的经验驱动学习",
+      "authors": [
+        "Yuen Fui Lau",
+        "Nga Teng Chan",
+        "Yichen Luo",
+        "Mohamed Sobhy Morsi",
+        "Zile Kang",
+        "Qifeng Chen"
+      ],
+      "org": "香港科技大学（原文列出）",
+      "track": "agentic",
+      "first": "2026-12-17",
+      "keywords": [
+        "Experience Memory",
+        "Video Demonstrations",
+        "Recovery",
+        "In-Context Adaptation"
+      ],
+      "summary": "不改模型权重，能否让机器人从失败和示范学到下一步？论文将交互反馈与视频变成有适用条件的经验，现场逐步核验，RoboDojo 五维等权成功 57.82%，PyRUA-Lean 为 50.35%；全为仿真。",
+      "abstractZh": "机器人将动作结果记入回合日志，再由审阅器将有依据的经验整理为检查、纠正或避开某动作的规则；新回合检索经验并按新的观察和任务条件执行。",
+      "why": "把整段视频拿给机器人模仿，不一定适用于新布局；单纯试错也需要多轮昂贵交互。关键是可转移的子目标和验收条件。",
+      "method": "VLM 保持冻结。视频提供子目标顺序与保持关系；执行器用动作反馈判断继续、修正或补观测。回合内审阅更新记忆，回合后审阅还可修改策略库；评估时冻结经验快照，不从测试回合继续学习。",
+      "result": "RoboDojo 五能力等权成功 57.82% vs PyRUA-Lean 50.35%，但开放任务 54.30% vs 58.25%。RoboTwin 堆叠与排序对 RPent 80.0% vs 56.67%，使用同 VLM 与基础原语。54 项 RoboDojo 的五轮视频对照，第五轮任务进度分 65.40/100 vs 仅交互 55.25/100，非成功率。",
+      "caveat": "全仿真，测试种子变化不等于任务身份完全不相交，且与 RPent 的动作组合接口不同。后续宜用完全未见任务和真机接触反馈验证经验迁移。",
+      "metric": "RoboDojo 五维成功 57.82% vs 50.35%；视频对照进度分多 10.15",
+      "picture": "https://arxiv.org/html/2612.27860v1/video_in_context_learning.png",
+      "caption": "原文图 1：视频产生挂杯子目标与检查表，智能体在挂钩变动后按新观测纠正。",
+      "batch": "2026-12-18",
+      "cardSummary": "不改模型权重，能否让机器人从失败和示范学到下一步？论文将交互反馈与视频变成有适用条件的经验，现场逐步核验，RoboDojo 五维等权成功 57.82%，PyRUA-Lean 为 50.35%；全为仿真。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.29055",
+      "name": "URA",
+      "en": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
+      "titleZh": "URA：用数分钟真机数据适配人形运动跟踪",
+      "authors": [
+        "Haozhe Jia",
+        "Yufan Zhou",
+        "Chunlin Peng",
+        "Youcheng Fan",
+        "Yuan Zhang",
+        "Boyu Yue",
+        "Haofei Lu",
+        "Chenghuai Lin",
+        "Yuxuan Ma",
+        "Xudong Xu",
+        "Jilong Wang",
+        "Li Yi",
+        "He Wang"
+      ],
+      "org": "Galbot、山东大学、香港大学、中关村学院、上海交通大学、北京大学、清华大学、北京市具身智能基础模型重点实验室",
+      "track": "rl",
+      "first": "2026-12-17",
+      "keywords": [
+        "Humanoid Motion Tracking",
+        "World Models",
+        "Sim-to-Real",
+        "Hardware Adaptation"
+      ],
+      "summary": "磨损和装配偏差会拖累仿真训练的跟踪器。URA 先在 61 种人形本体预训练，再从健康及老化 G1 的 5–10 分钟真机数据校准；两种跟踪器的 12 组未见动作评估中，全局关节位置误差相对下降 5%–21%。",
+      "abstractZh": "用共享的 World–Action–Value Transformer 从本体历史和名义物理描述推断动态。真实轨迹先修正世界模型，再沿可微想象轨迹优化原控制器或外部跟踪器。与 SuperMimic 同用可微模型学习，但不是其修订或直接复现。",
+      "why": "现有跟踪器在真实机器人磨损和载荷变化下性能下降；重新调模拟器，或者为每个本体单独学模型，都不利于快速维修与部署。",
+      "method": "把不同本体的关节映射到通用 31 槽，输入名义参数与 50 步本体历史，不把真值摩擦、载荷或磨损喂给部署模型。61 种本体联合预训练，少量真机数据校准世界—价值模块，再经可微想象优化 URA、ScaleBFM 或 SONIC。",
+      "result": "两台 G1×两种策略×三种校准来源共 12 条件，全局 MPJPE 相对降低 5%–21%；老化 G1 单步行校准后的 SONIC 94.8→74.8 cm。老化 G1 单舞蹈专用版用约 4 分钟数据使 149→46.9 cm，不是未见动作。64 张 RTX 4090 预训练 30k 更新；ScaleBFM 单张 RTX 5090 每轮适配 2–13 分钟，5–10 分钟是采集。",
+      "caveat": "未见组全局误差均降，但局部误差不总降：老化 G1 单步行 ScaleBFM 的局部 MPJPE 3.82→4.14 cm。真机空翻仅示例；定量主要是两台 G1。预训练 30k 是更新数，不是环境交互步数，不能把采集时长当训练成本。",
+      "metric": "两台 G1 的未见动作全局误差相对降 5%–21%；舞蹈同动作降 69%",
+      "picture": "https://arxiv.org/html/2612.29055v1/teaser.png",
+      "caption": "原文图 1：跨本体预训练后，以目标机器人实测数据校准，迁移到本机和外部跟踪器。",
+      "project": "https://ura-humanoid.github.io/",
+      "batch": "2026-12-18",
+      "cardSummary": "磨损和装配偏差会拖累仿真训练的跟踪器。URA 先在 61 种人形本体预训练，再从健康及老化 G1 的 5–10 分钟真机数据校准；两种跟踪器的 12 组未见动作评估中，全局关节位置误差相对下降 5%–21%。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.28005",
+      "name": "SRS",
+      "en": "Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL",
+      "titleZh": "引导、细化与选择：用在线强化学习适配生成式机器人操作策略",
+      "authors": [
+        "Yongjae Shin",
+        "Seongmin Kim",
+        "Jongseong Chae",
+        "Jongeui Park",
+        "Jeongwoo Park",
+        "Youngchul Sung"
+      ],
+      "org": "KAIST",
+      "track": "rl",
+      "first": "2026-12-17",
+      "keywords": [
+        "Online RL",
+        "Generative Policies",
+        "Action Selection",
+        "Real-Robot Manipulation"
+      ],
+      "summary": "只调生成策略的潜变量，动作仍受原分布限制。SRS 保留基础动作并学习细化版本，再按对齐价值挑选。相同预算下，SO-101 真机叠杯 78.7%，冻结基线 30.7%、DSRL 44.0%、残差 RL 49.3%。",
+      "abstractZh": "在同一观测下保持两个候选：冻结生成器输出的动作与可跳出原动作分布的细化动作。在线 RL 学习何时值得替换；不直接重训大基础策略。",
+      "why": "潜变量引导稳定但依赖基础策略表达能力；无条件修改动作则会在训练初期破坏已有能力。",
+      "method": "Steer 优化潜变量引导冻结生成器；Refine 直接学习第二个动作；Select 比较价值。训练时让潜空间价值回归动作空间价值，避免不同分数量纲导致错误选择。",
+      "result": "LIBERO 筛选 37 项 80.6% vs DSRL 67.2%；SimplerEnv 13 项 71.3% vs 59.8%。仿真各 50k 环境步、四种子。SO-101 每法 50 回合训练、三种子、每策略 25 回合评估：立方体放置 85.3% vs DSRL 56.0%，叠杯 78.7% vs DSRL 44.0%。LIBERO 去选择 73.8%，去价值对齐 68.2%。",
+      "caveat": "只测两项真机任务且为统一人工判定；LIBERO 排除了基础策略总失败或接近饱和任务，不能当 90 项平均。交互预算不等于训练墙钟，值得进一步测试完全失败任务和其他基础模型。",
+      "metric": "同预算 SO-101 叠杯 78.7% vs 冻结 30.7%、DSRL 44.0%",
+      "picture": "https://arxiv.org/html/2612.28005v1/srs_overview.png",
+      "caption": "原文图 2：潜变量引导与动作空间细化生成两个候选，通过对齐价值挑选。",
+      "batch": "2026-12-18",
+      "cardSummary": "只调生成策略的潜变量，动作仍受原分布限制。SRS 保留基础动作并学习细化版本，再按对齐价值挑选。相同预算下，SO-101 真机叠杯 78.7%，冻结基线 30.7%、DSRL 44.0%、残差 RL 49.3%。",
+      "sourceDepth": "Reviewed paper"
+    }
+  ]
+});
