@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.30622v1/method.png",
+      "caption": "Figure 2",
+      "anchor": "S0.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.30622v1/hardware.png",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    }
+  ]
+}

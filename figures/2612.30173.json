@@ -1,0 +1,30 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.30173v1/fig2_architecture.png",
+      "caption": "Figure 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.30173v1/fig3_context_os.png",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.30173v1/fig4_timeline.png",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.30173v1/fig5_orin_scaling.png",
+      "caption": "Figure 5",
+      "anchor": "S6.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.30173v1/fig6_minimal_pair.png",
+      "caption": "Figure 6",
+      "anchor": "S6.F6"
+    }
+  ]
+}

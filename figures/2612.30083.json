@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.30083v1/credit_remainder.png",
+      "caption": "Figure 4",
+      "anchor": "S5.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.30083v1/external_primary_task_effects.png",
+      "caption": "Figure S5",
+      "anchor": "A14.F5"
+    }
+  ]
+}

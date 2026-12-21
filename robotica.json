@@ -1,40 +1,40 @@
 {
-  "fetchedAt": "2026-12-19T07:46:56.967000+00:00",
+  "fetchedAt": "2026-12-21T08:24:25.532000+00:00",
   "papers": {
     "2612.28817": {
       "id": "2612.28817",
       "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-      "upvotes": 73,
+      "upvotes": 89,
       "date": "2026-12-17"
     },
     "2612.27404": {
       "id": "2612.27404",
       "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-      "upvotes": 49,
+      "upvotes": 51,
       "date": "2026-12-16"
-    },
-    "2612.21936": {
-      "id": "2612.21936",
-      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-      "upvotes": 42,
-      "date": "2026-12-14"
     },
     "2612.29072": {
       "id": "2612.29072",
       "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "upvotes": 41,
+      "upvotes": 49,
       "date": "2026-12-17"
-    },
-    "2612.23913": {
-      "id": "2612.23913",
-      "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-      "upvotes": 37,
-      "date": "2026-12-15"
     },
     "2612.28590": {
       "id": "2612.28590",
       "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
       "upvotes": 22,
+      "date": "2026-12-17"
+    },
+    "2612.29037": {
+      "id": "2612.29037",
+      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+      "upvotes": 21,
+      "date": "2026-12-17"
+    },
+    "2612.28879": {
+      "id": "2612.28879",
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "upvotes": 19,
       "date": "2026-12-17"
     }
   }
