@@ -3148,3 +3148,215 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-21",
+  "date": "2026-12-21",
+  "batch": "2026-12-21",
+  "title": "Robot Recovery and Contact-Grounded Learning",
+  "curated": true,
+  "scope": "arXiv Robotics (cs.RO) 2026-12-21（ET）：129 条，80 主分类首次列出、13 交叉收录、36 版本替换。入选五篇均为同批主分类 v1；全文与原图均已核对。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：AuroRUA 用执行回执更换工具，并从仿真失败点回放训练；PFO 在执行前筛查与修复对象绑定，不能把门控覆盖率当总体成功率。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：TacMimic 和 STANCE 分别用接触力监督和物理路由约束世界模型，ShadowMimic 则用短本体日志适配硬件。三个工作与 SuperMimic 分别是框架扩展、同训练器替换和同协议对照。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：动作梯度是否可信、闭环是否能恢复，应与预测误差、训练吞吐和真机演示分别验收。对触觉研究尤其应分开训练期监督与执行期反馈。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.31345",
+      "name": "AuroRUA",
+      "en": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+      "titleZh": "用反思式微调训练开源机器人操作智能体",
+      "authors": [
+        "Rui Li",
+        "Zexin He",
+        "Chengkai Jin",
+        "Zhi Hou",
+        "Xingang Pan"
+      ],
+      "org": "S-Lab, Nanyang Technological University; ACE Robotics",
+      "track": "agentic",
+      "first": "2026-12-18",
+      "keywords": [
+        "Agentic Robots",
+        "Tool Use",
+        "Reflective Fine-Tuning",
+        "Failure Recovery",
+        "Sim-to-Real"
+      ],
+      "summary": "机器人遇到逆运动学失败或深度缺失时，如何选择别的工具继续？AuroRUA 从仿真的失败回合中定点重采样，让 VLM 学习带反馈的工具调用。未见 AgileX Piper 单臂上，五项任务共 25 次，成功 17 次，PEAR 为 6 次。",
+      "abstractZh": "AuroRUA 将视觉语言模型训练成调用感知与运动工具的机器人智能体，而不是直接预测关节动作。论文的互补工具集让机器人在工具失败后有可执行替代方案；训练时则利用模拟器快照从真正出错的一轮重新探索。",
+      "why": "从任务起点重复采样，常把训练预算花在模型已经会做的前段。作者问：能否先判断失败起点，再只重采样需要纠正的决策？",
+      "method": "用 LIBERO 资产的 610 项仿真任务和约 2,800 条教师轨迹监督微调 Qwen3.8-27B。审计器交叉查看模拟器特权状态、图像和工具轨迹，定位失败回合并给高层提示；从快照重放三次，过滤泄漏未来信息的提示并保留约 2,300 条成功恢复轨迹。部署不需要审计器；在 AgileX 平台调用脚本运动和感知工具，按回执换工具或重试。",
+      "result": "LIBERO-PRO 四套合计 80.9% vs SenseNova-RoboRSI 61.5%；无再训练的 ManiSkill3 53.8% vs 47.7%。消融：基础 SFT 74.0%、加互补工具 77.1%、从失败点重放 78.3%、再加反思 80.9%；相同 SFT 起点的 GRPO 为 78.1%。单 Piper 五任务各 5 次、人工按限时评判：17/25（68%）vs PEAR 6/25、同工具基础 VLM 0/25。双臂两项各 7/10，无同场基线。",
+      "caveat": "定位失败所用特权状态和快照限制了原样真机训练。单臂是定量真机对照，但每任务仅 5 次；双臂只能说明初步跨平台可行。应在新任务上单独统计工具失效、重试和恢复率。",
+      "metric": "单 Piper 17/25 vs PEAR 6/25；LIBERO-PRO 80.9%",
+      "picture": "https://arxiv.org/html/2612.31345v1/real_feedback.png",
+      "caption": "原文图 4：真机工具回执触发换运动工具、换深度查询位置与双臂避让。",
+      "project": "https://auro-rua.github.io/",
+      "batch": "2026-12-21",
+      "cardSummary": "机器人遇到逆运动学失败或深度缺失时，如何选择别的工具继续？AuroRUA 从仿真的失败回合中定点重采样，让 VLM 学习带反馈的工具调用。未见 AgileX Piper 单臂上，五项任务共 25 次，成功 17 次，PEAR 为 6 次。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.29549",
+      "name": "Phase-Frame-Object",
+      "en": "Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation",
+      "titleZh": "面向机器人单次模仿的相位—坐标系—对象执行前筛查",
+      "authors": [
+        "Xiaoshuai Chen",
+        "Wei Chen",
+        "Dongmyoung Lee",
+        "Rui Zong",
+        "Jingqi Jiang",
+        "Nicolas Rojas",
+        "Petar Kormushev"
+      ],
+      "org": "Imperial College London; Robotics and AI Institute",
+      "track": "agentic",
+      "first": "2026-12-17",
+      "keywords": [
+        "Agentic Robots",
+        "Execution Monitoring",
+        "One-Shot Imitation",
+        "Selective Execution",
+        "Pre-Execution Recovery"
+      ],
+      "summary": "单次示范迁移前先核验接触相位、坐标系与对象配准，而不是试做后才判断失败。451 次 Franka 主评测中，无筛查失败率 29.2%；门控放行 72.2%，放行后失败率 4.5%；重绑定将放行率提升到 82.3%。",
+      "abstractZh": "PFO 是执行前的监控与局部恢复模块，不是完整智能体。它把示范时间分段、坐标系对齐和对象位姿绑定的估计误差统一成三个有符号裕量，再用软最小值决定执行或拒绝。一旦拒绝，相关裕量决定重试优先级。",
+      "why": "机械臂接触后，滑移、抓取、坐标系与误识别的后果会耦合。若轨迹尚未执行时就能找出哪个估计最可疑，可优先修复该估计，而不必盲目重试。",
+      "method": "P-Parser 检查接触阶段，F-Linker 检查跨场景坐标变换，O-Binder 检查目标对象位姿和几何绑定。把模块证据化为无量纲裕量，以软最小值排序并进行阈值判定；对候选重绑定重新打分。",
+      "result": "腕载 D435 的 Franka Panda，七个多阶段任务。451 次目标存在主评测中，AUROC 0.969；单项最高 0.810。不筛查条件风险 29.2%；PFO 放行 72.2%、放行后风险 4.5%；加入重绑定后 82.3%/4.0%，风险变化区间跨零。60 个 O-Binder 优先的拒绝样本中 47 个找到可放行绑定，真机均成功。扩展 555 次对照中，误拒成功样本 2.5%，校准的两种 AND 门分别 12.0% 和 13.0%。",
+      "caveat": "初始门控是先记录判断、再实际运行以核对其对错；4.5% 是被放行子集的失败率，不是全任务成功率。只验证一个真机平台和对象重绑定，对执行中滑移、语义选错或新任务分布并无保证。应同时记录覆盖率、失败率、误拒率。",
+      "metric": "Franka 主池（451）：放行 72.2%→82.3%，对应条件风险 4.5%→4.0%",
+      "picture": "https://arxiv.org/html/2612.29549v1/Fig2_pipeline.png",
+      "caption": "原文图 1：模块证据输出三个裕量；拒绝后，裕量不仅解释拒绝，还指示重试哪个估计。",
+      "batch": "2026-12-21",
+      "cardSummary": "单次示范迁移前先核验接触相位、坐标系与对象配准，而不是试做后才判断失败。451 次 Franka 主评测中，无筛查失败率 29.2%；门控放行 72.2%，放行后失败率 4.5%；重绑定将放行率提升到 82.3%。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.30622",
+      "name": "TacMimic",
+      "en": "TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control",
+      "titleZh": "用于灵巧手—物体跟踪控制的触觉感知世界模型",
+      "authors": [
+        "Zhaoyang Liu",
+        "Shutong Ding",
+        "Panxin Tao",
+        "Yimiao Zhou",
+        "Jingya Wang",
+        "Ye Shi"
+      ],
+      "org": "ShanghaiTech University; InstAdapt",
+      "track": "rl",
+      "first": "2026-12-18",
+      "keywords": [
+        "Robot RL",
+        "Tactile Sensing",
+        "Differentiable World Models",
+        "Dexterous Manipulation",
+        "Sim-to-Real"
+      ],
+      "summary": "在训练用的可微模型中加入 21 区域的接触力向量，以更准确预测手指动作对笔的影响。MuJoCo 同一转笔参考、17 个起始摆位，笔中心误差 4.27 mm，匹配的 SuperMimic 基线 8.99 mm；无触觉输入的真机单次转了 23 圈。",
+      "abstractZh": "手指动作微调可能突然切换接触；只拟合下一帧的位置，不一定能学到正确的动作梯度。TacMimic 同时预测笔、手与分区接触力，并递归展开预测接触以训练策略。部署仅使用关节反馈、视觉定位的笔位姿和参考，不接触觉。",
+      "why": "研究目标是学到物体运动对控制的局部敏感性，而不是生成触觉图像或证明在线触觉没有作用。",
+      "method": "使用 Wuji Hand 2 的 21 个手指/掌面区域，编码接触状态、法向载荷及局部力向量；共享手指编码器供世界模型与价值网络训练。匹配的 SuperMimic 移植基线保持 actor 输入、奖励和手指碰撞辅助损失不变，不使用区域接触。这是对可微框架的手—物扩展，不是原人形基准复现。",
+      "result": "MuJoCo 单一循环参考、17 个起始摆位、各 2,000 圈封顶：TacMimic 4.27 mm/3.05° vs 匹配 SuperMimic 8.99 mm/5.08°（降 52.5%/39.9%），二者均全达上限。仅法向标量 0/17 达 1 圈；无编码器的向量版 5.20 mm/3.24°。末期一步动作雅可比余弦 0.648 vs 0.314。真机 Wuji Hand 2 每法一次：TacMimic 23 圈后停转，基线 0 圈，不是成功率。",
+      "caveat": "只测一种笔和同一参考；真实部署依赖视觉标记测笔位姿。接触特征同时加入模型与价值网络，尚未完全分离两者。若研究遮挡补全，应把训练期触觉监督和推理期触觉输入分开做对照。",
+      "metric": "17 个起点：中心 4.27 vs 8.99 mm；轴向 3.05° vs 5.08°",
+      "picture": "https://arxiv.org/html/2612.30622v1/method.png",
+      "caption": "原文图 2：训练预测分区接触并沿展开反传；部署只运行策略和残差控制器。",
+      "batch": "2026-12-21",
+      "cardSummary": "在训练用的可微模型中加入 21 区域的接触力向量，以更准确预测手指动作对笔的影响。MuJoCo 同一转笔参考、17 个起始摆位，笔中心误差 4.27 mm，匹配的 SuperMimic 基线 8.99 mm；无触觉输入的真机单次转了 23 圈。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.30257",
+      "name": "STANCE",
+      "en": "STANCE: Contact-Routed World Models for Differentiable Humanoid Control",
+      "titleZh": "面向可微人形控制的接触路由世界模型",
+      "authors": [
+        "Xiaolei Chu",
+        "Guanren Zhou",
+        "Ziqi Wang",
+        "Khalid Mosalam"
+      ],
+      "org": "UC Berkeley",
+      "track": "rl",
+      "first": "2026-12-18",
+      "keywords": [
+        "Robot RL",
+        "Contact Dynamics",
+        "Differentiable World Models",
+        "Humanoid Control",
+        "Sample Efficiency"
+      ],
+      "summary": "防止人形策略利用世界模型虚构的骨盆外力。把外力约束在实际接触点并通过雅可比传回关节；40 段 LAFAN1、Dyna 120 万仿真步时，8 段留出动作受扰 5 秒存活率 48.1%，宽 MLP 为 37.5%。",
+      "abstractZh": "STANCE 研究为何预测器的虚假梯度会让策略在想象中得高分、到物理仿真却摔倒。它把外力通过接触点分配到浮动基座和支撑腿，并限制腾空力、单向法向与摩擦。",
+      "why": "浮动骨盆没有直接驱动器；直接学习一个全局骨盆力矩可让优化器利用不符合物理的捷径。硬接触又容易给不稳定的梯度。作者尝试用平滑接触模型同时约束前向和反向计算。",
+      "method": "结合刚体积分与平滑神经接触头；内部残差限制到可驱动关节，外力仅经候选接触点雅可比作用。直接在 SuperMimic 的训练器里做世界模型替换，也在自己的 Dyna、MuJoCo 与 Drake 做对照；是训练器内的直接扩展，不是原作修订或整套大动作库复现。",
+      "result": "40 段 LAFAN1，32 训练/8 留出、三次运行，每次 1,000 个起点。Dyna 在 120 万仿真步下，留出受扰 5 秒存活 48.1±1.7% vs 宽 MLP 37.5±1.8%；SuperMimic 训练器 1.64 亿步时 52.6±0.6% vs 51.9±1.0%。低数据站立消融：路由但无约束 60.7% vs 骨盆集总力 9.0%。图 3 固定更新数单 GPU：MLP 3.7 小时，STANCE 两配置 6.7/9.8 小时；达到特定里程碑约减半样本，不意味着固定步数更快。",
+      "caveat": "真机证据仅是 Unitree G1 公共日志的离线预测，不是新策略真机闭环。低摩擦外推测试已知摩擦参数；大数据同域差距缩小。不应把同仿真设置的样本节省外推到所有地形。",
+      "metric": "120 万步 Dyna 留出受扰存活 48.1% vs 37.5%；高预算趋同",
+      "picture": "https://arxiv.org/html/2612.30257v1/01_overview.png",
+      "caption": "原文图 1：逐接触点的力经雅可比耦合骨盆与支撑腿，平滑约束避免非物理捷径。",
+      "batch": "2026-12-21",
+      "cardSummary": "防止人形策略利用世界模型虚构的骨盆外力。把外力约束在实际接触点并通过雅可比传回关节；40 段 LAFAN1、Dyna 120 万仿真步时，8 段留出动作受扰 5 秒存活率 48.1%，宽 MLP 为 37.5%。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.29589",
+      "name": "ShadowMimic",
+      "en": "ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation",
+      "titleZh": "以冻结本体动力学实现人形运动跟踪和结构化硬件适配",
+      "authors": [
+        "Fangcheng Jin",
+        "Yuqi Wang",
+        "Xiaoze Yuan",
+        "Guodong Yang",
+        "Zhengtao Zhang",
+        "En Li",
+        "Xinran Yu",
+        "Hongzheng Sun",
+        "Xiaolong Hui",
+        "Tianbo Yang",
+        "Boqian Liu"
+      ],
+      "org": "Institute of Automation, Chinese Academy of Sciences; Beijing Zhongke Huiling Robot Technology; University of Chinese Academy of Sciences; Beijing Institute of Technology",
+      "track": "rl",
+      "first": "2026-12-17",
+      "keywords": [
+        "Robot RL",
+        "Humanoid Control",
+        "Proprioception",
+        "Actuator Identification",
+        "Sim-to-Real"
+      ],
+      "summary": "同一个冻结的本体预测器既在机载补偿执行延迟，也用短日志辨识硬件偏差。Unitree G1 右腿受控降增益，四个交替配对中适配版完成 4/4，未适配版 2/4；实机结果限于少量踢腿试次。",
+      "abstractZh": "只在仿真里可见的根状态不适合机载诊断。ShadowMimic 在训练时统一到本体感知接口，冻结预测器供实时补偿和离线硬件辨识。对 SuperMimic 的贡献关系是同协议重实现对照和相邻方法，不是原作修订。",
+      "why": "动作跟踪失效可能来自延迟、执行器变化、惯量或地面摩擦；预测误差最低的模型不一定最利于恢复闭环。",
+      "method": "先用接触混合世界模型与 R-SHAC 学策略；再用同一冻结预测器做 50 Hz 延迟补偿；用与测试动作不同的本体日志拟合结构化执行器替代模型，在仿真离线适配策略，混合标称设置以保留原能力。",
+      "result": "按受试者隔离的 AMASS 600/300/300 切分，test300 三种子：6k 版完成率 95.4%、关键点 3.38 cm；同协议 SuperMimic 93.6%/6.25 cm，BlinkMimic 完成率 95.8%。模拟注入 40 ms 延迟时加补偿 92.7% vs 不加 88.9%。真机 G1 胸载 4.5 kg，适配版 4/4 vs 初始版 3/4；相同适配权重卸载 5/5。右腿降至 0.60 Kp 的四个交替配对 4/4 vs 2/4，共同时间窗关节 RMSE 平均 0.240 vs 0.301 rad。低摩擦仿真 85.7% vs 86.0%，无改善证据。",
+      "caveat": "负载步行触发停止，真机量化主要限于原地踢腿。适配约 20 分钟离线，不能与机载在线补偿混为一谈。实机样本较小；公开更多分布外动作和滑移对照会提高证据强度。",
+      "metric": "G1 受控右腿降增益，四配对完成 4/4 vs 2/4；共同窗口 0.240 vs 0.301 rad",
+      "picture": "https://arxiv.org/html/2612.29589v1/fig1_overview.png",
+      "caption": "原文图 1：跟踪器训练、机载延迟补偿、离线系统辨识三个阶段共享本体感知坐标。",
+      "batch": "2026-12-21",
+      "cardSummary": "同一个冻结的本体预测器既在机载补偿执行延迟，也用短日志辨识硬件偏差。Unitree G1 右腿受控降增益，四个交替配对中适配版完成 4/4，未适配版 2/4；实机结果限于少量踢腿试次。",
+      "sourceDepth": "Reviewed paper"
+    }
+  ]
+});
