@@ -1,0 +1,35 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.33888v1/figure/Leading.png",
+      "caption": "Figure 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.33888v1/figure/Framework.png",
+      "caption": "Figure 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.33888v1/figure/dataset.png",
+      "caption": "Figure 3",
+      "anchor": "S2.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.33888v1/figure/network.png",
+      "caption": "Figure 4",
+      "anchor": "S2.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.33888v1/figure/con.png",
+      "caption": "Figure 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.33888v1/figure/experiment.png",
+      "caption": "Figure 6",
+      "anchor": "S4.F6"
+    }
+  ]
+}

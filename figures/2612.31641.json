@@ -1,0 +1,20 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.31641v1/framework.png",
+      "caption": "Figure 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.31641v1/dose_response_pca_combined.png",
+      "caption": "Figure 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.31641v1/env_gallery.png",
+      "caption": "Figure 10",
+      "anchor": "A5.F10"
+    }
+  ]
+}
