@@ -1,0 +1,20 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.36710v1/framework.png",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.36710v1/assist_2.png",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.36710v1/deployment_times.png",
+      "caption": "Fig. 5",
+      "anchor": "S5.F5"
+    }
+  ]
+}
