@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-12-21T08:24:25.532000+00:00",
+  "fetchedAt": "2026-12-24T03:58:13.958000+00:00",
   "papers": {
-    "2612.28817": {
-      "id": "2612.28817",
-      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-      "upvotes": 89,
-      "date": "2026-12-17"
+    "2612.35514": {
+      "id": "2612.35514",
+      "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+      "upvotes": 78,
+      "date": "2026-12-21"
     },
-    "2612.27404": {
-      "id": "2612.27404",
-      "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
-      "upvotes": 51,
-      "date": "2026-12-16"
+    "2612.30173": {
+      "id": "2612.30173",
+      "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+      "upvotes": 56,
+      "date": "2026-12-18"
     },
-    "2612.29072": {
-      "id": "2612.29072",
-      "title": "PEAR-Go: Learning to Use Robots Efficiently",
-      "upvotes": 49,
-      "date": "2026-12-17"
+    "2612.35234": {
+      "id": "2612.35234",
+      "title": "Keep Moving, Robot",
+      "upvotes": 43,
+      "date": "2026-12-21"
     },
-    "2612.28590": {
-      "id": "2612.28590",
-      "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+    "2612.31362": {
+      "id": "2612.31362",
+      "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+      "upvotes": 41,
+      "date": "2026-12-18"
+    },
+    "2612.33998": {
+      "id": "2612.33998",
+      "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+      "upvotes": 26,
+      "date": "2026-12-21"
+    },
+    "2612.31345": {
+      "id": "2612.31345",
+      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
       "upvotes": 22,
-      "date": "2026-12-17"
-    },
-    "2612.29037": {
-      "id": "2612.29037",
-      "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-      "upvotes": 21,
-      "date": "2026-12-17"
-    },
-    "2612.28879": {
-      "id": "2612.28879",
-      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-      "upvotes": 19,
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     }
   }
 }

@@ -1,0 +1,25 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.39249v1/figures/teaser.png",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.39249v1/figures/overview.png",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.39249v1/figures/collision_gradient_magnification_log.png",
+      "caption": "Fig. 3",
+      "anchor": "S2.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.39249v1/figures/g1_rotz_square.png",
+      "caption": "Fig. 6",
+      "anchor": "S4.F6"
+    }
+  ]
+}

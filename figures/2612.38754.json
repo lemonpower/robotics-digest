@@ -1,0 +1,75 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/fig1/gen_track1.jpg",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/fig1/gen_track2.jpg",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/fig1/gen_track3.jpg",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/fig1/gen_track4.jpg",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/fig1/train_track.jpg",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/fig1/parallel_rollouts.png",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/wheelbot_render.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/panel_training_evolution.png",
+      "caption": "Fig. 3",
+      "anchor": "S6.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/panel_track_overlay.png",
+      "caption": "Fig. 4",
+      "anchor": "S6.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/rollout_truncation.png",
+      "caption": "Fig. 5",
+      "anchor": "S6.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/buffer_evolution_vel_yaw_1x4.png",
+      "caption": "Fig. 6",
+      "anchor": "S6.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/scatter_merged.png",
+      "caption": "Fig. 7",
+      "anchor": "S6.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/panel_stacked_track21_197_buf9_ieee_stacked.png",
+      "caption": "Fig. 8",
+      "anchor": "S6.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.38754v1/images/rollout_length_hist_track21_track197.jpg",
+      "caption": "Fig. 9",
+      "anchor": "S6.F9"
+    }
+  ]
+}

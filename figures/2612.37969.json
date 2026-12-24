@@ -1,0 +1,165 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/titancoast_huygens_big_220.png",
+      "caption": "论文插图",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/DISR_Titan_8_km_220.png",
+      "caption": "论文插图",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/landing_titan_220.png",
+      "caption": "论文插图",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/00_heightmap_100.png",
+      "caption": "论文插图",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/cbar_base.png",
+      "caption": "论文插图",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/00_heightmap_norm_rescaled_shaded_100.png",
+      "caption": "论文插图",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/00_craters_mask_100.png",
+      "caption": "论文插图",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/cbar_mask.png",
+      "caption": "论文插图",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/00_heightmap_final_100.png",
+      "caption": "论文插图",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/cbar_elev.png",
+      "caption": "论文插图",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/fig4e_mask_clean.png",
+      "caption": "论文插图",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/pdf/fig4f_relief_liqblack.png",
+      "caption": "论文插图",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/fig4g_basins_v46.png",
+      "caption": "论文插图",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/cbar_fill.png",
+      "caption": "论文插图",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/fig4g_importance_hydro_v46.png",
+      "caption": "论文插图",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/cbar_imp_v46.png",
+      "caption": "论文插图",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/pdf/00_3D_MAP_ORTH_FISHEYE_300_liqblack.png",
+      "caption": "论文插图",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/pdf/PIA08114.jpg",
+      "caption": "论文插图",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/pdf/fig3_synthetic_oblique_radarstyle_map200007_hydro.png",
+      "caption": "论文插图",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/pdf/PIA19051_padded.png",
+      "caption": "论文插图",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/pdf/fig5_panel_a_v47.png",
+      "caption": "论文插图",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/pdf/fig5_panel_b_v47.png",
+      "caption": "论文插图",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/pdf/fig5_panel_c_v47.png",
+      "caption": "论文插图",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/pdf/fig5_panel_d_v47.png",
+      "caption": "论文插图",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/cbar_imp_narrow_v46.png",
+      "caption": "论文插图",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/fig_despliegue_v53.png",
+      "caption": "Figure 9",
+      "anchor": "S5.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/fig_observacion_v53.png",
+      "caption": "Figure 10",
+      "anchor": "S6.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/fig_online_v53.png",
+      "caption": "Figure 11",
+      "anchor": "S6.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/fig_modelos_v53.png",
+      "caption": "Figure 12",
+      "anchor": "S6.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/fig_controladores_v51.png",
+      "caption": "Figure 13",
+      "anchor": "S6.F13"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/fig_casos_v51.png",
+      "caption": "Figure 15",
+      "anchor": "S7.F15"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.37969v1/fig_descenso3d_v49.png",
+      "caption": "Figure 16",
+      "anchor": "S7.F16"
+    }
+  ]
+}
