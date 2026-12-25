@@ -3360,3 +3360,224 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-24",
+  "date": "2026-12-24",
+  "batch": "2026-12-24",
+  "title": "World-Model Curricula, Tactile Beliefs & Closed-Loop Robot Agents",
+  "curated": true,
+  "scope": "arXiv Robotics (cs.RO) 官方 2026-12-24 美东公布批次：79 篇新投稿、17 篇交叉收录、59 条替换；核对同批 5 篇首次发布论文全文。",
+  "insights": [
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：WorldRUA 用动作预演和主动补看来约束执行，JevBot 把反馈接到单步关键帧，SKIM 只管理闭环所需的证据。它们的延迟指标不是同一口径。"
+    ],
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：MimicNow 在仿真中筛长尾失败，Belief in Hand 在真机上用稀疏测量维持多个位姿假设；前者是直接延续 SuperMimic 框架的新作，不是原论文修订。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：按失败风险或下一次接触选择计算和观测，比无差别扩大动作、感知或历史预算更值得验证。这是单批证据，不代表长期热点排名。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.39768",
+      "name": "MimicNow",
+      "en": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "titleZh": "MimicNow：用世界模型课程学习，在分钟级训练中覆盖大规模动作库",
+      "authors": [
+        "Yen-Jen Wang",
+        "Shuying Deng",
+        "Haozhe Jiang",
+        "S. Shankar Sastry",
+        "Haozhi Qi",
+        "Pieter Abbeel"
+      ],
+      "org": "UC Berkeley; University of Chicago",
+      "track": "rl",
+      "keywords": [
+        "Robot RL",
+        "Humanoid Motion Tracking",
+        "Differentiable World Models",
+        "Curriculum Learning",
+        "Sim-to-Real"
+      ],
+      "first": "2026-12-23",
+      "batch": "2026-12-24",
+      "summary": "把仿真训练预算集中给已经会做的动作之外的少量失败片段。开启自碰撞的 BONES-SEED 全库仿真中，单张 RTX 5090 训练 15 分钟，10 次独立运行均无失败片段；同卡同时间的 SuperMimic 平均失败 495.8 段。",
+      "cardSummary": "把仿真训练预算集中给已经会做的动作之外的少量失败片段。开启自碰撞的 BONES-SEED 全库仿真中，单张 RTX 5090 训练 15 分钟，10 次独立运行均无失败片段；同卡同时间的 SuperMimic 平均失败 495.8 段。",
+      "abstractZh": "全动作库覆盖的难点并非提高平均分，而是找到少量随策略演化出现的尾部失败。MimicNow 用可微世界模型快速扫库，用物理仿真核实并反复练习高风险片段；同时以平滑自碰撞屏障限制策略对失真梯度的利用。这是直接延续并实测 SuperMimic 框架的新论文，不是原作版本更新。",
+      "why": "平均回报接近时，极少数片段仍可发生失跟踪。训练历史难以预测当前策略的新失败；而靠物理仿真频繁重跑全库又太贵。",
+      "method": "定期在世界模型中重放全库，筛出可能失败的动作；首轮找回约 97% 的真实失败，但筛出后命中率仅约 0.4%，所以用采样调度与物理验证过滤误报。保存失败前的实际状态并用来重置，避免从理想参考状态重启掩盖累积漂移；结合镜像一致性与接触前的平滑屏障，用更可信的模型梯度更新策略。",
+      "result": "129,514 段重定向 BONES-SEED（训练动作库），MuJoCo Warp / Newton 仿真评估有自碰撞。单张 RTX 5090 的 15 分钟端到端预算中，MimicNow 10/10 次零失败，平均归一化回报 0.954；SuperMimic 495.8±86.2 段失败，BlinkMimic 2 为 18.0±3.9（两者各 5 次）。去掉扫库或屏障，分别失败 18.8±4.5 或 17.2±6.3 段。MimicNow 0.25 GPU·h，对照原论文的两张 H100 ×9.8 小时＝19.6 GPU·h；同预算去掉扫库反而将仿真步从约 5,460 万增至 7,070 万，却仍有失败。",
+      "caveat": "非留出动作泛化测试。对 305 段初始腿部间距不足的片段，MimicNow 修正初姿，基线保持各自初始化；15 分钟不含一次性的碰撞距离网络预训练。78.4 倍仅指跨硬件 GPU 小时比，不能代替环境样本效率。Unitree G1 仅为真机演示，不是定量成功率。",
+      "metric": "全库 129,514 段，15 分钟 10/10 次零失败；同 RTX 5090 的 SuperMimic 平均失败 495.8 段。",
+      "picture": "https://arxiv.org/html/2612.39768v1/overview.png",
+      "caption": "原文图 2：世界模型先从动作库筛候选，物理仿真核实，再把训练预算转向失败片段。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.39744",
+      "name": "Belief in Hand",
+      "en": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "titleZh": "Belief in Hand：未知初始位姿下的纯触觉物体转向",
+      "authors": [
+        "Lennart Röstel",
+        "Johannes Pitz",
+        "Leon Sievers",
+        "Berthold Bäuml"
+      ],
+      "org": "Technical University of Munich; German Aerospace Center (DLR)",
+      "track": "rl",
+      "keywords": [
+        "Robot RL",
+        "Tactile Sensing",
+        "Dexterous Manipulation",
+        "Belief State",
+        "Sim-to-Real"
+      ],
+      "first": "2026-12-23",
+      "batch": "2026-12-24",
+      "summary": "不看物体，也不预知初始位姿，只靠手指关节角和力矩推断手中物体朝向。策略同时保留多个可能位姿并主动消歧；训练 24 小时后仿真成功率为 92.2±2.1%，DLR Hand II 四种物体的定量试验约为 76%–95%。",
+      "cardSummary": "不看物体，也不预知初始位姿，只靠手指关节角和力矩推断手中物体朝向。策略同时保留多个可能位姿并主动消歧；训练 24 小时后仿真成功率为 92.2±2.1%，DLR Hand II 四种物体的定量试验约为 76%–95%。",
+      "abstractZh": "同一关节读数可能对应不同物体姿态。与先猜一个姿态、再交给控制器不同，作者在线维持样本形式的位姿分布，将不确定性直接交给策略。控制目标只奖励完成物体转向，策略从交互中学出能补足观察的探查动作。",
+      "why": "手指会把物体遮挡住，且稀疏测量不足以从单帧反解位姿。单点回归或把估计和控制完全分开，容易把错误假设一路传到动作执行。",
+      "method": "流匹配粒子滤波器结合带动作的状态传播与新测量，保留彼此不同的候选手—物状态；执行策略消费这些粒子，训练时另有可见真值的特权策略共享离策略经验（DTQ），不需要人类示范。找到可行接触与消歧是策略学出的行为，不是固定探查脚本。",
+      "result": "仿真为 8,192 个并行环境、单张 RTX PRO 6000、24 小时（24 GPU·h）；四种子 92.2±2.1%，无 DTQ 19.5%，循环式学生 3.0%，端到端循环策略 2.4%；多数对照是单运行。1 粒子 2.1%，5 粒子 92.5%（单运行）。DLR Hand II 上四种物体共 112 次，旅行转换插头约 76%，R 形和松鼠形各 95%。",
+      "caveat": "已知物体几何，且按物体分别训练，验证的是未知初始姿态而不是新物体；真机无硬超时，配套仿真评估设 10 秒，不能直接混合。对触觉研究最值得复用的是“保留多个假设”和“主动消歧”这两个可分别验证的机制。",
+      "metric": "四种子仿真 92.2±2.1%；真机四个物体 112 次，各物体约 76%–95%。",
+      "picture": "https://arxiv.org/html/2612.39744v1/figures/filmstrips_combined.jpg",
+      "caption": "原文图 12：DLR Hand II 的多段真实转向序列，展示不同已知几何物体从未知初姿如何被转到目标。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.38306",
+      "name": "WorldRUA",
+      "en": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "titleZh": "WorldRUA：内建世界模型的零样本机器人操作智能体",
+      "authors": [
+        "Guangyang Wu",
+        "Zhibin Qin",
+        "Wenting Luan",
+        "Xiufeng Song",
+        "Wenzhen Li",
+        "Xinchao Wang",
+        "Yongbin Zheng",
+        "Xiaohong Liu"
+      ],
+      "track": "agentic",
+      "keywords": [
+        "Agentic Robots",
+        "Active Perception",
+        "Program Rehearsal",
+        "Scene Memory",
+        "Closed-Loop Manipulation"
+      ],
+      "first": "2026-12-23",
+      "batch": "2026-12-24",
+      "summary": "机械臂先在自己构建的几何场景中预演动作，只有即将接触的位置精度不够时才移动腕相机补看。RoboTwin 2.0 固定为同一 Opus 5.5，成功率 90.6% 对 ORA 的 85.0%，每回合平均 8.0 对 12.7 分钟。",
+      "cardSummary": "机械臂先在自己构建的几何场景中预演动作，只有即将接触的位置精度不够时才移动腕相机补看。RoboTwin 2.0 固定为同一 Opus 5.5，成功率 90.6% 对 ORA 的 85.0%，每回合平均 8.0 对 12.7 分钟。",
+      "abstractZh": "WorldRUA 把语言智能体输出的程序接到可执行的抓取与运动约束上：优先建模下一次接触所需的表面，对别处保留粗表示。程序经几何预演才执行；不足时主动获取新观测，并在接触后更新场景，必要时修改计划。几何和工位信息还能跨任务复用。",
+      "why": "一次性规划难以应对遮挡或目标被移动，反复扫描整个场景又慢。尤其是插入、堆叠等任务，需要知道哪些位置必须被看得更准，而非仅提高总体感知精度。",
+      "method": "高层智能体生成操作程序，几何世界模型为下一步给出抓取、放置和可行轨迹；根据表面不确定性与所需间隙拒绝或接受。失败时从腕相机补看或改写程序；执行反馈更新持久场景。这不是学习动力学的 Robot RL，也不是形式化安全保证。",
+      "result": "RoboTwin 2.0 清洁与随机扰动设置合计每方法 500 回合，同 Opus 5.5：90.6% 对 85.0%，平均 8.0 对 12.7 分钟。双臂 ARX X5 三项各 4 次：移液/摆蛋/叠块为 75%/50%/75%，ORA 为 50%/25%/50%。单工位顺序 20 个任务的记忆对照，第 11 个起从无记忆 8.3 分钟缩为只记关节限位 6.5、再保留场景 4.8 分钟。",
+      "caveat": "真机只有 12 个整任务试次，使用不同底座，不能把差异单独归功于预演；子任务失败后重置再测，不要把分步成功率当作整任务成功率。持久记忆还应在工具位置和场景经常变化时验证。",
+      "metric": "同底座 RoboTwin 2.0 90.6% vs 85.0%；真机三项整任务合计 8/12 vs 5/12（不同底座）。",
+      "picture": "https://arxiv.org/html/2612.38306v1/real_robot_cases.png",
+      "caption": "原文图 4：移液和放蛋的真实运行中，腕相机补看、场景更新与后续执行如何配合。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.38446",
+      "name": "JevBot",
+      "en": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "titleZh": "JevBot：用具身决策模型构建高效机器人操作智能体",
+      "authors": [
+        "Tianshan Zhang",
+        "Arsh Chawla",
+        "Akira Zhao",
+        "Yue Yang",
+        "Hao Tang",
+        "Zeyu Zhang"
+      ],
+      "org": "Peking University; Maincode Research",
+      "track": "agentic",
+      "keywords": [
+        "Agentic Robots",
+        "Keyframe Decisions",
+        "Action Interface",
+        "Robot RL",
+        "Sim-to-Real"
+      ],
+      "first": "2026-12-23",
+      "batch": "2026-12-24",
+      "summary": "不逐字生成推理文本，而是从新观测一次输出下一抓取关键帧，再交运动规划器验证和执行。RLBench-18 为 59.1±1.6%，仅监督训练 53.6%；经目标机械臂数字孪生适配后，RM75 真机抓取并保持成功 100/120。",
+      "cardSummary": "不逐字生成推理文本，而是从新观测一次输出下一抓取关键帧，再交运动规划器验证和执行。RLBench-18 为 59.1±1.6%，仅监督训练 53.6%；经目标机械臂数字孪生适配后，RM75 真机抓取并保持成功 100/120。",
+      "abstractZh": "将机器人智能体的动作接口从长串程序或文字改成一组协同的离散决策，一次产生一整组位姿和夹爪指令，避免拆开选动作参数导致规划回合激增。执行后拍摄新观测继续决策；找不到路径时保持原位，重新观察。",
+      "why": "语言推理智能体可输出高层指令，但每个运动都生成很长文本会抬升延迟。反过来，一次只选一个动作量既慢又丢失位置和方向的耦合。",
+      "method": "以 Matilda Decision v1 对约 9.7 万示范关键帧做监督训练，然后用二元任务奖励对仿真回合做 RURL 后训练。监督阶段约 8.5 小时 ×4 张 B200（34 GPU·h）；RL 约 9.2 小时 ×4（36.8 GPU·h）、9,600 仿真回合，不能等同于环境步数。",
+      "result": "RLBench-18 的四次评估、每任务每次 25 回合，59.1±1.6%，仅监督 53.6%，每轮只选一个量的版本至多 12.9%，强 3D VLA 为 88.2%–91.8%。A800 的单轮模型前向中位数 0.331 秒，不含运动规划和仿真。RM75 经 6,240 条数字孪生示范适配，四个物体各 30 次抓持，分别 24、26、22、28 次成功。",
+      "caveat": "有限的逐轮反馈决策并不等于长程推理；RLBench 个别复杂任务约 2% 或更低，真机只有抓持且无同条件基线。没有实机示范不意味着没针对新硬件适配；前向延迟也不能代替整任务耗时。",
+      "metric": "RLBench-18 59.1±1.6% vs 仅监督 53.6%；RM75 100/120。",
+      "picture": "https://arxiv.org/html/2612.38446v1/figures/rm75_wrist_5.png",
+      "caption": "原文图 5 中的腕视原图：成功抓取序列的一帧，完整时序与定量结果见论文图 5。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.39037",
+      "name": "SKIM",
+      "en": "Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation",
+      "titleZh": "选择而非压缩：长时程操作中具身智能体的自适应上下文管理",
+      "authors": [
+        "Jiaji Rao",
+        "Shengbang Liu",
+        "Yixian Zhang",
+        "Xinyu Shi",
+        "Chang Ge",
+        "Yuyang Yan",
+        "Yufan Chen",
+        "Zhilong Wan",
+        "Wenbo Li",
+        "Wenhao Tang",
+        "Yang Zhao",
+        "Gongyue Teng",
+        "Feng Gao",
+        "Ziyu Xiong",
+        "Guanghui Ren",
+        "Maoqing Yao",
+        "Yu Wang",
+        "Wenbo Ding",
+        "Chao Yu"
+      ],
+      "org": "Tsinghua University; AGIBOT; Zhejiang University; Sun Yat-sen University; Peking University; Shanghai Jiao Tong University; Striding AI",
+      "track": "agentic",
+      "keywords": [
+        "Agentic Robots",
+        "Context Management",
+        "Long-Horizon Manipulation",
+        "Robot Memory",
+        "Closed-Loop Control"
+      ],
+      "first": "2026-12-23",
+      "batch": "2026-12-24",
+      "summary": "给已有机器人智能体筛选历史，而不是重训策略或把历史改写成摘要。保留当前画面、失败反馈和关键状态变化；三种真机平台六项设置对照完整历史，任务平均成功率 58.3%→71.7%，端到端耗时平均降 55%。",
+      "cardSummary": "给已有机器人智能体筛选历史，而不是重训策略或把历史改写成摘要。保留当前画面、失败反馈和关键状态变化；三种真机平台六项设置对照完整历史，任务平均成功率 58.3%→71.7%，端到端耗时平均降 55%。",
+      "abstractZh": "机器人长任务的历史包含大量相似图像和重复成功日志，但少量失败、状态变化与计划转折决定下一步。SKIM 作为既有智能体的闭环输入模块，对不同模态采用不同保留策略，不替代高层计划器或底层控制。",
+      "why": "固定滑窗可能删掉关键证据；自动摘要可能误写空间关系并让推理变慢。选择原始证据有机会保留可核对状态，又不把所有历史一股脑交给模型。",
+      "method": "分别给图像、计划、动作反馈和记忆打分，完整保留当前观测，将必要历史放在稳定的提示词前缀之后，以便复用 KV 缓存。SKIM-Zero 用启发式阈值，SKIM-Adapt 用小型 SAC 策略调阈值；操作和执行均由原智能体负责。",
+      "result": "LIBERO-10 长任务对完整历史，平均成功率高 8.3 个百分点、输入 token 少 53.0%、端到端耗时少 24.4%。Dual-Franka、YAM、AGIBOT G2 六项真机设置（五项各方法 10 次，YAM 各方法 3 次），任务平均 58.3%→71.7%、token 降 73%、耗时降 55%。自适应版单任务训练后迁移九项未见任务，62.96% 低于固定高阈值的 66.67%，但耗时 241.91 秒对 250.25 秒。",
+      "caveat": "真机对照为有限布置与试次，且由人工判定成败；跨任务证据不能支持自适应版本总能提高成功率。下一步可直接测试哪些被丢掉的失败记录会使机器人重复犯错。",
+      "metric": "真机六项设置任务均值 58.3%→71.7%；token −73%，端到端耗时 −55%。",
+      "picture": "https://arxiv.org/html/2612.39037v1/fig3.png",
+      "caption": "原文图 3：选择原始记录、稳定拼接上下文，以及固定或自适应更新筛选阈值。",
+      "project": "https://rpent-skim.github.io/",
+      "sourceDepth": "Reviewed paper"
+    }
+  ]
+});
