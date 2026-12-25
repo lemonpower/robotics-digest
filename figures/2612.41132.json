@@ -1,0 +1,190 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_sim_04p2.jpg",
+      "caption": "Fig. 1",
+      "anchor": "fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_sim_12p0.jpg",
+      "caption": "Fig. 1",
+      "anchor": "fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_sim_15p7.jpg",
+      "caption": "Fig. 1",
+      "anchor": "fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_sim_21p0.jpg",
+      "caption": "Fig. 1",
+      "anchor": "fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_sim_31p0.jpg",
+      "caption": "Fig. 1",
+      "anchor": "fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/t1.jpg",
+      "caption": "Fig. 1",
+      "anchor": "fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/t3.jpg",
+      "caption": "Fig. 1",
+      "anchor": "fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/t4.jpg",
+      "caption": "Fig. 1",
+      "anchor": "fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/t6.jpg",
+      "caption": "Fig. 1",
+      "anchor": "fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/t7.jpg",
+      "caption": "Fig. 1",
+      "anchor": "fig1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_train.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/c_wide_04p2.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/c_wide_07p5.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/c_wide_15p7.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/c_wide_21p0.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_v2_10p5.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_v2_15p5.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_v2_21p0.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_v2_26p6.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_system.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/p_video.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/p_cloud.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_v2_hole.jpg",
+      "caption": "Fig. 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_setup.jpg",
+      "caption": "Fig. 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/v2.jpg",
+      "caption": "Fig. 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/v3.jpg",
+      "caption": "Fig. 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/v4.jpg",
+      "caption": "Fig. 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/v5.jpg",
+      "caption": "Fig. 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/v7.jpg",
+      "caption": "Fig. 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/rv6_23p4.jpg",
+      "caption": "Fig. 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_v6_22p4.jpg",
+      "caption": "Fig. 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_v6_23p4.jpg",
+      "caption": "Fig. 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_v6_25p0.jpg",
+      "caption": "Fig. 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/rv7_23p4.jpg",
+      "caption": "Fig. 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_v7_22p4.jpg",
+      "caption": "Fig. 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_v7_23p4.jpg",
+      "caption": "Fig. 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.41132v1/figures/r_v7_25p0.jpg",
+      "caption": "Fig. 6",
+      "anchor": "S4.F6"
+    }
+  ]
+}

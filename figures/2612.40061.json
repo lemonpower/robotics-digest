@@ -1,0 +1,55 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.40061v1/new_graph/dispersion_shared_split_dico_10seed.png",
+      "caption": "Figure 3",
+      "anchor": "S5.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.40061v1/new_graph/navigation_shared_split_dico-v3.png",
+      "caption": "Figure 4",
+      "anchor": "S5.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.40061v1/graph/vmas_tasks/dispersion.png",
+      "caption": "论文插图",
+      "anchor": "A1.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.40061v1/graph/vmas_tasks/navigation.png",
+      "caption": "论文插图",
+      "anchor": "A1.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.40061v1/graph/vmas_tasks/predator_prey.png",
+      "caption": "论文插图",
+      "anchor": "A1.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.40061v1/new_graph/tag_freeze3M.png",
+      "caption": "Figure 6",
+      "anchor": "A1.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.40061v1/new_graph/navigation_snd_boss_nops.png",
+      "caption": "Figure 7",
+      "anchor": "A1.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.40061v1/new_graph/navigation_bo_vs_grid.png",
+      "caption": "Figure 8",
+      "anchor": "A1.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.40061v1/new_graph/tag_commonprey_dicoprey_4methods.png",
+      "caption": "Figure 9",
+      "anchor": "A1.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.40061v1/new_graph/tag_commonprey_noprey_4methods.png",
+      "caption": "Figure 9",
+      "anchor": "A1.F9"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/examples_taxonomy.png",
+      "caption": "Figure 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/pipeline.png",
+      "caption": "Figure 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/harness.png",
+      "caption": "Figure 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/agent_traj3.png",
+      "caption": "Figure 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/safety_cases.png",
+      "caption": "Figure 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/figures/pretrain_model_ablation.png",
+      "caption": "Figure 9",
+      "anchor": "S5.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/figures/midtrain_model.png",
+      "caption": "Figure 10",
+      "anchor": "S5.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/filmstrip.png",
+      "caption": "Figure S2",
+      "anchor": "A1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/x1.png",
+      "caption": "Figure S3",
+      "anchor": "A1.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/iwde.png",
+      "caption": "Figure S4",
+      "anchor": "A2.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/zeroshot_case.png",
+      "caption": "Figure S7",
+      "anchor": "A3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/figures/fig_stage_failure_matrix.png",
+      "caption": "Figure S8",
+      "anchor": "A3.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/cases.png",
+      "caption": "Figure S9",
+      "anchor": "A3.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.34004v1/rollouts.png",
+      "caption": "Figure S10",
+      "anchor": "A3.F10"
+    }
+  ]
+}
