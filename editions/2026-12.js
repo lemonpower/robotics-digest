@@ -3581,3 +3581,232 @@ issues.push({
     }
   ]
 });
+
+issues.push({
+  "key": "arxiv-2026-12-25",
+  "date": "2026-12-25",
+  "batch": "2026-12-25",
+  "title": "Hard-Contact Gradients, Sparse Whole-Body Control & Physical Feedback",
+  "curated": true,
+  "scope": "arXiv Robotics (cs.RO) 2026-12-25 美东官方公布批次：72 篇主分类新稿、17 篇交叉收录、45 条版本替换；5 篇均为本批首次公布、已核对 v1 全文。",
+  "insights": [
+    [
+      "rl",
+      "Robot RL",
+      "直接观察：DiffTau 在解析接触模型中显式纳入事件时刻的梯度；SteerWBC 用强化学习把稀疏任务指令接到全身控制；RUA-R1 用跨仿真的可核验反馈训练感知和动作选择。SuperMimic 未见新版本。"
+    ],
+    [
+      "agentic",
+      "Agentic Robots",
+      "直接观察：GroundedRUA 以物体是否真的移动来决定恢复，ProDigi 让智能体先建立可用工具再逐段执行。一个强调长程进度，一个验证多指硬件的动作接口。"
+    ],
+    [
+      "shared",
+      "Research Outlook",
+      "趋势推断：更有信息量的反馈，可能比盲目增加推理或训练预算更有效。当前证据跨不同任务和统计口径，不能直接排名。"
+    ]
+  ],
+  "papers": [
+    {
+      "id": "2612.40433",
+      "name": "DiffTau",
+      "en": "DiffTau: Gradients Through Hard-Contact Events via Saltation Matrices for Both Actor and Critic",
+      "titleZh": "DiffTau：用跃迁矩阵为策略和价值网络传播硬接触梯度",
+      "authors": [
+        "Xiaoyong Zhang",
+        "Xiyan Liu",
+        "Guoyong Mao"
+      ],
+      "org": "Zhejiang University",
+      "track": "rl",
+      "keywords": [
+        "Robot RL",
+        "Differentiable Simulation",
+        "Hybrid Dynamics",
+        "Hard Contact",
+        "Sample Efficiency"
+      ],
+      "first": "2026-12-24",
+      "batch": "2026-12-25",
+      "summary": "硬接触的时刻也会随动作改变，固定接触时刻会得到错误梯度。DiffTau 同时修正策略和价值网络的梯度；HalfCheetah 约 8.2 万控制步达到 PPO 在 100 万步时的回报，四 CPU 核计时 13.5 对 38.5 分钟。",
+      "cardSummary": "硬接触的时刻也会随动作改变，固定接触时刻会得到错误梯度。DiffTau 同时修正策略和价值网络的梯度；HalfCheetah 约 8.2 万控制步达到 PPO 在 100 万步时的回报，四 CPU 核计时 13.5 对 38.5 分钟。",
+      "abstractZh": "DiffTau 处理落足、离地和黏滑切换导致的速度或接触力跳变。将事件时间对状态和动作的变化纳入反向传播，策略模型和价值网络可以共用一次反传结果。论文检验的是已知解析物理模型的梯度，不是学习出的世界模型。",
+      "why": "价值数值预测准确不意味着它的局部斜率正确。与此同时，冻结落足等事件的发生时刻会忽略动作引起的碰撞提前或延后。两种误差都会误导一阶策略优化。",
+      "method": "事件驱动的模拟器定位接触切换，用跃迁矩阵把事件两侧的灵敏度传递给策略与价值网络。将价值目标和状态梯度目标一起拟合；在同一模拟器上做固定事件时刻、只传播落足时刻和全事件三种对照，也控制策略不变验证价值梯度监督的增益。",
+      "result": "HalfCheetah 平面仿真，16 种子，每种子 20 个固定初态，报告四分位均值。100 万控制步回报 8,114（95% CI 8,093–8,118），SAC 7,478、PPO 6,283、SHAC 5,504；只拟合价值时达到 PPO 最终回报需 34.2 万步，加梯度监督后为 8.2 万。四个 EPYC 9455 CPU 核、三次计时：同样跑满 100 万步，DiffTau 93.3 分钟，PPO 38.5 分钟；达到 PPO 回报才是 13.5 对 38.5 分钟。",
+      "caveat": "有限差分在该模型中的梯度中位相对误差低于 10⁻⁷，但不是物理真值保证。未测三维足面接触、人形机器人或真机；只能对实际发生的事件求导。该文引用 SuperMimic，是接触梯度的相邻工作，不是复现或直接后续。",
+      "metric": "达到 PPO 最终回报：8.2 万 vs 100 万控制步；13.5 vs 38.5 分钟。",
+      "picture": "https://arxiv.org/html/2612.40433v1/overview.png",
+      "caption": "原文图 1：前向定位多个接触事件，反向传播时校正事件时刻改变导致的梯度。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.40660",
+      "name": "SteerWBC",
+      "en": "SteerWBC: Precise and Steerable Whole-Body Control for Humanoids",
+      "titleZh": "SteerWBC：面向人形机器人的精确可指令全身控制",
+      "authors": [
+        "Jingze Zhang",
+        "Ziyu Meng",
+        "Dianyi Yang",
+        "Min Yang",
+        "Haoyu Shao",
+        "Xianhao Wang",
+        "Zimeng Yuan",
+        "Song-Chun Zhu",
+        "Baoxiong Jia",
+        "Siyuan Huang"
+      ],
+      "org": "Peking University; BIGAI; Shandong University; Beijing Institute of Technology; USTC; Beihang University; Tsinghua University",
+      "track": "rl",
+      "keywords": [
+        "Robot RL",
+        "Whole-Body Control",
+        "Sparse Keypoints",
+        "Humanoid Control",
+        "Sim-to-Real"
+      ],
+      "first": "2026-12-24",
+      "batch": "2026-12-25",
+      "summary": "用一个控制器跟踪腕、骨盆等稀疏目标，不强迫未指定肢体模仿参考。1,383 段未见动作仿真中，双腕同指令的位置误差 7.22 mm，ScaleBFM-XL 为 49.89 mm；G1 上随机摆放的三项闭环任务完成 41/60。",
+      "cardSummary": "用一个控制器跟踪腕、骨盆等稀疏目标，不强迫未指定肢体模仿参考。1,383 段未见动作仿真中，双腕同指令的位置误差 7.22 mm，ScaleBFM-XL 为 49.89 mm；G1 上随机摆放的三项闭环任务完成 41/60。",
+      "abstractZh": "该工作把人形全身控制用作高层视觉运动策略的执行接口。与整身运动复刻不同，它只对选定关键点要求精度，由支撑肢体协调维持自然姿态和稳定。它讨论稀疏任务空间跟踪，不是 SuperMimic 的动作库复现。",
+      "why": "只给机器人一条腕部轨迹时，分离式逆运动学难以让腿和躯干配合；先有动作跟踪器若缺少全局空间误差反馈，又可能出现厘米级漂移。",
+      "method": "按精确目标、粗引导和自由肢体分配损失；骨盆、头、腕、踝共六个点组成八种指令模式。用掩码 Transformer 和非对称 PPO，通过当前朝向坐标系中的误差反馈压制漂移。训练动作包括经物理筛查的 MotionDecode、BONES-SEED 和仿真步态，测试按动作族切开。",
+      "result": "MuJoCo 留出 1,383 段（9.8 小时参考时长）。双腕同指令：SteerWBC 7.22 mm / 0.91°，ScaleBFM-XL 49.89 mm / 4.76°。八模式平均，去掉朝向系误差输入后位置误差 7.06→11.36 mm。不更换 GR00T N1.7 上层，Isaac Sim 三项任务各 50 次，平均 86.7% vs Anchor 1 的 56.0%。实机 G1 开环重放 53/60，随机摆放的闭环 41/60，最难插笔 12/20。",
+      "caveat": "实机依赖动捕定位，且没有同条件真机控制器基线；开环与闭环初始条件不同，不是头对头比较。训练偏日常速度，不覆盖特技或快速跑动。参考动作小时不是训练耗时。之后宜测去动捕后的跟踪与任务退化。",
+      "metric": "同双腕指令 7.22 vs 49.89 mm；G1 随机摆放闭环 41/60。",
+      "picture": "https://arxiv.org/html/2612.40660v1/method.png",
+      "caption": "原文图 2：激活关键点、当前误差和关节状态进入掩码网络，输出 29 自由度控制。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.41437",
+      "name": "RUA-R1",
+      "en": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "titleZh": "RUA-R1：跨异构仿真器扩展机器人操作智能体的强化学习",
+      "authors": [
+        "Zhexuan Xu",
+        "Yuchen Yan",
+        "Zuojun Li",
+        "Ke Cheng",
+        "Changwei Peng",
+        "Hao Lin",
+        "Chunyang Zhu",
+        "Zhen Guo",
+        "Zhanpeng Huang",
+        "Ranwen Jia",
+        "Caizimu Shen",
+        "Jialin Zhang",
+        "Xu Fu",
+        "Lei Ke",
+        "Zhijun Chen",
+        "Yanghao Li",
+        "Wenhao Tang",
+        "Wenbo Li",
+        "Yinuo Chen",
+        "Qi Yao",
+        "Ke Yang",
+        "Weiyang Wang",
+        "Shengbang Liu",
+        "Yufan Chen",
+        "Haoyang Yu",
+        "Tianlin Li",
+        "Quanlu Zhang",
+        "Boxun Li",
+        "Feng Gao",
+        "Chao Yu",
+        "Yu Wang"
+      ],
+      "track": "rl",
+      "keywords": [
+        "Robot RL",
+        "Agentic Robots",
+        "Multi-Simulator Training",
+        "Active Perception",
+        "Sim-to-Real"
+      ],
+      "first": "2026-12-24",
+      "batch": "2026-12-25",
+      "summary": "统一 3D 感知与动作接口后，从七套仿真器的在线交互训练机器人智能体，不用示范轨迹。四个仿真基准平均 80.0%，同接口未微调模型为 19.9%；真机套杯 10/10 vs 2/10。",
+      "cardSummary": "统一 3D 感知与动作接口后，从七套仿真器的在线交互训练机器人智能体，不用示范轨迹。四个仿真基准平均 80.0%，同接口未微调模型为 19.9%；真机套杯 10/10 vs 2/10。",
+      "abstractZh": "RUA-R1 从现成视觉语言底座出发，用奖励共同训练何时查询感知、何时执行动作，而不只训练低层控制。通过统一接口、异步训练和难度课程，在相机、动力学和构型不同的环境里学习如何把新反馈变成下一步计划。",
+      "why": "同一仿真器里即使任务多，也可能共享相机和接触动力学的捷径。不同环境吞吐差距很大，天真收集样本会让最快的环境主导学习。",
+      "method": "以 Qwen3.8-27B 和 RGB-D 坐标统一接口为基础；动作块失败时读取结构化回执并重规划。DAGPO 给感知与执行回合分配任务收益，用异步校正和跨环境配额供样；第二阶段同时扩展环境和长程任务，以难度采样避开完全不会或已掌握的任务。",
+      "result": "13,890 场景、7 个仿真器／5 种引擎／10 种构型。四套基准均值 80.0% vs 同接口底座 19.9%，LIBERO 89.0%、零样本 LIBERO-PRO 88.3%。固定评估口径，达到 LIBERO 85% 的有效目标域回合由 5.73 万降至 2.49 万，并非总环境步下降同一倍数。200 次更新合计 11,000 H100 GPU·h（含仿真节点）。真机开抽屉 8/10 vs 底座 3/10，套杯 10/10 vs 2/10。",
+      "caveat": "未见 RoboUniverse 成功率只有 34.0%；第二阶段同时改变仿真池、任务与课程，不能拆出单因素贡献。真机多物体任务计时每模型仅 3 次：本作 67.5 s、云端 GPT-6 Astra 207.3 s，不能泛化到所有任务。原文方法图见 HTML 图 3、真机评估见图 11；未取得可嵌入的独立原图。",
+      "metric": "四仿真基准 80.0% vs 19.9%；真机套杯 10/10 vs 2/10。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.41331",
+      "name": "GroundedRUA",
+      "en": "GroundedRUA: Local Physical Grounding for Long-Horizon Robot-Use Agents",
+      "titleZh": "GroundedRUA：用局部物理反馈支撑长时程机器人操作智能体",
+      "authors": [
+        "Yuanshuai Li",
+        "Yuping Yan",
+        "Yunqi Zhao",
+        "Jiaqi Cheng",
+        "Bingxun Guo",
+        "Yaochu Jin"
+      ],
+      "org": "Westlake University",
+      "track": "agentic",
+      "keywords": [
+        "Agentic Robots",
+        "Physical Grounding",
+        "Closed-Loop Recovery",
+        "Mobile Manipulation",
+        "Execution Feedback"
+      ],
+      "first": "2026-12-24",
+      "batch": "2026-12-25",
+      "summary": "让智能体判断动作是否真的改变了物体，不把控制器到位当成成功。BEHAVIOR-1K 全量仿真 212/300，匹配底座和推理档位的公开实例 63/100 对 MobileRUA 的 42/100。真机两平台为定性验证。",
+      "cardSummary": "让智能体判断动作是否真的改变了物体，不把控制器到位当成成功。BEHAVIOR-1K 全量仿真 212/300，匹配底座和推理档位的公开实例 63/100 对 MobileRUA 的 42/100。真机两平台为定性验证。",
+      "abstractZh": "GroundedRUA 不训练新策略，也不维持全局三维地图。冻结的视觉语言模型做任务规划并决定恢复动作；局部控制层提供决策前的可达性检查、执行时的进度保护、执行后的失败诊断。",
+      "why": "手臂到了目标位姿，物体可能仍没抬起来；手臂未到位，也可能已实现预期物理效果。长任务还需要修一个局部失败的同时，不破坏此前做完的步骤。",
+      "method": "从机载观测与机器人运动学给出局部三维几何和耦合可达性；用回执、当前姿态及夹爪等信号诊断卡滞或疑似抓空；执行时保持抓持、监测底盘，下一步仍由智能体选择，不依赖预写恢复流程。",
+      "result": "BEHAVIOR-1K 100 任务×3 实例：Max 档单次 212/300（70.7%），进度 0.809；给失败回合独立重试一次为 234/300（78.0%），不是在线恢复率。同一实例 301、同模型 Medium，63/100 vs MobileRUA 42/100。20 任务消融在匹配推理成本下，去掉动作前后物理诊断和进度保护，完成率 75%→30%。",
+      "caveat": "两种真机只展示执行案例，没有成套成功率对照；系统依赖标定 RGB-D、本体信息和逐轮推理，有一次多目标真机案例用时 64 分钟。下一步应在真机对照相同基础模型下的到位信号、物体效果检测和触觉反馈。",
+      "metric": "仿真 212/300；同档位同实例 63% vs 42%；真机定性验证。",
+      "picture": "https://arxiv.org/html/2612.41331v1/GroundedRUA_Pipeline.png",
+      "caption": "原文图 2：查询可达性、执行并保护已有进度、用失败证据决定下一步。",
+      "sourceDepth": "Reviewed paper"
+    },
+    {
+      "id": "2612.41434",
+      "name": "ProDigi",
+      "en": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+      "titleZh": "ProDigi：用智能体策略实现通用双臂灵巧操作",
+      "authors": [
+        "Sooyoung Kim",
+        "Nicolas Dickenmann",
+        "Sai Haneesh Allu",
+        "Daniel Wu",
+        "Jack Xu",
+        "Ankit Goyal"
+      ],
+      "org": "Proception AI",
+      "track": "agentic",
+      "keywords": [
+        "Agentic Robots",
+        "Bimanual Dexterity",
+        "Tool Synthesis",
+        "Action Verification",
+        "Closed-Loop Manipulation"
+      ],
+      "first": "2026-12-24",
+      "batch": "2026-12-25",
+      "summary": "智能体先为机器人生成并测试感知、规划与抓取工具，再从新观测分段控制 57 个关节。RoboLab-Dex 原评分通过 110/120；Proception 1 真机五项共 12/15。",
+      "cardSummary": "智能体先为机器人生成并测试感知、规划与抓取工具，再从新观测分段控制 57 个关节。RoboLab-Dex 原评分通过 110/120；Proception 1 真机五项共 12/15。",
+      "abstractZh": "ProDigi 把设备准备和具体任务执行分开：同一智能体在看任务前先沉淀可复用代码，运行时根据视觉和关节反馈选择手型、腰臂姿态和下一段动作。它直接决定执行动作，不只是离线写标注或搭建仿真。",
+      "why": "双臂五指手引入大量自由度。只给语言模型基本动作，容易把几何和抓持难题留到每一轮临时求解；但将所有操作固定为程序又遇到新任务难以调整。",
+      "method": "准备阶段利用机器人模型、相机标定和基础检查工具编写并验证感知与抓取代码；执行阶段向控制器提交经检查的目标序列，默认每 15 个控制步重新读观测。论文另测较长动作块及允许控制器中途介入的变体。",
+      "result": "RoboLab-Dex 单套 120 个仿真任务，原评分 110/120，人工复核三个判分错误后 113/120。同协议无准备 91/120，固定腰 69/120，表明工具预备及腰部自由度是主要瓶颈。真机 5 项各 3 次，共 12/15；碗堆叠、香蕉入碗各 3/3，其余各 2/3。",
+      "caveat": "原 RoboLab-120 的 89.2% 使用单臂两指夹爪，不是相同构型的头对头。真机无同硬件比较、试次少。仿真可暂停等待推理（每回合中位 4 分 30 秒），真机不能暂停接触过程；视觉也难以快速发现滑移。原文 PDF 第 4 页图 2 展示方法；未取得独立图文件。",
+      "metric": "RoboLab-Dex 原评分 110/120；真机 12/15。",
+      "sourceDepth": "Reviewed paper"
+    }
+  ]
+});
