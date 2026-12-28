@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-12-25T04:19:01.318000+00:00",
+  "fetchedAt": "2026-12-26T21:20:55.148000+00:00",
   "papers": {
     "2612.37079": {
       "id": "2612.37079",
       "title": "Parallelizing Flows for One-Pass Action Generation",
-      "upvotes": 93,
+      "upvotes": 94,
       "date": "2026-12-22"
+    },
+    "2612.39353": {
+      "id": "2612.39353",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "upvotes": 47,
+      "date": "2026-12-23"
     },
     "2612.34004": {
       "id": "2612.34004",
       "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-      "upvotes": 38,
+      "upvotes": 39,
       "date": "2026-12-21"
     },
     "2612.37032": {
       "id": "2612.37032",
       "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-      "upvotes": 32,
+      "upvotes": 33,
       "date": "2026-12-22"
+    },
+    "2612.38897": {
+      "id": "2612.38897",
+      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "upvotes": 31,
+      "date": "2026-12-23"
     },
     "2612.38306": {
       "id": "2612.38306",
       "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
       "upvotes": 31,
       "date": "2026-12-23"
-    },
-    "2612.37522": {
-      "id": "2612.37522",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "upvotes": 24,
-      "date": "2026-12-22"
-    },
-    "2612.31345": {
-      "id": "2612.31345",
-      "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-      "upvotes": 22,
-      "date": "2026-12-18"
     }
   }
 }

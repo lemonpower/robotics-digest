@@ -1602,7 +1602,7 @@
     {
       "id": "2612.37079",
       "title": "Parallelizing Flows for One-Pass Action Generation",
-      "upvotes": 93,
+      "upvotes": 94,
       "date": "2026-12-22",
       "brief": "In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy.",
       "abstract": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel reconstruction to update them with the latest observation. To further accelerate inference, we introduce a system-level execution engine optimized for our parallel denoising pipeline. Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models. With the execution engine, OneFlow+ delivers up to 30$\\times$ end-to-end action-generation speedups relative to native implementations, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM.",
@@ -1615,9 +1615,24 @@
       "caption": "Figure 2"
     },
     {
+      "id": "2612.39353",
+      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+      "upvotes": 47,
+      "date": "2026-12-23",
+      "brief": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives.",
+      "abstract": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized boundary guarantees safe execution and reliable evaluation across diverse tasks. We validate \\texttt{Multivac-RSI} across multimodal channels (text, image, video, and audio) and heterogeneous devices (CPUs, GPUs, KVM desktops, containers, and 3D simulators). Experiments spanning scientific discovery, computer use, embodied manipulation, and network optimization demonstrate both live self-adjustment of evolutionary algorithms and seamless integration of diverse scenarios.",
+      "reading": {
+        "method": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives.",
+        "depth": "Abstract brief"
+      },
+      "batch": null,
+      "picture": "https://arxiv.org/html/2612.39353v1/architecture.png",
+      "caption": "Figure 1"
+    },
+    {
       "id": "2612.34004",
       "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-      "upvotes": 38,
+      "upvotes": 39,
       "date": "2026-12-21",
       "brief": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. Beyond success rate, EmbodiGrade measures safety score, execution quality, latency, and Inertia-Weighted Displacement Error (IWDE), an open-loop metric that matches closed-loop model rankings with a Pearson correlation of above 0.90 on both simulation and real-robot datasets.",
       "abstract": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-Real), 95 of them demonstrated, spanning 45 actions over 416 objects, derived from real human activities to help embodied intelligence transfer from the laboratory to the real-world works. In the few-shot track, we fine-tune models on 10 human demonstrations for each of 95 tasks. The zero-shot track provides no demonstrations. In the ICL track, the model observes one human or robot demonstration at test time without updating its parameters. Beyond success rate, EmbodiGrade measures safety score, execution quality, latency, and Inertia-Weighted Displacement Error (IWDE), an open-loop metric that matches closed-loop model rankings with a Pearson correlation of above 0.90 on both simulation and real-robot datasets. Evaluating 21 models in controlled generalization settings, EmbodiGrade-Lab identifies new object positions and actions as the most challenging dimensions, whereas background, camera, and embodiment perturbations are handled comparatively well. EmbodiGrade-Real shows that real-world tasks remain demanding for VLM agents in terms of completion, safety and efficiency. Further, we verify the validity of human-data scaling, whose gains come from visual supervision together with data curation to enlarge the data pool from lower-quality data.",
@@ -1628,24 +1643,9 @@
       "batch": "2026-12-22",
       "picture": "https://arxiv.org/html/2612.34004v1/examples_taxonomy.png",
       "caption": "Figure 1"
-    },
-    {
-      "id": "2612.37032",
-      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-      "upvotes": 32,
-      "date": "2026-12-22",
-      "brief": "We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics.",
-      "abstract": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses, object motion capture, and tactile glove measurements synchronized with egocentric video. Our public evaluation spans 14 datasets. Bidirectional appearance pairing and regional contrastive learning reduce aligned joint error by 2.0 mm on real gloved video and raise response cIoU by 9.0 percentage points on edited bare-hand video. FeelFormer improves response vIoU over tactile specialists. Two high-precision systems provide geometry and touch for Touch-AoE GT. Qualitative examples on in-the-wild egocentric video show FeelFormer generalizing to novel objects in unseen scenes. We validate the transferability and scaling effects of FeelFormer Annotations for tactile forecasting on a physical dexterous hand. We publicly release FeelFormer, Touch-AoE GT, and FeelFormer Annotations.",
-      "reading": {
-        "method": "We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics.",
-        "depth": "Abstract brief"
-      },
-      "batch": "2026-12-23",
-      "picture": "https://arxiv.org/html/2612.37032v1/overview.png",
-      "caption": "Fig. 1"
     }
   ],
-  "roboticaUpdated": "2026-12-25T04:19:01.318000+00:00",
+  "roboticaUpdated": "2026-12-26T21:20:55.148000+00:00",
   "roboticaStatus": "live",
   "topics": [
     {
@@ -2893,7 +2893,7 @@
       "teams": 30,
       "previous": 37,
       "communityCount": 1,
-      "communityUpvotes": 32,
+      "communityUpvotes": 33,
       "papers": [
         {
           "id": "2612.40558",
@@ -3087,7 +3087,7 @@
             "Zhe Li",
             "Kai Zhu"
           ],
-          "upvotes": 32
+          "upvotes": 33
         },
         {
           "id": "2612.36281",
@@ -4480,8 +4480,8 @@
       "batches": 9,
       "teams": 19,
       "previous": 7,
-      "communityCount": 2,
-      "communityUpvotes": 53,
+      "communityCount": 1,
+      "communityUpvotes": 31,
       "papers": [
         {
           "id": "2612.41181",
@@ -4696,21 +4696,6 @@
           ]
         },
         {
-          "id": "2612.31345",
-          "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-          "abstract": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF$^2$T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF$^2$T guides the agent on both where to explore, by resuming exploration from the turn at the root of the failure, and how to explore, by leveraging reflections from an audit agent to discover more promising solutions. This enables more effective and targeted learning from failures. Trained with LIBERO assets in pure simulation with a single Franka arm, AuroRUA generalizes effectively to real-world unseen objects and tasks, using previously unseen AgileX Piper single-arm and bimanual setups. Quantitatively, AuroRUA achieves an 80.9% success rate on all four suites of LIBERO-PRO, with better generalization on ManiSkill3 than prior methods. Additionally, AuroRUA executes 5-50$\\times$ faster than prior methods with extensive reasoning.",
-          "batch": "2026-12-21",
-          "kind": "new",
-          "authors": [
-            "Rui Li",
-            "Zexin He",
-            "Chengkai Jin",
-            "Zhi Hou",
-            "Xingang Pan"
-          ],
-          "upvotes": 22
-        },
-        {
           "id": "2612.30130",
           "title": "DexSkydive: Real-Time Computer-Use Agents Steer In-Hand Manipulation through a Curve Dynamics Model",
           "abstract": "Real-time computer-use agents such as Skydive can operate any software through its GUI, but the GUIs of robots were not designed for them, least of all for dexterous manipulation. A dexterous hand appears as a list of separate joint sliders, so an agent has to spread a single hand pose over many drags and many time steps while the object in the hand keeps moving. We present DexSkydive, a framework that pairs a GUI built for computer-use agents with a model that makes complex manipulation real-time. The GUI replaces the sliders with one curve over all joints, which an agent reads at a glance and writes with a single stroke. Our semantic Curve Dynamics Model (CDM) turns each command of the agent into the evolution of this curve at the rate of contact and rolls it seconds ahead, so that the GUI shows where the hand is heading, while a frozen residual policy adds the contact correction. On this GUI, Skydive forms gestures such as a fist or a victory sign on an Allegro Hand with one stroke each. On pen spinning with the Wuji Hand 2 in MuJoCo, DexSkydive spins the pen through the CDM in all 20 trials, and the hand keeps the pen in 36 of 40 sessions in which the command changes every few seconds, with the whole loop running at 50 Hz. To our knowledge, DexSkydive is the first system to control a dexterous hand through one curve over all joints, which lets computer-use agents steer it in real time. Project page: https://gulucaptain.github.io/DexSkydive/.",
@@ -4739,6 +4724,20 @@
             "Zhihao Zhang",
             "Zeyu Zhang",
             "Ziyuan Jiao"
+          ]
+        },
+        {
+          "id": "2612.31345",
+          "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+          "abstract": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF$^2$T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF$^2$T guides the agent on both where to explore, by resuming exploration from the turn at the root of the failure, and how to explore, by leveraging reflections from an audit agent to discover more promising solutions. This enables more effective and targeted learning from failures. Trained with LIBERO assets in pure simulation with a single Franka arm, AuroRUA generalizes effectively to real-world unseen objects and tasks, using previously unseen AgileX Piper single-arm and bimanual setups. Quantitatively, AuroRUA achieves an 80.9% success rate on all four suites of LIBERO-PRO, with better generalization on ManiSkill3 than prior methods. Additionally, AuroRUA executes 5-50$\\times$ faster than prior methods with extensive reasoning.",
+          "batch": "2026-12-21",
+          "kind": "new",
+          "authors": [
+            "Rui Li",
+            "Zexin He",
+            "Chengkai Jin",
+            "Zhi Hou",
+            "Xingang Pan"
           ]
         },
         {
@@ -5225,7 +5224,7 @@
       "teams": 16,
       "previous": 9,
       "communityCount": 1,
-      "communityUpvotes": 38,
+      "communityUpvotes": 39,
       "papers": [
         {
           "id": "2612.40532",
@@ -5284,7 +5283,7 @@
             "Linjiang Huang",
             "Si Liu"
           ],
-          "upvotes": 38
+          "upvotes": 39
         },
         {
           "id": "2612.33436",
