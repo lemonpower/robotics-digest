@@ -1,0 +1,30 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.44465v1/method.png",
+      "caption": "Figure 2",
+      "anchor": "S4.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.44465v1/task.png",
+      "caption": "Figure 3",
+      "anchor": "S5.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.44465v1/environment_variations.png",
+      "caption": "Figure 9",
+      "anchor": "S10.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.44465v1/long_task.png",
+      "caption": "Figure 10",
+      "anchor": "S11.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.44465v1/task_appendix.png",
+      "caption": "Figure 11",
+      "anchor": "S11.F11"
+    }
+  ]
+}

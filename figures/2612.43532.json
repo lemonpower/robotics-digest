@@ -1,0 +1,35 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.43532v1/FARVLA_Introduction.png",
+      "caption": "Figure 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.43532v1/x1.png",
+      "caption": "Figure 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.43532v1/03_four_task_real_sim_examples.png",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.43532v1/FARVLA-environment-paper.png",
+      "caption": "Figure 6",
+      "anchor": "A1.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.43532v1/single_peg_real_sim_reconstruction.png",
+      "caption": "Figure 6",
+      "anchor": "A1.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.43532v1/seven_task_sequences.png",
+      "caption": "Figure 9",
+      "anchor": "A3.F9.fig1"
+    }
+  ]
+}

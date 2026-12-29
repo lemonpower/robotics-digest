@@ -1,0 +1,40 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.42070v1/framework.png",
+      "caption": "Fig. 2",
+      "anchor": "S0.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.42070v1/leakr.png",
+      "caption": "Fig. 3",
+      "anchor": "S2.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.42070v1/terrain.png",
+      "caption": "Fig. 4",
+      "anchor": "S2.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.42070v1/scene_tasks.png",
+      "caption": "Fig. 5",
+      "anchor": "S2.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.42070v1/Traj2_1.png",
+      "caption": "Fig. 6",
+      "anchor": "S2.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.42070v1/force_1.png",
+      "caption": "Fig. 7",
+      "anchor": "S3.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.42070v1/expreal.png",
+      "caption": "Fig. 8",
+      "anchor": "S3.F8"
+    }
+  ]
+}

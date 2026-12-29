@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-12-26T21:20:55.148000+00:00",
+  "fetchedAt": "2026-12-28T18:57:05.115000+00:00",
   "papers": {
     "2612.37079": {
       "id": "2612.37079",
       "title": "Parallelizing Flows for One-Pass Action Generation",
-      "upvotes": 94,
+      "upvotes": 91,
       "date": "2026-12-22"
     },
     "2612.39353": {
       "id": "2612.39353",
       "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "upvotes": 47,
+      "upvotes": 49,
       "date": "2026-12-23"
     },
     "2612.34004": {
@@ -22,13 +22,13 @@
     "2612.37032": {
       "id": "2612.37032",
       "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-      "upvotes": 33,
+      "upvotes": 34,
       "date": "2026-12-22"
     },
     "2612.38897": {
       "id": "2612.38897",
       "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
-      "upvotes": 31,
+      "upvotes": 33,
       "date": "2026-12-23"
     },
     "2612.38306": {
