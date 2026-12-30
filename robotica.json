@@ -1,41 +1,41 @@
 {
-  "fetchedAt": "2026-12-28T18:57:05.115000+00:00",
+  "fetchedAt": "2026-12-30T14:13:51.827000+00:00",
   "papers": {
-    "2612.37079": {
-      "id": "2612.37079",
-      "title": "Parallelizing Flows for One-Pass Action Generation",
-      "upvotes": 91,
-      "date": "2026-12-22"
+    "2612.45408": {
+      "id": "2612.45408",
+      "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+      "upvotes": 67,
+      "date": "2026-12-28"
     },
-    "2612.39353": {
-      "id": "2612.39353",
-      "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-      "upvotes": 49,
-      "date": "2026-12-23"
+    "2612.45387": {
+      "id": "2612.45387",
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "upvotes": 36,
+      "date": "2026-12-28"
     },
-    "2612.34004": {
-      "id": "2612.34004",
-      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-      "upvotes": 39,
-      "date": "2026-12-21"
-    },
-    "2612.37032": {
-      "id": "2612.37032",
-      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-      "upvotes": 34,
-      "date": "2026-12-22"
-    },
-    "2612.38897": {
-      "id": "2612.38897",
-      "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "2612.37610": {
+      "id": "2612.37610",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
       "upvotes": 33,
       "date": "2026-12-23"
     },
-    "2612.38306": {
-      "id": "2612.38306",
-      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-      "upvotes": 31,
-      "date": "2026-12-23"
+    "2612.43893": {
+      "id": "2612.43893",
+      "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+      "upvotes": 30,
+      "date": "2026-12-29"
+    },
+    "2612.47147": {
+      "id": "2612.47147",
+      "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+      "upvotes": 19,
+      "date": "2026-12-29"
+    },
+    "2612.43752": {
+      "id": "2612.43752",
+      "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+      "upvotes": 19,
+      "date": "2026-12-27"
     }
   }
 }
