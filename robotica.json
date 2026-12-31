@@ -1,40 +1,40 @@
 {
-  "fetchedAt": "2026-12-30T14:13:51.827000+00:00",
+  "fetchedAt": "2026-12-31T12:15:24.232000+00:00",
   "papers": {
     "2612.45408": {
       "id": "2612.45408",
       "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-      "upvotes": 67,
+      "upvotes": 341,
       "date": "2026-12-28"
     },
-    "2612.45387": {
-      "id": "2612.45387",
-      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-      "upvotes": 36,
-      "date": "2026-12-28"
+    "2612.47164": {
+      "id": "2612.47164",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "upvotes": 97,
+      "date": "2026-12-29"
     },
-    "2612.37610": {
-      "id": "2612.37610",
-      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-      "upvotes": 33,
-      "date": "2026-12-23"
+    "2612.47191": {
+      "id": "2612.47191",
+      "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+      "upvotes": 46,
+      "date": "2026-12-29"
     },
     "2612.43893": {
       "id": "2612.43893",
       "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
-      "upvotes": 30,
+      "upvotes": 38,
       "date": "2026-12-29"
     },
     "2612.47147": {
       "id": "2612.47147",
       "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "upvotes": 19,
+      "upvotes": 22,
       "date": "2026-12-29"
     },
     "2612.43752": {
       "id": "2612.43752",
       "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
-      "upvotes": 19,
+      "upvotes": 21,
       "date": "2026-12-27"
     }
   }

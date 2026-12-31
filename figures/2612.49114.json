@@ -1,0 +1,10 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.49114v1/figures/teaser/strip.png",
+      "caption": "Figure 1",
+      "anchor": "S0.F1"
+    }
+  ]
+}

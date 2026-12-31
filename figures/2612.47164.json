@@ -1,0 +1,30 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.47164v1/rollouts.png",
+      "caption": "Figure 2",
+      "anchor": "S0.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47164v1/episode.png",
+      "caption": "Figure 3",
+      "anchor": "S1.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47164v1/base.png",
+      "caption": "Figure 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47164v1/length_grouping.png",
+      "caption": "Figure 6",
+      "anchor": "S4.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47164v1/layout_examples.png",
+      "caption": "Figure 7",
+      "anchor": "A2.F7"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_teaser.png",
+      "caption": "Figure 1",
+      "anchor": "S0.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_sensor_rig.png",
+      "caption": "Figure 2",
+      "anchor": "S1.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_decomposition.png",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_surrogate.png",
+      "caption": "Figure 5",
+      "anchor": "S3.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_design_compare.png",
+      "caption": "Figure 6",
+      "anchor": "S5.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_fem_curves.png",
+      "caption": "Figure 7",
+      "anchor": "S6.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_surrogate_accuracy.png",
+      "caption": "Figure 8",
+      "anchor": "S6.F8"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_sim_scale.png",
+      "caption": "Figure 9",
+      "anchor": "S6.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_inv_shapes.png",
+      "caption": "Figure 10",
+      "anchor": "S6.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_inv_noise.png",
+      "caption": "Figure 11",
+      "anchor": "S6.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_inv_sparse.png",
+      "caption": "Figure 12",
+      "anchor": "S6.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_opt_designs.png",
+      "caption": "Figure 13",
+      "anchor": "S6.F13"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_opt_colors.png",
+      "caption": "Figure 15",
+      "anchor": "S6.F15"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_print.png",
+      "caption": "Figure 16",
+      "anchor": "S6.F16"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_printed.png",
+      "caption": "Figure 17",
+      "anchor": "S6.F17"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_printed_baselines.png",
+      "caption": "Figure 18",
+      "anchor": "S6.F18"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_grasp_setup.png",
+      "caption": "Figure 19",
+      "anchor": "S6.F19"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_grasps.png",
+      "caption": "Figure 20",
+      "anchor": "S6.F20"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_grasp_rigid.png",
+      "caption": "Figure 21",
+      "anchor": "S6.F21"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_landmarks.png",
+      "caption": "Figure 22",
+      "anchor": "S6.F22"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47772v1/fig_finray.png",
+      "caption": "Figure 23",
+      "anchor": "S6.F23"
+    }
+  ]
+}

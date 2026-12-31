@@ -1,0 +1,70 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.47191v1/gap_case_1.png",
+      "caption": "Figure 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47191v1/method1.png",
+      "caption": "Figure 3",
+      "anchor": "S3.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47191v1/method_rope.png",
+      "caption": "Figure 4",
+      "anchor": "S3.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47191v1/dataset.png",
+      "caption": "Figure 5",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47191v1/cocomig.png",
+      "caption": "Figure 6",
+      "anchor": "S5.F6"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47191v1/editing_case.png",
+      "caption": "Figure 7",
+      "anchor": "S5.F7"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47191v1/supp_layout_img_gen.png",
+      "caption": "Figure 9",
+      "anchor": "S10.F9"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47191v1/supp_composition_gen.png",
+      "caption": "Figure 10",
+      "anchor": "S10.F10"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47191v1/supp_editing_case.png",
+      "caption": "Figure 11",
+      "anchor": "S10.F11"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47191v1/spatial_ref_bench.png",
+      "caption": "Figure 12",
+      "anchor": "S11.F12"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47191v1/supp_ablation_inject_edit.png",
+      "caption": "Figure 13",
+      "anchor": "S11.F13"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47191v1/supp_ablation_for_injection.png",
+      "caption": "Figure 14",
+      "anchor": "S11.F14"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47191v1/supp_failure_case.png",
+      "caption": "Figure 15",
+      "anchor": "S12.F15"
+    }
+  ]
+}

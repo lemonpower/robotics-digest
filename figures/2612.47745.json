@@ -1,0 +1,30 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.47745v1/teaser_v2.png",
+      "caption": "Fig. 1",
+      "anchor": "S1.F1"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47745v1/overall_framework.png",
+      "caption": "Fig. 2",
+      "anchor": "S2.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47745v1/metaworld.png",
+      "caption": "Fig. 3",
+      "anchor": "S4.F3"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47745v1/libero_4tasks.png",
+      "caption": "Fig. 4",
+      "anchor": "S4.F4"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.47745v1/finetune_vs_no_finetune.png",
+      "caption": "Fig. 5",
+      "anchor": "S4.F5"
+    }
+  ]
+}
