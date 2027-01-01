@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T12:15:24.232000+00:00",
+  "fetchedAt": "2026-12-31T22:57:42.589000+00:00",
   "papers": {
     "2612.45408": {
       "id": "2612.45408",
@@ -10,7 +10,7 @@
     "2612.47164": {
       "id": "2612.47164",
       "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-      "upvotes": 97,
+      "upvotes": 107,
       "date": "2026-12-29"
     },
     "2612.47191": {
@@ -22,13 +22,13 @@
     "2612.43893": {
       "id": "2612.43893",
       "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
-      "upvotes": 38,
+      "upvotes": 40,
       "date": "2026-12-29"
     },
     "2612.47147": {
       "id": "2612.47147",
       "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-      "upvotes": 22,
+      "upvotes": 23,
       "date": "2026-12-29"
     },
     "2612.43752": {

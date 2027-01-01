@@ -1,0 +1,20 @@
+{
+  "version": "v1",
+  "figures": [
+    {
+      "src": "https://arxiv.org/html/2612.50648v1/20261231-1848-DG.png",
+      "caption": "Fig. 2",
+      "anchor": "S3.F2"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.50648v1/20261225-2302-FZ.png",
+      "caption": "Fig. 4",
+      "anchor": "S4.F5"
+    },
+    {
+      "src": "https://arxiv.org/html/2612.50648v1/20261225-1630-Real.png",
+      "caption": "论文插图",
+      "anchor": "S4.F6"
+    }
+  ]
+}
